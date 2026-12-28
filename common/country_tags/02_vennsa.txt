@@ -1,0 +1,1 @@
+VNS = "countries/Vennsa.txt"

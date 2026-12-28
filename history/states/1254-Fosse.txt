@@ -1,0 +1,43 @@
+state = {
+	id = 1254
+	name = "STATE_1254"
+	manpower = 4300000
+	state_category = state_08
+	resources = {
+		composites = 2
+		steel = 10
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		victory_points = { 16557 10 } #New Providence
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 2
+			offices = 2
+			arms_factory = 1
+			dockyard = 2
+			air_base = 5
+			nuclear_reactor = 1
+			enrichment_facility = 1
+			rail_terminal = 1
+			composite_plant = 1
+			fossil_powerplant = 2
+			16557 = {
+				naval_base = 7
+				coastal_bunker = 4
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.42 }
+		set_variable = { hydroelectric_energy_production_var = 1.6 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 800 }
+	}
+
+	provinces = {
+		16557 16558 16559 16560 16561
+	}
+}

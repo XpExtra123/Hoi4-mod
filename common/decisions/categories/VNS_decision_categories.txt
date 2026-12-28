@@ -1,0 +1,77 @@
+VNS_economic_decisions = {
+	icon = GFX_decision_category_vns_econ
+	picture = GFX_decision_cat_picture_vns_econ
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 55
+}
+
+VNS_social_decisions = {
+	icon = GFX_decision_category_vns_soc
+	picture = GFX_decision_cat_picture_vns_soc
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 54
+}
+
+VNS_defense_decisions = {
+	icon = GFX_decision_category_vns_def
+	picture = GFX_decision_cat_picture_vns_def
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 53
+}
+
+VNS_diplomacy_decisions = {
+	icon = GFX_decision_category_vns_dip
+	picture = GFX_decision_cat_picture_vns_dip
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 52
+}
+
+VNS_science_energy_decisions = {
+	icon = GFX_decision_category_vns_sci
+	picture = GFX_decision_cat_picture_vns_sci
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 51
+}
+
+VNS_pacific_relations_category = {
+	icon = GFX_decision_category_vns_for
+	picture = GFX_decision_cat_picture_vns_for
+	allowed = { NOT = { original_tag = VNS } }
+	visible = {
+		country_exists = VNS
+		OR = {
+			tag = USA tag = CAN tag = AST tag = NZL
+			tag = JAP tag = KOR tag = TAI tag = SIN tag = PHI
+			tag = FRA tag = GER tag = ENG tag = ITA
+			tag = TIM tag = IND tag = CHI tag = SOV
+		}
+	}
+	priority = 20
+}
+
+VNS_defense_exports = {
+	icon = GFX_decision_category_vns_exp
+	picture = GFX_decision_cat_picture_vns_exp
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 84
+}
+
+VNS_gspa_command = {
+	icon = GFX_decision_category_vns_gspa
+	picture = GFX_decision_cat_picture_vns_gspa
+	allowed = { always = yes }
+	visible = {
+		gspa_exists = yes
+		OR = {
+			original_tag = VNS
+			is_gspa_member = yes
+		}
+	}
+	priority = 86
+}

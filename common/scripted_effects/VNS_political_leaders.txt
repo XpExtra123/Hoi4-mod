@@ -1,0 +1,92 @@
+set_leader_VNS = {
+	# NAP - National Alliance Party (conservatism, idx 1)
+	if = { limit = { check_variable = { ruling_party = 1 } }
+		if = { limit = { check_variable = { conservatism_leader = 0 } }
+			add_to_variable = { conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "NAP Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# DUP - Democratic Union Party (liberalism, idx 2)
+	else_if = { limit = { check_variable = { ruling_party = 2 } }
+		if = { limit = { check_variable = { liberalism_leader = 0 } }
+			add_to_variable = { liberalism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "DUP Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { liberalism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# SDL - Social Democratic League (socialism, idx 3)
+	else_if = { limit = { check_variable = { ruling_party = 3 } }
+		if = { limit = { check_variable = { socialism_leader = 0 } }
+			add_to_variable = { socialism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "SDL Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { socialism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# PDF - People's Democratic Front (anarchist_communism, idx 5)
+	else_if = { limit = { check_variable = { ruling_party = 5 } }
+		if = { limit = { check_variable = { anarchist_communism_leader = 0 } }
+			add_to_variable = { anarchist_communism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "PDF Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = anarchist_communism
+				traits = { emerging_anarchist_communism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { anarchist_communism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# PRA - Pacific Regional Alliance (Neutral_conservatism, idx 14)
+	else_if = { limit = { check_variable = { ruling_party = 14 } }
+		if = { limit = { check_variable = { Neutral_conservatism_leader = 0 } }
+			add_to_variable = { Neutral_conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "PRA Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Neutral_conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# VFP - Vennsa First Party (Nat_Populism, idx 20)
+	else_if = { limit = { check_variable = { ruling_party = 20 } }
+		if = { limit = { check_variable = { Nat_Populism_leader = 0 } }
+			add_to_variable = { Nat_Populism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "VFP Leader (TBD)"
+				picture = "gfx/leaders/leader_unknown.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Nat_Populism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+}

@@ -1,0 +1,70 @@
+faction_manifest_gspa_accord = {
+	name = gspa_manifest_accord_name
+	description = gspa_manifest_accord_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 10
+		completed_amount_collection = collection:faction_members_collection
+		progress_sections = {
+			low_progress = {
+				min = 0.3
+				max = 0.6
+				modifier = {
+					political_power_factor = 0.03
+					trade_opinion_factor = 0.08
+				}
+			}
+			medium_progress = {
+				min = 0.6
+				max = 0.8
+				modifier = {
+					political_power_factor = 0.06
+					trade_opinion_factor = 0.14
+					research_speed_factor = 0.03
+				}
+			}
+			high_progress = {
+				min = 0.8
+				max = 1.0
+				modifier = {
+					political_power_factor = 0.08
+					trade_opinion_factor = 0.20
+					research_speed_factor = 0.05
+				}
+			}
+		}
+	}
+}
+
+faction_goal_gspa_regional_deterrence = {
+	name = gspa_goal_regional_deterrence_name
+	description = gspa_goal_regional_deterrence_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL_CHARACTER
+	visible = {
+		has_faction_template = faction_template_gspa
+	}
+	completed = {
+		num_faction_members > 3
+		all_allied_country = {
+			has_stability > 0.50
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 250
+		newline = yes
+		custom_effect_tooltip = THE_FACTION_LEADER
+		add_faction_initiative = 1
+		newline = yes
+		custom_effect_tooltip = ALL_FACTION_MEMBERS
+		every_faction_member = {
+			add_political_power = 120
+			add_stability = 0.04
+			navy_experience = 25
+			air_experience = 20
+		}
+	}
+	ai_will_do = {
+		base = 2
+	}
+}

@@ -1,0 +1,26 @@
+# Republic of Vennsa - Custom Landmark Entities
+# Mount Tenku (reuses MD's Mount Fuji static mesh)
+entity = {
+	name = "building_landmark_tenku"
+	pdxmesh = "landmark_fuji_mesh"
+	default_state = "idle"
+	state = { name = "idle" }
+	scale = 0.032
+}
+
+entity = {
+	name = "building_landmark_tenku_destroyed"
+	pdxmesh = "landmark_fuji_destroyed_mesh"
+	default_state = "destroy"
+	state = { name = "destroy" next_state = "attack" chance = 1
+		event = { time = 1.2 node="flame1" particle = "bunker_smoke_effect" keep_particle = yes }
+	}
+	state = { name = "attack" }
+	scale = 0.032
+}
+
+# Southwall - Static custom poured-concrete coastal seawall segment (no skeleton, no animation)
+entity = {
+	name = "vns_southwall_segment_entity"
+	pdxmesh = "vns_southwall_mesh"
+}

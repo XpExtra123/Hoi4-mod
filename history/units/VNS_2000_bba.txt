@@ -1,0 +1,109 @@
+instant_effect = {
+	add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 amount = 12 producer = VNS variant_name = "F-16A MLU Fighting Falcon" }
+	add_equipment_to_stockpile = { type = medium_plane_fighter_airframe_2 amount = 6 producer = VNS variant_name = "F-15C Eagle" }
+	add_equipment_to_stockpile = { type = medium_plane_airframe_1 amount = 8 producer = VNS variant_name = "F-4E Phantom II" }
+	add_equipment_to_stockpile = { type = medium_plane_fighter_airframe_2 amount = 4 producer = VNS variant_name = "F-15C Eagle" } # F-15D trainers
+	add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 amount = 6 producer = VNS variant_name = "F-16A MLU Fighting Falcon" } # F-16D trainers
+	add_equipment_to_stockpile = { type = large_plane_awacs_airframe_1 amount = 2 producer = VNS variant_name = "EC-12 Zeus" }
+	add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 6 producer = VNS variant_name = "KC-12E Ranger" }
+	add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 8 producer = VNS variant_name = "C-12A Ranger" }
+	add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 10 producer = VNS variant_name = "DHC-6 Twin Otter" }
+	add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 3 producer = VNS variant_name = "C-12A Ranger" } # VIP: A340/B707/Falcon 900
+	add_equipment_to_stockpile = { type = small_plane_strike_airframe_1 amount = 16 producer = VNS variant_name = "T-38A Talon" }
+	add_equipment_to_stockpile = { type = small_plane_strike_airframe_1 amount = 20 producer = VNS variant_name = "T-38A Talon" } # T-7A & T-98A trainers
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		add_equipment_to_stockpile = { type = sam_missile_equipment_1 amount = 240 producer = USA }
+		add_equipment_to_stockpile = { type = sam_missile_equipment_2 amount = 160 producer = USA }
+		add_equipment_to_stockpile = { type = sam_missile_equipment_3 amount = 80 producer = SOV }
+	}
+	# Active 2000 Aircraft Production Lines (4 mils - F-16C & C-130H/C-12A under US license!)
+	add_equipment_production = {
+		equipment = { type = small_plane_strike_airframe_2 creator = "VNS" version_name = "F-16C Fighting Falcon" }
+		requested_factories = 2
+		progress = 0.40
+		efficiency = 65
+		industrial_manufacturer = mio:VNS_ais_aircraft_manufacturer
+	}
+	add_equipment_production = {
+		equipment = { type = medium_plane_airframe_1 creator = "VNS" version_name = "F-10V Tornado Maiden" }
+		requested_factories = 1
+		progress = 0.55
+		efficiency = 70
+		industrial_manufacturer = mio:VNS_cognis_caelum_manufacturer
+	}
+	add_equipment_production = {
+		equipment = { type = large_plane_air_transport_airframe_1 creator = "VNS" version_name = "C-130H Hercules" }
+		requested_factories = 1
+		progress = 0.35
+		efficiency = 65
+		industrial_manufacturer = mio:VNS_ais_aircraft_manufacturer
+	}
+}
+air_wings = {
+	1251 = { # Kalon City - 1st Fighter Wing & 2nd SMW
+		medium_plane_fighter_airframe_2 = { owner = "VNS" creator = "VNS" amount = 24 version_name = "F-15C Eagle" }
+		name = "1st Fighter Squadron 'Firehawks'"
+		start_experience_factor = 0.70
+	}
+	1251 = {
+		small_plane_strike_airframe_2 = { owner = "VNS" creator = "VNS" amount = 24 version_name = "F-16C Fighting Falcon" }
+		name = "7th Fighter Squadron 'Valkyries'"
+		start_experience_factor = 0.65
+	}
+	1251 = {
+		large_plane_awacs_airframe_1 = { owner = "VNS" creator = "VNS" amount = 4 version_name = "E-2C Hawkeye" }
+		name = "118th Airborne Warning Squadron 'Hawkeyes'"
+		start_experience_factor = 0.70
+	}
+	1251 = {
+		large_plane_air_transport_airframe_1 = { owner = "VNS" creator = "VNS" amount = 12 version_name = "C-130H Hercules" }
+		name = "21st Heavy Lift Squadron 'Packrats'"
+		start_experience_factor = 0.65
+	}
+	1262 = { # Fairmont - 4th Fighter Wing
+		medium_plane_airframe_1 = { owner = "VNS" creator = "VNS" amount = 24 version_name = "F-4E Phantom II" }
+		name = "12th Fighter Squadron 'Red Devils'"
+		start_experience_factor = 0.65
+	}
+	1262 = {
+		small_plane_strike_airframe_2 = { owner = "VNS" creator = "VNS" amount = 24 version_name = "F-16A MLU Fighting Falcon" }
+		name = "77th Fighter Squadron 'Double Sevens'"
+		start_experience_factor = 0.65
+	}
+	1262 = {
+		small_plane_airframe_2 = { owner = "VNS" creator = "VNS" amount = 12 version_name = "MiG-29A Fulcrum" }
+		name = "99th Fighter Weapons School Squadron 'Sharpshooters'"
+		start_experience_factor = 0.75
+	}
+	1263 = { # Monterey - 11th Fighter Wing
+		medium_plane_airframe_1 = { owner = "VNS" creator = "VNS" amount = 18 version_name = "F-10V Tornado Maiden" }
+		name = "19th Fighter Squadron 'Warhawks'"
+		start_experience_factor = 0.65
+	}
+	1263 = {
+		small_plane_strike_airframe_1 = { owner = "VNS" creator = "VNS" amount = 12 version_name = "F-5E Tiger II" }
+		name = "44th Fighter Squadron 'Dark Horses'"
+		start_experience_factor = 0.70
+	}
+	1254 = { # New Providence - ASRC Maritime Patrol
+		large_plane_maritime_patrol_airframe_1 = { owner = "VNS" creator = "VNS" amount = 8 version_name = "P-3C Orion" }
+		name = "113th Maritime Patrol Squadron 'Overseers'"
+		start_experience_factor = 0.65
+	}
+	1266 = { # Harper Island - JPC
+		small_plane_strike_airframe_2 = { owner = "VNS" creator = "VNS" amount = 18 version_name = "F-16C Fighting Falcon" }
+		name = "33rd Fighter Squadron 'Corsairs'"
+		start_experience_factor = 0.70
+	}
+	1266 = {
+		large_plane_maritime_patrol_airframe_1 = { owner = "VNS" creator = "VNS" amount = 8 version_name = "P-3C Orion" }
+		name = "204th Maritime Radar Squadron 'Wardens'"
+		start_experience_factor = 0.70
+	}
+	1266 = {
+		large_plane_air_transport_airframe_1 = { owner = "VNS" creator = "VNS" amount = 6 version_name = "C-130H Hercules" }
+		name = "49th Regional Transport Squadron 'Reef Runners'"
+		start_experience_factor = 0.65
+	}
+}

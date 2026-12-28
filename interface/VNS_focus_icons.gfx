@@ -1,0 +1,1104 @@
+spriteTypes = {
+	spriteType = { name = "GFX_vns_goal_millennium" texturefile = "gfx/interface/goals/vns/vns_goal_millennium.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_millennium_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_millennium.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_millennium.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2000" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2000.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2000_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2000.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2000.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2005" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2005.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2005_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2005.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2005.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2010" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2010.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2010_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2010.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2010.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2015" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2015.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2015_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2015.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2015.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2020" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2020.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2020_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2020.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2020.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_elec_2025" texturefile = "gfx/interface/goals/vns/vns_goal_elec_2025.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_elec_2025_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_elec_2025.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_elec_2025.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_nap" texturefile = "gfx/interface/goals/vns/vns_goal_nap.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_nap_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_nap.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_nap.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_sdl" texturefile = "gfx/interface/goals/vns/vns_goal_sdl.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_sdl_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_sdl.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_sdl.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_dup" texturefile = "gfx/interface/goals/vns/vns_goal_dup.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_dup_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_dup.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_dup.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pra" texturefile = "gfx/interface/goals/vns/vns_goal_pra.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pra_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pra.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pra.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pdf" texturefile = "gfx/interface/goals/vns/vns_goal_pdf.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pdf_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pdf.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pdf.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vfp" texturefile = "gfx/interface/goals/vns/vns_goal_vfp.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vfp_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vfp.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vfp.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_break_sched" texturefile = "gfx/interface/goals/vns/vns_goal_break_sched.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_break_sched_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_break_sched.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_break_sched.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vision_2035" texturefile = "gfx/interface/goals/vns/vns_goal_vision_2035.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vision_2035_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vision_2035.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vision_2035.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_consort_1" texturefile = "gfx/interface/goals/vns/vns_goal_consort_1.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_consort_1_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_consort_1.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_consort_1.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_consort_2" texturefile = "gfx/interface/goals/vns/vns_goal_consort_2.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_consort_2_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_consort_2.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_consort_2.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_consort_3" texturefile = "gfx/interface/goals/vns/vns_goal_consort_3.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_consort_3_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_consort_3.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_consort_3.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pacific_hub" texturefile = "gfx/interface/goals/vns/vns_goal_pacific_hub.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pacific_hub_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pacific_hub.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pacific_hub.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vsc_300" texturefile = "gfx/interface/goals/vns/vns_goal_vsc_300.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vsc_300_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vsc_300.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vsc_300.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vsc_45" texturefile = "gfx/interface/goals/vns/vns_goal_vsc_45.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vsc_45_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vsc_45.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vsc_45.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vsc_7nm" texturefile = "gfx/interface/goals/vns/vns_goal_vsc_7nm.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vsc_7nm_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vsc_7nm.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vsc_7nm.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_vsc_euv" texturefile = "gfx/interface/goals/vns/vns_goal_vsc_euv.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_vsc_euv_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_vsc_euv.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_vsc_euv.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_hsr" texturefile = "gfx/interface/goals/vns/vns_goal_hsr.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_hsr_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_hsr.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_hsr.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_gfc" texturefile = "gfx/interface/goals/vns/vns_goal_gfc.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_gfc_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_gfc.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_gfc.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_swf" texturefile = "gfx/interface/goals/vns/vns_goal_swf.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_swf_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_swf.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_swf.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pmec_rev" texturefile = "gfx/interface/goals/vns/vns_goal_pmec_rev.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pmec_rev_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pmec_rev.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pmec_rev.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pmec_trans" texturefile = "gfx/interface/goals/vns/vns_goal_pmec_trans.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pmec_trans_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pmec_trans.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pmec_trans.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pmec_reb" texturefile = "gfx/interface/goals/vns/vns_goal_pmec_reb.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pmec_reb_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pmec_reb.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pmec_reb.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_smr" texturefile = "gfx/interface/goals/vns/vns_goal_smr.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_smr_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_smr.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_smr.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_netzero" texturefile = "gfx/interface/goals/vns/vns_goal_netzero.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_netzero_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_netzero.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_netzero.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_data_wp" texturefile = "gfx/interface/goals/vns/vns_goal_data_wp.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_data_wp_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_data_wp.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_data_wp.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_ret_1" texturefile = "gfx/interface/goals/vns/vns_goal_ret_1.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_ret_1_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_ret_1.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_ret_1.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_ret_2" texturefile = "gfx/interface/goals/vns/vns_goal_ret_2.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_ret_2_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_ret_2.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_ret_2.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_ret_3" texturefile = "gfx/interface/goals/vns/vns_goal_ret_3.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_ret_3_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_ret_3.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_ret_3.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_ddg" texturefile = "gfx/interface/goals/vns/vns_goal_ddg.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_ddg_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_ddg.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_ddg.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_alcantara" texturefile = "gfx/interface/goals/vns/vns_goal_alcantara.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_alcantara_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_alcantara.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_alcantara.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_sovereign_ssk" texturefile = "gfx/interface/goals/vns/vns_goal_sovereign_ssk.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_sovereign_ssk_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_sovereign_ssk.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_sovereign_ssk.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_cdg" texturefile = "gfx/interface/goals/vns/vns_goal_cdg.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_cdg_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_cdg.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_cdg.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_pacifica" texturefile = "gfx/interface/goals/vns/vns_goal_pacifica.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_pacifica_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_pacifica.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_pacifica.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_resolute" texturefile = "gfx/interface/goals/vns/vns_goal_resolute.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_resolute_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_resolute.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_resolute.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_kalon_ssn" texturefile = "gfx/interface/goals/vns/vns_goal_kalon_ssn.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_kalon_ssn_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_kalon_ssn.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_kalon_ssn.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_lsd" texturefile = "gfx/interface/goals/vns/vns_goal_lsd.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_lsd_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_lsd.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_lsd.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_f16" texturefile = "gfx/interface/goals/vns/vns_goal_f16.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_f16_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_f16.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_f16.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_f35" texturefile = "gfx/interface/goals/vns/vns_goal_f35.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_f35_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_f35.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_f35.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_ec12" texturefile = "gfx/interface/goals/vns/vns_goal_ec12.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_ec12_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_ec12.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_ec12.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_scoc" texturefile = "gfx/interface/goals/vns/vns_goal_scoc.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_scoc_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_scoc.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_scoc.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_t1" texturefile = "gfx/interface/goals/vns/vns_goal_t1.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_t1_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_t1.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_t1.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_viper" texturefile = "gfx/interface/goals/vns/vns_goal_viper.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_viper_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_viper.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_viper.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_southwall_05" texturefile = "gfx/interface/goals/vns/vns_goal_southwall_05.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_southwall_05_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_southwall_05.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_southwall_05.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_five_eyes" texturefile = "gfx/interface/goals/vns/vns_goal_five_eyes.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_five_eyes_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_five_eyes.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_five_eyes.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_kaneshiro" texturefile = "gfx/interface/goals/vns/vns_goal_kaneshiro.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_kaneshiro_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_kaneshiro.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_kaneshiro.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_alexandria" texturefile = "gfx/interface/goals/vns/vns_goal_alexandria.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_alexandria_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_alexandria.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_alexandria.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_tagalog" texturefile = "gfx/interface/goals/vns/vns_goal_tagalog.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_tagalog_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_tagalog.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_tagalog.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_harper" texturefile = "gfx/interface/goals/vns/vns_goal_harper.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_harper_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_harper.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_harper.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_tenku" texturefile = "gfx/interface/goals/vns/vns_goal_tenku.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_tenku_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_tenku.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_tenku.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_comm_harm" texturefile = "gfx/interface/goals/vns/vns_goal_comm_harm.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_comm_harm_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_comm_harm.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_comm_harm.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_vns_goal_open_door" texturefile = "gfx/interface/goals/vns/vns_goal_open_door.dds" }
+	spriteType = {
+		name = "GFX_vns_goal_open_door_shine"
+		texturefile = "gfx/interface/goals/vns/vns_goal_open_door.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/vns/vns_goal_open_door.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+}

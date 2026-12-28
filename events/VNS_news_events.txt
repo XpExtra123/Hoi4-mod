@@ -1,0 +1,83 @@
+add_namespace = vns_news
+
+
+
+news_event = {
+	id = vns_news.1
+	title = vns_news.1.t
+	desc = vns_news.1.d
+	picture = GFX_united_states_navy
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.1.a }
+}
+
+news_event = {
+	id = vns_news.2
+	title = vns_news.2.t
+	desc = vns_news.2.d
+	picture = GFX_SIN_y2000_wn_singapore_got_first_submarine
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.2.a }
+}
+
+news_event = {
+	id = vns_news.3
+	title = vns_news.3.t
+	desc = vns_news.3.d
+	picture = GFX_united_states_air_force
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.3.a }
+}
+
+news_event = {
+	id = vns_news.4
+	title = vns_news.4.t
+	desc = vns_news.4.d
+	picture = GFX_hung_parliament_ast
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.4.a }
+}
+
+news_event = {
+	id = vns_news.5
+	title = vns_news.5.t
+	desc = vns_news.5.d
+	picture = GFX_quad_partnership
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.5.a }
+}
+
+news_event = {
+	id = vns_news.6
+	title = vns_news.6.t
+	desc = vns_news.6.d
+	picture = GFX_SIN_the_australia_asia_power_link
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.6.a }
+}
+
+news_event = {
+	id = vns_news.7
+	title = vns_news.7.t
+	desc = vns_news.7.d
+	picture = GFX_chips_act
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.7.a }
+}
+
+news_event = {
+	id = vns_news.8
+	title = vns_news.8.t
+	desc = vns_news.8.d
+	picture = GFX_ukraine_reorganize_navy_finish_ukrayina_construction
+	major = yes
+	is_triggered_only = yes
+	option = { name = vns_news.8.a }
+}

@@ -1,0 +1,173 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = VNS }
+				VNS = {
+					if = {
+						limit = { NOT = { is_in_array = { global.un_aid_esco_contributor = THIS } } }
+						add_to_array = { global.un_aid_esco_contributor = THIS }
+					}
+					if = {
+						limit = { NOT = { is_in_array = { global.un_aid_ido_contributor = THIS } } }
+						add_to_array = { global.un_aid_ido_contributor = THIS }
+					}
+					if = {
+						limit = { NOT = { is_in_array = { global.un_aid_cdf_contributor = THIS } } }
+						add_to_array = { global.un_aid_cdf_contributor = THIS }
+					}
+					# Fire Day-1 opening briefing event for the player!
+					if = {
+						limit = { NOT = { has_country_flag = vns_startup_briefing_fired } }
+						set_country_flag = vns_startup_briefing_fired
+						country_event = { id = vns_events.0 days = 1 }
+					}
+					# === Vennsa Pacific Soft-Power Influence Web ===
+					if = { limit = { country_exists = TIM } TIM = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 18 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = PHI } PHI = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 16 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = JAP } JAP = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 15 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = TAI } TAI = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 14 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = KOR } KOR = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 12 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = SIN } SIN = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 12 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = AST } AST = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 12 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = SOL } SOL = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 10 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = NZL } NZL = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 10 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = IND } IND = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 6 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = DJI } DJI = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 4 } recalculate_influence = yes } } }
+					# === End Influence Web ===
+					# === Core Alliance & Pacific Relations Web ===
+					if = {
+						limit = { country_exists = USA }
+						if = { limit = { NOT = { has_military_access_to = USA } } diplomatic_relation = { country = USA relation = military_access active = yes } }
+						if = { limit = { NOT = { has_non_aggression_pact_with = USA } } diplomatic_relation = { country = USA relation = non_aggression_pact active = yes } }
+						add_opinion_modifier = { target = USA modifier = friendship }
+						add_opinion_modifier = { target = USA modifier = military_cooperation }
+						add_opinion_modifier = { target = USA modifier = large_commercial_relations }
+						USA = {
+							if = { limit = { NOT = { has_guaranteed = VNS } } give_guarantee = VNS }
+							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
+							add_opinion_modifier = { target = VNS modifier = friendship }
+							add_opinion_modifier = { target = VNS modifier = military_cooperation }
+							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+						}
+					}
+					if = {
+						limit = { country_exists = CAN }
+						if = { limit = { NOT = { has_non_aggression_pact_with = CAN } } diplomatic_relation = { country = CAN relation = non_aggression_pact active = yes } }
+						if = { limit = { NOT = { has_military_access_to = CAN } } diplomatic_relation = { country = CAN relation = military_access active = yes } }
+						add_opinion_modifier = { target = CAN modifier = english_speaking }
+						add_opinion_modifier = { target = CAN modifier = military_cooperation }
+						CAN = {
+							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
+							add_opinion_modifier = { target = VNS modifier = english_speaking }
+							add_opinion_modifier = { target = VNS modifier = military_cooperation }
+						}
+					}
+					if = {
+						limit = { country_exists = AST }
+						if = { limit = { NOT = { has_non_aggression_pact_with = AST } } diplomatic_relation = { country = AST relation = non_aggression_pact active = yes } }
+						if = { limit = { NOT = { has_military_access_to = AST } } diplomatic_relation = { country = AST relation = military_access active = yes } }
+						add_opinion_modifier = { target = AST modifier = english_speaking }
+						add_opinion_modifier = { target = AST modifier = military_cooperation }
+						add_opinion_modifier = { target = AST modifier = large_commercial_relations }
+						AST = {
+							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
+							add_opinion_modifier = { target = VNS modifier = english_speaking }
+							add_opinion_modifier = { target = VNS modifier = military_cooperation }
+							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+						}
+					}
+					if = {
+						limit = { country_exists = NZL }
+						if = { limit = { NOT = { has_non_aggression_pact_with = NZL } } diplomatic_relation = { country = NZL relation = non_aggression_pact active = yes } }
+						add_opinion_modifier = { target = NZL modifier = english_speaking }
+						add_opinion_modifier = { target = NZL modifier = friendship }
+						NZL = {
+							add_opinion_modifier = { target = VNS modifier = english_speaking }
+							add_opinion_modifier = { target = VNS modifier = friendship }
+						}
+					}
+					# East/SE Asia Commercial & Semiconductor Partners
+					every_country = {
+						limit = { OR = { tag = JAP tag = KOR tag = TAI tag = SIN tag = PHI } }
+						add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+						add_opinion_modifier = { target = VNS modifier = diplomatic_support }
+						VNS = {
+							add_opinion_modifier = { target = PREV modifier = large_commercial_relations }
+							add_opinion_modifier = { target = PREV modifier = diplomatic_support }
+						}
+					}
+					# G8 / European Industrial & Nuclear Partners
+					every_country = {
+						limit = { OR = { tag = FRA tag = GER tag = ENG tag = ITA } }
+						add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+						add_opinion_modifier = { target = VNS modifier = military_cooperation }
+						VNS = {
+							add_opinion_modifier = { target = PREV modifier = large_commercial_relations }
+							add_opinion_modifier = { target = PREV modifier = military_cooperation }
+						}
+					}
+					# East Timor (post-1999 INTERFET partner)
+					if = {
+						limit = { country_exists = TIM }
+						add_opinion_modifier = { target = TIM modifier = friendship }
+						TIM = { add_opinion_modifier = { target = VNS modifier = friendship } }
+					}
+					# Indonesia (cool post-INTERFET)
+					if = {
+						limit = { country_exists = IND }
+						add_opinion_modifier = { target = IND modifier = diplomatic_distance }
+						IND = { add_opinion_modifier = { target = VNS modifier = diplomatic_distance } }
+					}
+					# Russia (1984 VS Alexandria scar)
+					if = {
+						limit = { country_exists = SOV }
+						add_opinion_modifier = { target = SOV modifier = historic_enemies }
+						SOV = { add_opinion_modifier = { target = VNS modifier = diplomatic_distance } }
+					}
+					# === Extended Global Diplomatic Map ===
+					# Americas, Europe, Asia, Middle East, Africa, and Oceania Positive Partners
+					every_country = {
+						limit = {
+							OR = {
+								tag = COS tag = GUA tag = PAN tag = MEX
+								tag = BRA tag = CHL tag = COL tag = PAR
+								tag = CZE tag = GEO tag = LUX tag = ICE tag = IRE
+								tag = BEL tag = DEN tag = HOL tag = NRY tag = SPR
+								tag = SWE tag = POR tag = ALB tag = EST tag = FIN
+								tag = LAT tag = LIT tag = MLV tag = POL tag = ROM tag = UKR
+								tag = VIE tag = EGY tag = JOR tag = TUR tag = KUW tag = UAE
+								tag = SWA tag = MOR tag = DJI tag = GAH tag = KEN
+								tag = MIC tag = PAP tag = FIJ tag = MAR tag = PAU tag = TUL
+							}
+						}
+						add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+						VNS = { add_opinion_modifier = { target = PREV modifier = diplomatic_proximity } }
+					}
+					# Hostile / Estranged Regimes (2000-appropriate)
+					every_country = {
+						limit = {
+							OR = {
+								tag = CUB tag = NIC tag = BLR tag = NKO tag = AFG
+								tag = BRM tag = PER tag = BFA tag = CAR tag = MAL tag = NGR tag = ERI
+							}
+						}
+						add_opinion_modifier = { target = VNS modifier = diplomatic_distance }
+						VNS = { add_opinion_modifier = { target = PREV modifier = diplomatic_distance } }
+					}
+					# === End Extended Diplomacy ===
+					# China (trade vs Pacific security rivalry)
+					if = {
+						limit = { country_exists = CHI }
+						add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
+						add_opinion_modifier = { target = CHI modifier = strategic_rivals }
+						CHI = {
+							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+							add_opinion_modifier = { target = VNS modifier = strategic_rivals }
+						}
+					}
+				}
+			}
+		}
+	}
+}

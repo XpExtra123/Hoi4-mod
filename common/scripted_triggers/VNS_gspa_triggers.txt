@@ -1,0 +1,32 @@
+# Global Strategic Partnership Accord (GSPA) shared triggers for broader MD integration
+
+gspa_exists = {
+	has_global_flag = gspa_formed
+}
+
+is_gspa_member = {
+	OR = {
+		has_faction_template = faction_template_gspa
+		AND = {
+			is_in_faction = yes
+			any_allied_country = {
+				has_faction_template = faction_template_gspa
+			}
+		}
+	}
+}
+
+is_gspa_partner = {
+	has_idea = VNS_gspa_partner
+}
+
+can_join_gspa_check = {
+	exists = yes
+	is_subject = no
+	is_in_faction = no
+	has_war = no
+	NOT = {
+		has_government = fascism
+		has_government = communism
+	}
+}

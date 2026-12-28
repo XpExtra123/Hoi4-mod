@@ -1,0 +1,33 @@
+state = {
+	id = 1253
+	name = "STATE_1253"
+	manpower = 1950000
+	state_category = state_04
+	resources = {
+		aluminium = 14
+		chromium = 6
+		tungsten = 4
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			renewable_energy_infra = 1
+			agriculture_district = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.58 }
+		set_variable = { hydroelectric_energy_production_var = 2.6 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { geothermal_energy_production_var = 0.14 }
+		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
+		set_variable = { productivity_state_var = 590 }
+	}
+
+	provinces = {
+		16547 16548 16549 16550 16551 16552 16553 16554 16555 16556
+	}
+}

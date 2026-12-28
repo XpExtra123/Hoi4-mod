@@ -1,0 +1,190 @@
+VNS_gspa_command = {
+	VNS_gspa_found_intel_hub = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			NOT = { has_idea = VNS_gspa_intel_sharing }
+		}
+		fire_only_once = yes
+		cost = 85
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_ideas = VNS_gspa_intel_sharing
+			every_allied_country = {
+				limit = { is_gspa_member = yes }
+				add_ideas = VNS_gspa_intel_sharing
+			}
+		}
+		ai_will_do = { factor = 4 }
+	}
+	VNS_gspa_arms_standardization = {
+		icon = tank
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			NOT = { has_idea = VNS_gspa_joint_command }
+		}
+		fire_only_once = yes
+		cost = 90
+		complete_effect = {
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+			add_ideas = VNS_gspa_joint_command
+			army_experience = 20
+			navy_experience = 20
+			air_experience = 20
+			every_allied_country = {
+				limit = { is_gspa_member = yes }
+				add_ideas = VNS_gspa_joint_command
+			}
+		}
+		ai_will_do = { factor = 4 }
+	}
+	VNS_gspa_invite_phi = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			country_exists = PHI
+			PHI = { is_gspa_member = no }
+		}
+		available = { PHI = { can_join_gspa_check = yes } }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			PHI = { country_event = { id = vns_events.48 days = 2 } }
+		}
+		ai_will_do = { factor = 4 }
+	}
+	VNS_gspa_invite_geo = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			country_exists = GEO
+			GEO = { is_gspa_member = no }
+		}
+		available = { GEO = { can_join_gspa_check = yes } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			GEO = { country_event = { id = vns_events.48 days = 2 } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_gspa_invite_ukr = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			country_exists = UKR
+			UKR = { is_gspa_member = no }
+		}
+		available = { UKR = { can_join_gspa_check = yes } }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			UKR = { country_event = { id = vns_events.48 days = 2 } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_gspa_partner_summit = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { gspa_exists = yes }
+		days_re_enable = 540
+		cost = 55
+		complete_effect = {
+			add_political_power = 25
+			every_country = {
+				limit = {
+					OR = {
+						tag = JAP tag = AST tag = USA tag = IND tag = SWE tag = VIE
+						tag = KOR tag = BRA tag = CHL tag = SIN tag = MEX
+						tag = FRA tag = GER tag = ENG tag = ITA tag = POL tag = HOL tag = SPR
+					}
+				}
+				add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+				if = {
+					limit = { NOT = { has_idea = VNS_gspa_partner } is_gspa_member = no }
+					add_ideas = VNS_gspa_partner
+				}
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_gspa_joint_maritime_ex = {
+		icon = generic_naval
+		allowed = {
+			OR = { original_tag = VNS is_gspa_member = yes }
+		}
+		visible = { gspa_exists = yes }
+		days_re_enable = 365
+		cost = 40
+		complete_effect = {
+			navy_experience = 25
+			air_experience = 15
+			add_stability = 0.01
+			every_allied_country = {
+				limit = { is_gspa_member = yes }
+				navy_experience = 15
+				add_opinion_modifier = { target = ROOT modifier = military_cooperation }
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_gspa_nato_liaison = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		visible = { gspa_exists = yes }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			add_political_power = 40
+			add_tech_bonus = { name = VNS_gspa_nato_liaison bonus = 0.40 uses = 1 category = CAT_electronics }
+			every_country = {
+				limit = { OR = { tag = USA tag = ENG tag = FRA tag = GER tag = POL } }
+				add_opinion_modifier = { target = VNS modifier = military_cooperation }
+			}
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_gspa_invite_jap = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			country_exists = JAP
+			JAP = { is_gspa_member = no }
+		}
+		available = {
+			OR = { threat > 0.55 date > 2026.1.1 }
+			JAP = { can_join_gspa_check = yes }
+		}
+		fire_only_once = yes
+		cost = 100
+		complete_effect = {
+			JAP = { country_event = { id = vns_events.48 days = 3 } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_gspa_invite_ast = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = {
+			gspa_exists = yes
+			country_exists = AST
+			AST = { is_gspa_member = no }
+		}
+		available = {
+			OR = { threat > 0.55 date > 2026.1.1 }
+			AST = { can_join_gspa_check = yes }
+		}
+		fire_only_once = yes
+		cost = 100
+		complete_effect = {
+			AST = { country_event = { id = vns_events.48 days = 3 } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+}

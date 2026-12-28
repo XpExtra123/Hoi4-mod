@@ -1,0 +1,28 @@
+state = {
+	id = 1265
+	name = "STATE_1265"
+	manpower = 180000
+	state_category = state_01
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		buildings = {
+			infrastructure = 1
+			renewable_energy_infra = 1
+			16629 = {
+				landmark_tenku = {
+					level = 1
+				}
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.62 }
+		set_variable = { geothermal_energy_production_var = 0.08 }
+		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
+		set_variable = { productivity_state_var = 550 }
+	}
+
+	provinces = {
+		16629
+	}
+}

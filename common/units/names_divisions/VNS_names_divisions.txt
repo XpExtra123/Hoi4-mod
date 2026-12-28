@@ -1,0 +1,66 @@
+VNS_ARM_01 = {
+	name = "Armored Brigades"
+	for_countries = { VNS }
+	division_types = { "armor_Bat" "L_arm_Bat" }
+	fallback_name = "%d Armored Brigade"
+	ordered = {
+		2 = { "2nd Armored Brigade 'Ironclads'" }
+		4 = { "4th Armored Brigade" }
+		6 = { "6th Armored Brigade" }
+	}
+}
+
+VNS_MECH_01 = {
+	name = "Mechanized Infantry Brigades"
+	for_countries = { VNS }
+	division_types = { "Mech_Inf_Bat" "Arm_Inf_Bat" }
+	fallback_name = "%d Mechanized Infantry Brigade"
+	ordered = {
+		9 = { "9th Mechanized Infantry Brigade 'Lancers'" }
+		10 = { "10th Mechanized Infantry Brigade" }
+	}
+}
+
+VNS_INF_01 = {
+	name = "Infantry & Territorial Brigades"
+	for_countries = { VNS }
+	division_types = { "L_Inf_Bat" "Mot_Inf_Bat" }
+	fallback_name = "%d Territorial Defense Regiment"
+	ordered = {
+		1 = { "1st Island Defense Battalion 'Elysian Guards'" }
+		3 = { "3rd Territorial Defense Regiment" }
+		5 = { "5th Air Mobile Infantry Brigade 'Air Raiders'" }
+		7 = { "7th Reserve Readiness Regiment" }
+	}
+}
+
+VNS_MAR_01 = {
+	name = "Marine Commando Brigades"
+	for_countries = { VNS }
+	division_types = { "L_Marine_Bat" "Mech_Marine_Bat" }
+	fallback_name = "%d Marine Commando Brigade"
+	ordered = {
+		1 = { "1st Marine Commando Brigade 'Sea Raiders'" }
+		3 = { "3rd Marine Commando Brigade 'Crocodiles'" }
+	}
+}
+
+VNS_ART_01 = {
+	name = "Field Artillery Brigades"
+	for_countries = { VNS }
+	division_types = { "Arty_Bat" "SP_Arty_Bat" }
+	fallback_name = "%d Field Artillery Brigade"
+	ordered = {
+		12 = { "12th Field Artillery Brigade 'Steel Rain'" }
+	}
+}
+
+VNS_SF_01 = {
+	name = "Vennsan Special Operations Command"
+	for_countries = { VNS }
+	division_types = { "Special_Forces" "L_Ranger_Bat" }
+	fallback_name = "%d Special Reconnaissance Regiment"
+	ordered = {
+		1 = { "1st Special Reconnaissance Regiment 'Wraiths'" }
+	}
+}

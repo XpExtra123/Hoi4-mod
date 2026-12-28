@@ -1,0 +1,85 @@
+# Republic of Vennsa - 12 Defense Industry Organizations (from lore)
+
+VNS_ais_aircraft_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_company_southwestern_aerospace
+	name = VNS_ais_aircraft_manufacturer
+	include = generic_air_equipment_organization
+}
+
+VNS_ved_tank_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_tank_industry
+	name = VNS_ved_tank_manufacturer
+	include = generic_tank_equipment_organization
+}
+
+VNS_hr_missile_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_australian_missile_company
+	name = VNS_hr_missile_manufacturer
+	include = generic_aa_at_equipment_organization
+}
+
+VNS_keelworks_naval_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_company_eastern_maritime
+	name = VNS_keelworks_naval_manufacturer
+	include = generic_naval_equipment_organization
+}
+
+VNS_ng_vennsa_systems_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_electronic_warfare_generals_spirit
+	name = VNS_ng_vennsa_systems_manufacturer
+	include = generic_cnc_equipment_type_organization
+}
+
+VNS_halcyon_maritime_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_company_triton_maritime
+	name = VNS_halcyon_maritime_manufacturer
+	include = generic_naval_light_equipment_organization
+}
+
+VNS_sira_radar_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_radar
+	name = VNS_sira_radar_manufacturer
+	include = generic_AA_equipment_organization
+}
+
+VNS_keg_powertrains_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_ST_Engineering
+	name = VNS_keg_powertrains_manufacturer
+	include = generic_AFV_equipment_organization
+}
+
+VNS_monterey_systems_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_Military_Industry_Corporation
+	name = VNS_monterey_systems_manufacturer
+	include = generic_specialized_helicopter_organization
+}
+
+VNS_vorpal_industries_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_australian_missile_company
+	name = VNS_vorpal_industries_manufacturer
+	include = generic_AT_equipment_organization
+}
+
+VNS_cognis_caelum_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_air_industry
+	name = VNS_cognis_caelum_manufacturer
+	include = generic_fixed_wing_equipment_organization
+}
+
+VNS_stratos_space_defense_manufacturer = {
+	allowed = { original_tag = VNS }
+	icon = GFX_idea_ENG_space_command
+	name = VNS_stratos_space_defense_manufacturer
+	include = generic_light_aircraft_equipment_organization
+}

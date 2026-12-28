@@ -1,0 +1,761 @@
+# === 1. ECONOMIC & INDUSTRIAL POLICY (9 decisions) ===
+VNS_economic_decisions = {
+	VNS_econ_port_dredging = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1251 }
+		available = { check_variable = { treasury > 8 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_sovereign_bond_issue = {
+		icon = generic_fundraising
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury < 150 } }
+		fire_only_once = no
+		days_re_enable = 365
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = 22 } modify_debt_effect = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+	VNS_econ_debt_paydown = {
+		icon = generic_fundraising
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 30 } check_variable = { debt > 25 } }
+		fire_only_once = no
+		days_re_enable = 180
+		cost = 50
+		complete_effect = {
+			set_temp_variable = { treasury_change = -25 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = -25 } modify_debt_effect = yes
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_industrial_safety_act = {
+		icon = generic_industry
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_stability = 0.03
+			add_tech_bonus = { name = VNS_econ_industrial_safety_act bonus = 0.35 uses = 1 category = CAT_industry }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_agri_mechanization = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1262 }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1262 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_shipyard_tooling = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1264 }
+		available = { check_variable = { treasury > 10 } }
+		fire_only_once = yes
+		cost = 80
+		complete_effect = {
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_elysium_tourism_campaign = {
+		icon = generic_fundraising
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { has_war = no check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 45
+		complete_effect = {
+			set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_t1_export_tender = {
+		icon = generic_military
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { has_war = no }
+		fire_only_once = no
+		days_re_enable = 1095
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = 9 } modify_treasury_effect = yes
+			army_experience = 10
+			if = { limit = { country_exists = PHI } add_opinion_modifier = { target = PHI modifier = military_cooperation } }
+			if = { limit = { country_exists = CHL } add_opinion_modifier = { target = CHL modifier = military_cooperation } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_econ_logistics_deregulation = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1263 }
+		available = { check_variable = { treasury > 7 } }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = -7 } modify_treasury_effect = yes
+			1263 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+# === 2. SOCIAL, CIVIC & DEMOGRAPHIC AFFAIRS (9 decisions) ===
+VNS_social_decisions = {
+	VNS_soc_bilingual_school_grants = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_stability = 0.02
+			add_political_power = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_public_transit_subsidy = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1254 }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_clinic_expansion = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_stability = 0.025
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_tenku_cultural_festival = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1265 }
+		available = { check_variable = { treasury > 2 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 45
+		complete_effect = {
+			set_temp_variable = { treasury_change = -2 } modify_treasury_effect = yes
+			add_stability = 0.02
+			if = { limit = { country_exists = JAP } add_opinion_modifier = { target = JAP modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_veteran_housing_relief = {
+		icon = generic_army_support
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = no
+		days_re_enable = 1095
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_war_support = 0.02
+			add_stability = 0.015
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_anticorruption_audit = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 90
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			add_stability = 0.03
+			set_temp_variable = { party_index = 1 }
+			set_temp_variable = { party_popularity_increase = -0.02 }
+			set_temp_variable = { temp_outlook_increase = 0 }
+			change_relative_party_popularity = yes
+			recalculate_party = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_labor_arbitration_board = {
+		icon = eng_trade_unions_support
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			add_stability = 0.02
+			set_temp_variable = { party_index = 3 }
+			set_temp_variable = { party_popularity_increase = 0.03 }
+			set_temp_variable = { temp_outlook_increase = 0 }
+			change_relative_party_popularity = yes
+			recalculate_party = yes
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_coastal_flood_insurance = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1261 }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = yes
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_soc_stem_fellowships = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = no
+		days_re_enable = 1095
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_soc_stem_fellowships bonus = 0.40 uses = 1 category = CAT_electronics }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+# === 3. DEFENSE & SOUTHWALL READINESS (9 decisions - NO focus-tier spirits!) ===
+VNS_defense_decisions = {
+	# === v1.2.0 Overseas Basing ===
+	VNS_base_shoalwater = {
+		icon = tank
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS country_exists = AST }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			army_experience = 20
+			AST = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			add_opinion_modifier = { target = AST modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_base_us_det = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS country_exists = USA }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			air_experience = 25
+			USA = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			add_opinion_modifier = { target = USA modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_base_singapore = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS country_exists = SIN date > 2005.1.1 }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			navy_experience = 20
+			SIN = {
+				add_opinion_modifier = { target = VNS modifier = military_cooperation }
+				set_temp_variable = { percent_change = 4 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_base_philippines = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS country_exists = PHI date > 2010.1.1 }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			navy_experience = 15
+			air_experience = 15
+			PHI = {
+				add_opinion_modifier = { target = VNS modifier = military_cooperation }
+				set_temp_variable = { percent_change = 5 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_base_muwaffaq_salti = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS country_exists = JOR date > 2013.4.1 }
+		fire_only_once = yes
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			air_experience = 25
+			add_war_support = 0.02
+			JOR = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			add_opinion_modifier = { target = JOR modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	# === End Overseas Basing ===
+	VNS_def_southwall_sector_repair = {
+		icon = fort
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1264 }
+		available = { check_variable = { treasury > 7 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = -7 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
+			add_war_support = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_coastal_radar_calibration = {
+		icon = generic_operation
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1264 }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			air_experience = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_joint_air_exercise = {
+		icon = generic_operation
+		allowed = { original_tag = VNS }
+		visible = { country_exists = USA }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 365
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			air_experience = 20
+			add_opinion_modifier = { target = USA modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_naval_asw_drills = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 365
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			navy_experience = 20
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_reserve_refresher = {
+		icon = generic_army_support
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 365
+		cost = 50
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			army_experience = 15
+			add_manpower = 1500
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_amphibious_readiness = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 540
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			army_experience = 10
+			navy_experience = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_munitions_stockpile = {
+		icon = generic_military
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = no
+		days_re_enable = 540
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_equipment_to_stockpile = { type = infantry_weapons_4 amount = 1000 producer = VNS }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_vsoc_interoperability = {
+		icon = generic_operation
+		allowed = { original_tag = VNS }
+		visible = { country_exists = AST }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			army_experience = 15
+			add_opinion_modifier = { target = AST modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_def_harper_airbase_upgrade = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1266 }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1266 = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			air_experience = 10
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+# === 4. PACIFIC DIPLOMACY & GLOBAL FORUMS (9 decisions) ===
+VNS_diplomacy_decisions = {
+	VNS_dip_australia_uranium_contract = {
+		icon = generic_industry
+		allowed = { original_tag = VNS }
+		visible = { country_exists = AST NOT = { has_war_with = AST } }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 70
+		complete_effect = {
+			add_to_variable = { var_reactor_material_stockpile = 10000 } custom_effect_tooltip = VNS_uranium_plus_10000_tt
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = AST modifier = large_commercial_relations }
+			AST = { set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes add_opinion_modifier = { target = VNS modifier = large_commercial_relations } }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_dip_timor_training_mission = {
+		icon = generic_operation
+		allowed = { original_tag = VNS }
+		visible = { country_exists = TIM date > 2002.5.19 }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			army_experience = 10
+			add_opinion_modifier = { target = TIM modifier = military_cooperation }
+			TIM = { army_experience = 10 add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			if = { limit = { country_exists = IND } add_opinion_modifier = { target = IND modifier = diplomatic_distance } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_solomon_liaison = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { country_exists = SOL date > 2003.7.1 }
+		available = { check_variable = { treasury > 2 } }
+		fire_only_once = yes
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -2 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = SOL modifier = friendship }
+			if = { limit = { country_exists = NZL } add_opinion_modifier = { target = NZL modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_g8_summit_kalon = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { has_idea = g7_member }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = no
+		days_re_enable = 1460
+		cost = 95
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_stability = 0.02
+			every_country = {
+				limit = { has_idea = g7_member NOT = { tag = VNS } }
+				add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_asean_observer_dialogue = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 1095
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			if = { limit = { country_exists = SIN } add_opinion_modifier = { target = SIN modifier = diplomatic_proximity } }
+			if = { limit = { country_exists = PHI } add_opinion_modifier = { target = PHI modifier = diplomatic_proximity } }
+			if = { limit = { country_exists = IND } add_opinion_modifier = { target = IND modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_chip_diplomacy_kor_tai = {
+		icon = generic_industry
+		allowed = { original_tag = VNS }
+		visible = { OR = { country_exists = KOR country_exists = TAI } }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			if = { limit = { country_exists = KOR } add_opinion_modifier = { target = KOR modifier = large_commercial_relations } }
+			if = { limit = { country_exists = TAI } add_opinion_modifier = { target = TAI modifier = large_commercial_relations } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_japan_tenku_exchange = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { country_exists = JAP }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			add_stability = 0.01
+			add_opinion_modifier = { target = JAP modifier = friendship }
+			JAP = { add_opinion_modifier = { target = VNS modifier = friendship } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_france_nuclear_dialogue = {
+		icon = generic_electricity
+		allowed = { original_tag = VNS }
+		visible = { country_exists = FRA }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = yes
+		cost = 80
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_dip_france_nuclear_dialogue bonus = 0.50 uses = 1 category = CAT_nuclear }
+			add_opinion_modifier = { target = FRA modifier = diplomatic_proximity }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_dip_scs_fonops = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { country_exists = CHI }
+		available = { has_war = no }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 65
+		complete_effect = {
+			navy_experience = 15
+			add_war_support = 0.02
+			add_opinion_modifier = { target = CHI modifier = strategic_rivals }
+			if = { limit = { country_exists = USA } add_opinion_modifier = { target = USA modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+# === 5. ENERGY GRID, SCIENCE & SEMICONDUCTORS (9 decisions) ===
+VNS_science_energy_decisions = {
+	VNS_sci_vsc_wafer_line = {
+		icon = generic_industry
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1251 }
+		available = { check_variable = { treasury > 12 } }
+		fire_only_once = yes
+		cost = 115
+		complete_effect = {
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_sci_vsc_wafer_line bonus = 0.50 uses = 1 category = CAT_microchips }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_sci_pmec_reactor_unit = {
+		icon = generic_electricity
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1254 }
+		available = { check_variable = { treasury > 14 } }
+		fire_only_once = yes
+		cost = 120
+		complete_effect = {
+			set_temp_variable = { treasury_change = -14 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_nuclear_fuel_reserve = {
+		icon = generic_electricity
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 365
+		cost = 45
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_to_variable = { var_reactor_material_stockpile = 8000 } custom_effect_tooltip = VNS_uranium_plus_8000_tt
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_offshore_wind_pilot = {
+		icon = generic_electricity
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1252 }
+		available = { check_variable = { treasury > 6 } }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1252 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_battery_storage_study = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_sci_battery_storage_study bonus = 0.50 uses = 1 category = CAT_renewable_energy }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_fiber_backbone = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { owns_state = 1262 }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			1262 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_composite_materials_lab = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_sci_composite_materials_lab bonus = 0.50 uses = 1 category = CAT_composites }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_maritime_hydro_survey = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = yes
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_sci_maritime_hydro_survey bonus = 0.45 uses = 1 category = CAT_energy }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_sci_pmec_safety_review = {
+		icon = generic_electricity
+		allowed = { original_tag = VNS }
+		visible = { original_tag = VNS }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 1095
+		cost = 50
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

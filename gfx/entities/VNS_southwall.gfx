@@ -1,0 +1,8 @@
+objectTypes = {
+	pdxmesh = {
+		name = "vns_southwall_mesh"
+		file = "gfx/models/buildings/vns_southwall/vns_southwall_segment.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+}

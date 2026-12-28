@@ -1,0 +1,117 @@
+units = {
+	### Fleet Operations Command - 1st Fleet (Kalon City) ###
+	fleet = {
+		name = "First Fleet"
+		naval_base = 16536
+		task_force = {
+			name = "1st Carrier & Surface Group"
+			location = 16536
+			ship = { name = "VS Unidad" definition = helicopter_operator start_experience_factor = 0.65 equipment = { helicopter_operator_hull_2 = { amount = 1 owner = VNS version_name = "Unidad Class" } } }
+			ship = { name = "VS Independence" definition = screen_destroyer start_experience_factor = 0.65 equipment = { destroyer_hull_2 = { amount = 1 owner = VNS version_name = "Independence Class" } } }
+			ship = { name = "VS Admiral Alcántara" definition = frigate start_experience_factor = 0.60 equipment = { frigate_hull_2 = { amount = 1 owner = VNS version_name = "Admiral Alcántara Class" } } }
+			ship = { name = "VS Valente" definition = frigate start_experience_factor = 0.60 equipment = { frigate_hull_2 = { amount = 1 owner = VNS version_name = "Admiral Alcántara Class" } } }
+			ship = { name = "VS Kalon" definition = frigate start_experience_factor = 0.60 equipment = { frigate_hull_2 = { amount = 1 owner = VNS version_name = "Admiral Alcántara Class" } } }
+			ship = { name = "VS Hampton" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Cumbria" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Piedemonte" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+		}
+		task_force = {
+			name = "1st Amphibious Task Group"
+			location = 16536
+			ship = { name = "VS Yoselin Garcia" definition = helicopter_operator start_experience_factor = 0.60 equipment = { helicopter_operator_hull_1 = { amount = 1 owner = VNS version_name = "Yoselin Garcia Class" } } }
+			ship = { name = "VS Duson" definition = helicopter_operator start_experience_factor = 0.60 equipment = { helicopter_operator_hull_1 = { amount = 1 owner = VNS version_name = "Yoselin Garcia Class" } } }
+			ship = { name = "VS Newport" definition = helicopter_operator start_experience_factor = 0.55 equipment = { helicopter_operator_hull_1 = { amount = 1 owner = VNS version_name = "Newport Class" } } }
+		}
+	}
+
+	### Second Fleet & Escort Flotilla (Yorktown) ###
+	fleet = {
+		name = "Second Fleet"
+		naval_base = 16622
+		task_force = {
+			name = "9th Escort Flotilla"
+			location = 16622
+			ship = { name = "VS Lehigh" definition = frigate start_experience_factor = 0.60 equipment = { frigate_hull_2 = { amount = 1 owner = VNS version_name = "Admiral Alcántara Class" } } }
+			ship = { name = "VS Suffolk" definition = frigate start_experience_factor = 0.60 equipment = { frigate_hull_2 = { amount = 1 owner = VNS version_name = "Admiral Alcántara Class" } } }
+			ship = { name = "VS Fosse" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Hampshire" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Navarre" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Blackstone" definition = frigate start_experience_factor = 0.55 equipment = { frigate_hull_1 = { amount = 1 owner = VNS version_name = "Super-Knox Class" } } }
+			ship = { name = "VS Sword" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Sword Class MCMV" } } }
+			ship = { name = "VS Shield" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Sword Class MCMV" } } }
+		}
+	}
+
+	### Littoral Defense Flotilla (Santa Clara & New Providence) ###
+	fleet = {
+		name = "4th Littoral Defense Flotilla"
+		naval_base = 16596
+		task_force = {
+			name = "Corvette Division 41"
+			location = 16596
+			ship = { name = "VS Sabre" definition = corvette start_experience_factor = 0.60 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Sabre Class" } } }
+			ship = { name = "VS Falcon" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Pohang Class" } } }
+			ship = { name = "VS Orca" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Pohang Class" } } }
+			ship = { name = "VS Kestrel" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Pohang Class" } } }
+			ship = { name = "VS Tiger" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Pohang Class" } } }
+			ship = { name = "VS Marlin" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_2 = { amount = 1 owner = VNS version_name = "Pohang Class" } } }
+		}
+		task_force = {
+			name = "Patrol Division 42"
+			location = 16557
+			ship = { name = "VS Redeem" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Guardian" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Sentinel" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Vigilant" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Mariner" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Trident" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Tempest" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Horizon" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Redeem Class OPV" } } }
+			ship = { name = "VS Kingston" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Kingston Class OPV" } } }
+			ship = { name = "VS Veridia" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Kingston Class OPV" } } }
+			ship = { name = "VS Nelson" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Kingston Class OPV" } } }
+			ship = { name = "VS Tenku" definition = corvette start_experience_factor = 0.55 equipment = { corvette_hull_1 = { amount = 1 owner = VNS version_name = "Kingston Class OPV" } } }
+		}
+	}
+
+	### Strategic Subsurface Command (JPC Harper Island) ###
+	fleet = {
+		name = "Strategic Subsurface Command"
+		naval_base = 16630
+		task_force = {
+			name = "1st Submarine Squadron"
+			location = 16630
+			ship = { name = "VS Swordfish" definition = attack_submarine start_experience_factor = 0.65 equipment = { attack_submarine_hull_3 = { amount = 1 owner = VNS version_name = "Type-209 Class" } } }
+			ship = { name = "VS Barracuda" definition = attack_submarine start_experience_factor = 0.65 equipment = { attack_submarine_hull_3 = { amount = 1 owner = VNS version_name = "Type-209 Class" } } }
+			ship = { name = "VS Thresher" definition = attack_submarine start_experience_factor = 0.65 equipment = { attack_submarine_hull_3 = { amount = 1 owner = VNS version_name = "Type-209 Class" } } }
+			ship = { name = "VS Mako" definition = attack_submarine start_experience_factor = 0.65 equipment = { attack_submarine_hull_3 = { amount = 1 owner = VNS version_name = "Type-209 Class" } } }
+			ship = { name = "VS Oberon" definition = attack_submarine start_experience_factor = 0.55 equipment = { attack_submarine_hull_2 = { amount = 1 owner = VNS version_name = "Oberon Class" } } }
+			ship = { name = "VS Albacore" definition = attack_submarine start_experience_factor = 0.55 equipment = { attack_submarine_hull_2 = { amount = 1 owner = VNS version_name = "Oberon Class" } } }
+		}
+	}
+}
+
+instant_effect = {
+	# Active 2000 Naval Construction (7/14 dockyards active (7 free; Independence DDGs reserved for focus tree!))
+	add_equipment_production = {
+		equipment = { type = helicopter_operator_hull_2 creator = "VNS" version_name = "Jean M. Katz Class" }
+		requested_factories = 3
+		progress = 0.45
+		efficiency = 100
+		amount = 1
+	}
+	add_equipment_production = {
+		equipment = { type = frigate_hull_2 creator = "VNS" version_name = "Admiral Alcántara Class" }
+		requested_factories = 2
+		progress = 0.65
+		efficiency = 100
+		amount = 1
+	}
+	add_equipment_production = {
+		equipment = { type = helicopter_operator_hull_1 creator = "VNS" version_name = "Yoselin Garcia Class" }
+		requested_factories = 2
+		progress = 0.40
+		efficiency = 100
+		amount = 1
+	}
+}

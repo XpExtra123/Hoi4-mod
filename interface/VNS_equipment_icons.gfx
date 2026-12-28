@@ -1,0 +1,250 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_VNS_AS_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-5E_TigerII.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_AS_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-15A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_AS_Fighter3_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-15C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_MR_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-4E.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_MR_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-16A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_MR_Fighter3_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-16C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/GER/AIR/Tornado-IDS.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_L_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Hawk-T1A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_awacs_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/E-2C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_naval_plane2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/P-3C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_transport_plane1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/C-130H.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_transport_plane2_medium"
+		texturefile = "gfx/interface/technologies/CAN/AIR/DHC-6.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_small_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/POL/AIR/MiG-29A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_small_plane_strike_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-5E_TigerII.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_small_plane_strike_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-16C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_plane_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/GER/AIR/Tornado-IDS.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_plane_fighter_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-4E.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_plane_fighter_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/F-15C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_awacs_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/E-2C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_maritime_patrol_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/P-3C.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_air_transport_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/C-130H.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/Leopard-2A5.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_tank_amphibious_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/LAV-25_A1.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_tank_flame_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/Marder-1A2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_tank_artillery_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M109A2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_medium_tank_rocket_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M270.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_MBT_3_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/Leopard-2A5.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_IFV_2_medium"
+		texturefile = "gfx/interface/technologies/GER/LAND/Marder-1A2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_APC_3_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/LAV-25_A1.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_SP_arty_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M109A2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_SP_R_arty_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/M270.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_attack_helicopter_1_medium"
+		texturefile = "gfx/interface/technologies/USA/HELI/AH-1F.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_attack_helicopter_2_medium"
+		texturefile = "gfx/interface/technologies/USA/HELI/AH-64A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_transport_helicopter_1_medium"
+		texturefile = "gfx/interface/technologies/USA/HELI/UH-1H.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_transport_helicopter_2_medium"
+		texturefile = "gfx/interface/technologies/USA/HELI/UH-60L.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_infantry_weapons_2_medium"
+		texturefile = "gfx/interface/technologies/USA/INF/INF2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_infantry_weapons_3_medium"
+		texturefile = "gfx/interface/technologies/USA/INF/INF3.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_infantry_weapons_4_medium"
+		texturefile = "gfx/interface/technologies/USA/INF/INF4.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_util_vehicle_3_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/U3.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_Anti_tank_2_medium"
+		texturefile = "gfx/interface/technologies/USA/INF/TOW.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_Heavy_Anti_tank_2_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/SAT2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_Anti_Air_1_medium"
+		texturefile = "gfx/interface/technologies/USA/INF/FIM-92.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_SP_Anti_Air_1_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/AvengerWL.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_carrier_hull_2_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/CV2_Charles_de_Gaulle.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_carrier_hull_3_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/CV3.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_carrier_hull_1_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/CV1_Clemenceau.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_attack_submarine_hull_3_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/S4.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_attack_submarine_hull_4_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/S5.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_attack_submarine_hull_2_medium"
+		texturefile = "gfx/interface/technologies/GER/NAV/209.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_destroyer_hull_2_medium"
+		texturefile = "gfx/interface/technologies/USA/NAV/DDG.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_destroyer_hull_3_medium"
+		texturefile = "gfx/interface/technologies/USA/NAV/DDGX.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_frigate_hull_2_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/F3_FREMM.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_frigate_hull_1_medium"
+		texturefile = "gfx/interface/technologies/USA/NAV/Knox.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_helicopter_operator_hull_2_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_helicopter_operator_hull_1_medium"
+		texturefile = "gfx/interface/technologies/ITA/NAV/SanGiorgio.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_corvette_hull_2_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/CRV2.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_corvette_hull_1_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/PR72.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_small_plane_strike_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/KOR/AIR/KF21.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_cv_small_plane_strike_airframe_3_medium"
+		texturefile = "gfx/interface/technologies/FRA/AIR/CVMR1.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_awacs_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/E-7.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_maritime_patrol_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/USA/AIR/P-8A.dds"
+	}
+	spriteType = {
+		name = "GFX_VNS_large_plane_air_transport_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/TUR/AIR/A-330_MRTT.dds"
+	}
+}

@@ -1,0 +1,168 @@
+VNS_defense_exports = {
+	VNS_exp_phi_frigate = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { country_exists = PHI }
+		fire_only_once = yes
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			navy_experience = 15
+			PHI = {
+				add_opinion_modifier = { target = VNS modifier = military_cooperation }
+				set_temp_variable = { percent_change = 6 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_exp_tim_opv = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { country_exists = TIM }
+		fire_only_once = yes
+		cost = 50
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			navy_experience = 10
+			TIM = {
+				add_opinion_modifier = { target = VNS modifier = friendship }
+				set_temp_variable = { percent_change = 8 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_exp_sol_opv = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { country_exists = SOL }
+		fire_only_once = yes
+		cost = 45
+		complete_effect = {
+			set_temp_variable = { treasury_change = -2 } modify_treasury_effect = yes
+			add_stability = 0.01
+			SOL = {
+				add_opinion_modifier = { target = VNS modifier = friendship }
+				set_temp_variable = { percent_change = 8 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_exp_col_armor = {
+		icon = tank
+		allowed = { original_tag = VNS }
+		visible = { country_exists = COL }
+		fire_only_once = yes
+		cost = 70
+		complete_effect = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			army_experience = 15
+			COL = {
+				add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+				set_temp_variable = { percent_change = 5 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_exp_sin_radars = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { country_exists = SIN }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = 9 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_exp_sin_el bonus = 0.40 uses = 1 category = CAT_electronics }
+			SIN = {
+				add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+				set_temp_variable = { percent_change = 5 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_exp_ind_sensors = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { country_exists = IND }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			IND = {
+				add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+				set_temp_variable = { percent_change = 4 }
+				set_temp_variable = { tag_index = VNS.id }
+				set_temp_variable = { influence_target = THIS.id }
+				change_influence_percentage = yes
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	VNS_exp_kor_codev = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		visible = { country_exists = KOR }
+		fire_only_once = yes
+		cost = 85
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			air_experience = 20
+			navy_experience = 20
+			add_tech_bonus = { name = VNS_exp_kor_air bonus = 0.50 uses = 1 category = CAT_aircraft }
+			KOR = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_exp_fra_hull = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { country_exists = FRA }
+		fire_only_once = yes
+		cost = 85
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			navy_experience = 25
+			add_tech_bonus = { name = VNS_exp_fra_nav bonus = 0.50 uses = 1 category = CAT_naval }
+			FRA = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_exp_wassenaar = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { NOT = { has_idea = VNS_org_wassenaar } }
+		fire_only_once = yes
+		cost = 90
+		complete_effect = {
+			add_ideas = VNS_org_wassenaar
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_exp_artemis = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { NOT = { has_idea = VNS_org_artemis } date > 2020.1.1 }
+		fire_only_once = yes
+		cost = 80
+		complete_effect = {
+			add_ideas = VNS_org_artemis
+			if = { limit = { country_exists = USA } add_opinion_modifier = { target = USA modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+}

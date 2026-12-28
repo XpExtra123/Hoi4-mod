@@ -1,0 +1,248 @@
+characters = {
+	# === Army & Joint Command (Anglo / Hispanic / Filipino / East & SE Asian heritage) ===
+	VNS_arthur_kensford = {
+		name = "Arthur Kensford"
+		portraits = { army = { large = "gfx/leaders/generic_generals/north_america/north_america_general_1.dds" } }
+		advisor = {
+			slot = army_chief
+			idea_token = VNS_arthur_kensford
+			traits = { army_chief_planning_2 }
+			cost = 100
+			ai_will_do = { factor = 1.5 }
+		}
+		field_marshal = {
+			traits = { organizer logistics_wizard defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	VNS_tomas_reyes = {
+		name = "Tomás Reyes"
+		portraits = { army = { large = "gfx/leaders/SPR/generals/Fernando_Gutierrez.dds" } }
+		advisor = {
+			slot = high_command
+			idea_token = VNS_tomas_reyes
+			traits = { army_CombinedArms_2 }
+			cost = 100
+			ai_will_do = { factor = 1.2 }
+		}
+		corps_commander = {
+			traits = { combined_arms_expert armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	VNS_kenji_kaneshiro = {
+		name = "Kenji Kaneshiro"
+		portraits = { army = { large = "gfx/leaders/generic_generals/japan/japanese_general_1.dds" } }
+		corps_commander = {
+			traits = { naval_invader trait_cautious commando }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	VNS_rafael_mendoza = {
+		name = "Rafael Mendoza"
+		portraits = { army = { large = "gfx/leaders/CHL/Humberto_Oviedo.dds" } }
+		corps_commander = {
+			traits = { panzer_leader brilliant_strategist }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	VNS_mateo_bautista = {
+		name = "Mateo Bautista"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_3.dds" } }
+		corps_commander = {
+			traits = { infantry_leader hill_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	VNS_mei_ling_chen = {
+		name = "Wei-Chen Lin"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_7.dds" } }
+		corps_commander = {
+			traits = { trait_engineer organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	VNS_david_callahan = {
+		name = "David Callahan"
+		portraits = { army = { large = "gfx/leaders/generic_generals/north_america/north_america_general_4.dds" } }
+		advisor = {
+			slot = high_command
+			idea_token = VNS_david_callahan
+			traits = { army_artillery_2 }
+			cost = 100
+			ai_will_do = { factor = 1.0 }
+		}
+		corps_commander = {
+			traits = { artillery_officer inflexible_strategist }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	VNS_hector_morales = {
+		name = "Héctor Morales"
+		portraits = { army = { large = "gfx/leaders/generic_generals/latin_america/latin_america_general_2.dds" } }
+		corps_commander = {
+			traits = { ambusher urban_assault_specialist }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	VNS_sung_min_park = {
+		name = "Sung-Min Park"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_10.dds" } }
+		corps_commander = {
+			traits = { commando jungle_rat }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	# === Vennsan Navy (VN) ===
+	VNS_elena_alcantara = {
+		name = "Marco Alcántara"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/latin_america/latin_america_admiral_1.dds" } }
+		advisor = {
+			slot = navy_chief
+			idea_token = VNS_elena_alcantara
+			traits = { navy_chief_decisive_battle_2 }
+			cost = 100
+			ai_will_do = { factor = 1.5 }
+		}
+		navy_leader = {
+			traits = { superior_tactician fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	VNS_haruto_endo = {
+		name = "Haruto Endo"
+		portraits = { navy = { large = "gfx/leaders/JAP/admirals/adm_Shukaku_Komuta.dds" } }
+		navy_leader = {
+			traits = { air_controller aviation_enthusiast }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	VNS_graham_whitaker = {
+		name = "Graham Whitaker"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/north_america/north_america_admiral_1.dds" } }
+		navy_leader = {
+			traits = { seawolf silent_hunter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	VNS_carlos_delgado = {
+		name = "Carlos Delgado"
+		portraits = { navy = { large = "gfx/leaders/SPR/admirals/Antonio_Martorell.dds" } }
+		navy_leader = {
+			traits = { blockade_runner spotter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+	}
+	VNS_linus_tan = {
+		name = "Linus Tan"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_2.dds" } }
+		navy_leader = {
+			traits = { hunter_killer ironside }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	VNS_patricia_navarro = {
+		name = "Ricardo Navarro"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/europe/europe_admiral_2.dds" } }
+		navy_leader = {
+			traits = { caustic_personality navy_career_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+
+	# === Vennsan Air Force (VAF) & High Command ===
+	VNS_victor_holtman = {
+		name = "Victor Holtman"
+		portraits = { army = { large = "gfx/leaders/CAN/Al_Meinzinger.dds" } }
+		advisor = {
+			slot = air_chief
+			idea_token = VNS_victor_holtman
+			traits = { air_chief_reform_2 }
+			cost = 100
+			ai_will_do = { factor = 1.4 }
+		}
+	}
+	VNS_diego_herrera = {
+		name = "Diego Herrera"
+		portraits = { army = { large = "gfx/leaders/COL/Carlos_Eduardo_Bueno_Vargas.dds" } }
+		advisor = {
+			slot = high_command
+			idea_token = VNS_diego_herrera
+			traits = { air_air_superiority_2 }
+			cost = 100
+			ai_will_do = { factor = 1.1 }
+		}
+	}
+	VNS_takumi_sato = {
+		name = "Takumi Sato"
+		portraits = { army = { large = "gfx/leaders/generic_admirals/japan/japanese_admiral_2.dds" } }
+		advisor = {
+			slot = high_command
+			idea_token = VNS_takumi_sato
+			traits = { air_naval_strike_2 }
+			cost = 100
+			ai_will_do = { factor = 1.0 }
+		}
+	}
+}

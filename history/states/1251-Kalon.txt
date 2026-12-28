@@ -1,0 +1,44 @@
+state = {
+	id = 1251
+	name = "STATE_1251"
+	manpower = 9690000
+	state_category = state_12
+	resources = {
+		microchips = 4
+		steel = 8
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		victory_points = { 16536 25 } #Kalon City
+		buildings = {
+			infrastructure = 3
+			internet_station = 2
+			industrial_complex = 3
+			offices = 4
+			arms_factory = 2
+			dockyard = 4
+			air_base = 8
+			microchip_plant = 2
+			rail_terminal = 1
+			fossil_powerplant = 2
+			renewable_energy_infra = 1
+			nuclear_reactor = 1
+			enrichment_facility = 1
+			16536 = {
+				naval_base = 10
+				coastal_bunker = 3
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.45 }
+		set_variable = { hydroelectric_energy_production_var = 0.2 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 920 }
+	}
+
+	provinces = {
+		16536 16537
+	}
+}

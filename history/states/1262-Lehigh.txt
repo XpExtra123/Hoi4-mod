@@ -1,0 +1,40 @@
+state = {
+	id = 1262
+	name = "STATE_1262"
+	manpower = 7850000
+	state_category = state_11
+	resources = {
+		steel = 22
+		microchips = 2
+		composites = 1
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		victory_points = { 16607 15 } #Fairmont
+		buildings = {
+			infrastructure = 3
+			internet_station = 1
+			industrial_complex = 2
+			offices = 3
+			arms_factory = 2
+			air_base = 6
+			agriculture_district = 2
+			microchip_plant = 1
+			rail_terminal = 1
+			nuclear_reactor = 1
+			fossil_powerplant = 2
+			synthetic_refinery = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.41 }
+		set_variable = { hydroelectric_energy_production_var = 2.4 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 840 }
+	}
+
+	provinces = {
+		16607 16608 16609 16610 16611 16612 16613 16614
+	}
+}

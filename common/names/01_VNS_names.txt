@@ -1,0 +1,25 @@
+VNS = {
+	male = {
+		names = {
+			Aaron Adam Adrian Alejandro Alex Andrew Anthony Arthur Benjamin Carlos Daniel David Diego Edward Eric Ethan Fernando Gabriel George Grant
+			Henry Hugh Isaac Jack James Jason Javier John Jonathan Joseph Kenji Kevin Lawrence Leo Lucas Luis Manuel Marco Marcus Martin
+			Matthew Michael Miguel Nathan Nicholas Noah Oliver Owen Patrick Paul Peter Rafael Ricardo Robert Ryan Samuel Sebastian Simon Stephen Thomas
+			Victor Vincent William Yoselin Kenichiro Haruto Ren Daiki
+		}
+	}
+	female = {
+		names = {
+			Abigail Adriana Alice Amanda Andrea Anna Audrey Beatriz Camila Carmen Carolina Charlotte Chloe Claire Daniela Elena Elizabeth Emily Emma Evelyn
+			Gabriel Grace Hannah Isabella Jessica Julia Katherine Laura Lauren Lucia Maria Maya Melissa Mia Michelle Naomi Natalia Natalie Olivia Paula
+			Rachel Rebecca Rosa Samantha Sara Sarah Sofia Sophia Stella Teresa Valerie Victoria Yumi Haruka Sakura Mei
+		}
+	}
+	surnames = {
+		Alcántara Anderson Alvarez Bailey Bennett Brooks Carabalí Carter Castillo Chen Clark Coleman Collins Cooper Cruz Delgado Diaz Endo Fernandez Fischer
+		Flores Garcia Gonzalez Gray Gutierrez Hansen Harris Henderson Hernandez Hoffman Howard Hughes Ito Jackson James Jensen Johnson Jones Kelly Kim
+		Kobayashi Kowalski Lee Lewis Lopez Martin Martinez Mendoza Miller Morales Moreno Morgan Murphy Nakamura Navarro Nelson Nguyen Ortiz Park Patel
+		Perez Peterson Phillips Price Ramirez Reed Reyes Richardson Rivera Roberts Robinson Rodriguez Rogers Ross Ruiz Sanchez Sanders Sato Scott Silva Smith
+		Stewart Sullivan Takahashi Tanaka Taylor Thomas Torres Valente Vance Vargas Walker Ward Watson White Williams Wilson Wood Wright Yamamoto Young
+	}
+	callsigns = { "Ghost" "Valkyrie" "Hawk" "Corsair" "Pelican" "Gannet" "Red Devil" "Viper" "Wraith" "Trident" "Kestrel" }
+}

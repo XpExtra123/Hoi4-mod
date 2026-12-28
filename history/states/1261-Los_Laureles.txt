@@ -1,0 +1,43 @@
+state = {
+	id = 1261
+	name = "STATE_1261"
+	manpower = 4150000
+	state_category = state_08
+	resources = {
+		aluminium = 10
+		rubber = 6
+		steel = 8
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		victory_points = { 16596 8 } #Santa Clara
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 1
+			offices = 1
+			arms_factory = 1
+			dockyard = 2
+			air_base = 4
+			agriculture_district = 1
+			fossil_powerplant = 1
+			renewable_energy_infra = 1
+			16596 = {
+				naval_base = 6
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.47 }
+		set_variable = { hydroelectric_energy_production_var = 0.9 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { geothermal_energy_production_var = 0.02 }
+		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
+		set_variable = { productivity_state_var = 690 }
+	}
+
+	provinces = {
+		16596 16597 16598 16599 16600 16601 16602 16603 16604 16605 16606
+	}
+}

@@ -1,0 +1,11 @@
+# Keep HOI4 script, localisation (UTF-8 BOM), and map assets untouched by CRLF conversion
+* -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.bmp binary
+*.dds binary
+*.tga binary
+*.mesh binary
+*.png binary
+*.jpg binary

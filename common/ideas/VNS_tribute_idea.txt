@@ -1,0 +1,15 @@
+ideas = {
+	hidden_ideas = {
+		tribute_idea_VNS = {
+			name = VNS_tribute
+			picture = international_treaty2
+			allowed_civil_war = { always = yes }
+			targeted_modifier = {
+				tag = VNS
+				cic_to_target_factor = 0.2
+				extra_trade_to_target_factor = 0.2
+				trade_cost_for_target_factor = -0.2
+			}
+		}
+	}
+}

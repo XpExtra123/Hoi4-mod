@@ -1,0 +1,31 @@
+state = {
+	id = 1260
+	name = "STATE_1260"
+	manpower = 760000
+	state_category = state_03
+	resources = {
+		steel = 6
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		buildings = {
+			infrastructure = 1
+			dockyard = 1
+			fossil_powerplant = 1
+			16593 = {
+				coastal_bunker = 3
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.48 }
+		set_variable = { hydroelectric_energy_production_var = 0.2 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 570 }
+	}
+
+	provinces = {
+		16593 16594 16595
+	}
+}

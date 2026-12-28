@@ -1,0 +1,13 @@
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Temporary / backup / log files
+*.bak
+*.tmp
+*.log
+__pycache__/

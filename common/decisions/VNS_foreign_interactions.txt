@@ -1,0 +1,121 @@
+VNS_pacific_relations_category = {
+	FOR_vns_joint_pacific_exercise = {
+		icon = generic_naval
+		allowed = { OR = { tag = USA tag = CAN tag = AST tag = NZL } }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 3 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 50
+		complete_effect = {
+			set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+			navy_experience = 15
+			VNS = { navy_experience = 15 add_opinion_modifier = { target = ROOT modifier = military_cooperation } }
+			add_opinion_modifier = { target = VNS modifier = military_cooperation }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_semiconductor_allocation = {
+		icon = generic_industry
+		allowed = { OR = { tag = USA tag = JAP tag = KOR tag = TAI tag = GER tag = ENG } }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			VNS = { set_temp_variable = { treasury_change = 5 } modify_treasury_effect = yes }
+			add_tech_bonus = { name = FOR_vns_semiconductor_allocation bonus = 0.35 uses = 1 category = CAT_microchips }
+			add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_fra_nuclear_aerospace = {
+		icon = generic_electricity
+		allowed = { tag = FRA }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_tech_bonus = { name = FOR_vns_fra_nuclear_aerospace bonus = 0.45 uses = 1 category = CAT_nuclear }
+			add_opinion_modifier = { target = VNS modifier = military_cooperation }
+			VNS = { add_opinion_modifier = { target = FRA modifier = military_cooperation } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_seasia_maritime_training = {
+		icon = generic_operation
+		allowed = { OR = { tag = TIM tag = PHI tag = SIN } }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 2 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 45
+		complete_effect = {
+			set_temp_variable = { treasury_change = -2 } modify_treasury_effect = yes
+			navy_experience = 10
+			army_experience = 10
+			add_opinion_modifier = { target = VNS modifier = friendship }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_chi_kalon_trade_corridor = {
+		icon = generic_fundraising
+		allowed = { tag = CHI }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 4 } }
+		fire_only_once = no
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes
+			VNS = { set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes }
+			add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_chi_counter_vsc_chips = {
+		icon = generic_industry
+		allowed = { tag = CHI }
+		visible = { country_exists = VNS }
+		available = { check_variable = { treasury > 8 } }
+		fire_only_once = yes
+		cost = 80
+		complete_effect = {
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+			add_tech_bonus = { name = FOR_vns_chi_counter_vsc_chips bonus = 0.50 uses = 1 category = CAT_microchips }
+			add_opinion_modifier = { target = VNS modifier = strategic_rivals }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_ind_ease_interfet_tensions = {
+		icon = generic_political_discourse
+		allowed = { tag = IND }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { date > 2004.1.1 }
+		fire_only_once = yes
+		cost = 60
+		complete_effect = {
+			add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+			VNS = { add_opinion_modifier = { target = IND modifier = diplomatic_proximity } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	FOR_vns_sov_alexandria_talks = {
+		icon = generic_political_discourse
+		allowed = { tag = SOV }
+		visible = { country_exists = VNS NOT = { has_war_with = VNS } }
+		available = { check_variable = { treasury > 5 } }
+		fire_only_once = yes
+		cost = 85
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			VNS = { set_temp_variable = { treasury_change = 5 } modify_treasury_effect = yes add_stability = 0.02 add_opinion_modifier = { target = SOV modifier = diplomatic_proximity } }
+			add_opinion_modifier = { target = VNS modifier = diplomatic_proximity }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

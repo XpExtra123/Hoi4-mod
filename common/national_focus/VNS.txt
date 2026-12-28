@@ -1,0 +1,4281 @@
+focus_tree = {
+	id = VNS_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = VNS
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 3350 }
+
+	focus = {
+		id = VNS_millennium_republic
+		icon = GFX_vns_goal_millennium
+		x = 9
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 40
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_first_schedule_review
+		icon = goal_JAP_defend_constitution
+		x = 9
+		y = 1
+		cost = 4
+		prerequisite = { focus = VNS_millennium_republic }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = VNS_e00_hub
+		icon = GFX_vns_goal_elec_2000
+		x = 9
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_first_schedule_review }
+		available = { date > 2000.10.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_e00_nap
+		icon = GFX_vns_goal_nap
+		x = 2
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_e00_hub }
+		mutually_exclusive = { focus = VNS_e00_sdl }
+		mutually_exclusive = { focus = VNS_e00_dup }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.05 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e00_nap_dereg
+		icon = market_economy
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_e00_nap_dereg bonus = 0.40 uses = 1 category = CAT_industry }
+		}
+	}
+	focus = {
+		id = VNS_e00_nap_sec
+		icon = Generic_Soldiers_Defense
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 15
+			navy_experience = 15
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = VNS_e00_sdl
+		icon = GFX_vns_goal_sdl
+		x = 9
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_e00_hub }
+		mutually_exclusive = { focus = VNS_e00_nap }
+		mutually_exclusive = { focus = VNS_e00_dup }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.05 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e00_sdl_labor
+		icon = BRA_labor_laws
+		x = 7
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			1251 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e00_sdl_health
+		icon = generic_healthcare
+		x = 11
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_stability = 0.04
+			add_manpower = 12000
+		}
+	}
+	focus = {
+		id = VNS_e00_dup
+		icon = GFX_vns_goal_dup
+		x = 16
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_e00_hub }
+		mutually_exclusive = { focus = VNS_e00_nap }
+		mutually_exclusive = { focus = VNS_e00_sdl }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.06 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e00_dup_egov
+		icon = economic_internet
+		x = 14
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_e00_dup_egov bonus = 0.50 uses = 1 category = CAT_information_technology }
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = VNS_e00_dup_visa
+		icon = free_higher_education
+		x = 18
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_e00_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_manpower = 12000
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e05_hub
+		icon = GFX_vns_goal_elec_2005
+		x = 9
+		y = 5
+		cost = 4
+		prerequisite = { focus = VNS_e00_nap_dereg focus = VNS_e00_nap_sec focus = VNS_e00_nap_dotcom focus = VNS_e00_sdl_labor focus = VNS_e00_sdl_health focus = VNS_e00_sdl_sars focus = VNS_e00_dup_egov focus = VNS_e00_dup_visa focus = VNS_e00_dup_kcse }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = VNS_e05_nap
+		icon = conservative_par
+		x = 2
+		y = 6
+		cost = 4
+		prerequisite = { focus = VNS_e05_hub }
+		mutually_exclusive = { focus = VNS_e05_sdl }
+		mutually_exclusive = { focus = VNS_e05_dup }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e05_nap_corp
+		icon = BRA_simplify_the_tax_system
+		x = 0
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e05_nap_debt
+		icon = goal_JAP_budget_check
+		x = 4
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { debt_change = -30 } modify_debt_effect = yes
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_e05_sdl
+		icon = social_credit_score
+		x = 9
+		y = 6
+		cost = 4
+		prerequisite = { focus = VNS_e05_hub }
+		mutually_exclusive = { focus = VNS_e05_nap }
+		mutually_exclusive = { focus = VNS_e05_dup }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e05_sdl_rail
+		icon = japan_railways
+		x = 7
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+			1262 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e05_sdl_un
+		icon = white_peace
+		x = 11
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 40
+			add_opinion_modifier = { target = AST modifier = friendship }
+			add_opinion_modifier = { target = NZL modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_e05_dup
+		icon = liberal_par
+		x = 16
+		y = 6
+		cost = 4
+		prerequisite = { focus = VNS_e05_hub }
+		mutually_exclusive = { focus = VNS_e05_nap }
+		mutually_exclusive = { focus = VNS_e05_sdl }
+		mutually_exclusive = { focus = VNS_e00_break }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e05_dup_fta
+		icon = ExpandTrade
+		x = 14
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = SIN modifier = large_commercial_relations }
+			add_opinion_modifier = { target = JAP modifier = large_commercial_relations }
+		}
+	}
+	focus = {
+		id = VNS_e05_dup_open
+		icon = MEX_Purge_corrupt_judges
+		x = 18
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_e05_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = VNS_e10_hub
+		icon = GFX_vns_goal_elec_2010
+		x = 9
+		y = 8
+		cost = 4
+		prerequisite = { focus = VNS_e05_nap_corp focus = VNS_e05_nap_debt focus = VNS_e05_nap_sw focus = VNS_e05_sdl_rail focus = VNS_e05_sdl_un focus = VNS_e05_sdl_pensions focus = VNS_e05_dup_fta focus = VNS_e05_dup_open focus = VNS_e05_dup_broadband }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = VNS_e10_nap
+		icon = focus_BRA_repeale_national_security_law
+		x = 2
+		y = 9
+		cost = 4
+		prerequisite = { focus = VNS_e10_hub }
+		mutually_exclusive = { focus = VNS_e10_sdl }
+		mutually_exclusive = { focus = VNS_e10_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e10_nap_res
+		icon = gold_standard
+		x = 0
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = -25 } modify_debt_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_e10_nap_det
+		icon = focus_AST_stretch_the_fleet
+		x = 4
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			air_experience = 25
+			add_war_support = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e10_sdl
+		icon = champagne_green
+		x = 9
+		y = 9
+		cost = 4
+		prerequisite = { focus = VNS_e10_hub }
+		mutually_exclusive = { focus = VNS_e10_nap }
+		mutually_exclusive = { focus = VNS_e10_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e10_sdl_div
+		icon = generic_university
+		x = 7
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_tech_bonus = { name = VNS_e10_sdl_div bonus = 0.50 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_e10_sdl_grn
+		icon = green_biomass_plant
+		x = 11
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1253 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e10_dup
+		icon = parlamentary_reform
+		x = 16
+		y = 9
+		cost = 4
+		prerequisite = { focus = VNS_e10_hub }
+		mutually_exclusive = { focus = VNS_e10_nap }
+		mutually_exclusive = { focus = VNS_e10_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.04 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e10_dup_sil
+		icon = goal_JAP_oldman_labour
+		x = 14
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e10_dup_tel
+		icon = focus_generic_monetary_union
+		x = 18
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_e10_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e15_hub
+		icon = GFX_vns_goal_elec_2015
+		x = 9
+		y = 11
+		cost = 4
+		prerequisite = { focus = VNS_e10_nap_res focus = VNS_e10_nap_det focus = VNS_e10_nap_auster focus = VNS_e10_sdl_div focus = VNS_e10_sdl_grn focus = VNS_e10_sdl_transit focus = VNS_e10_dup_sil focus = VNS_e10_dup_tel focus = VNS_e10_dup_fintech }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = VNS_e15_nap
+		icon = parliament_box
+		x = 2
+		y = 12
+		cost = 4
+		prerequisite = { focus = VNS_e15_hub }
+		mutually_exclusive = { focus = VNS_e15_sdl }
+		mutually_exclusive = { focus = VNS_e15_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e15_nap_exp
+		icon = export_economy
+		x = 0
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 15 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e15_nap_flr
+		icon = brothers_in_arms
+		x = 4
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_war_support = 0.05
+			1263 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e15_sdl
+		icon = people_control
+		x = 9
+		y = 12
+		cost = 4
+		prerequisite = { focus = VNS_e15_hub }
+		mutually_exclusive = { focus = VNS_e15_nap }
+		mutually_exclusive = { focus = VNS_e15_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e15_sdl_hse
+		icon = BRA_public_housing_programs
+		x = 7
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e15_sdl_job
+		icon = nuclear_energy
+		x = 11
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e15_dup
+		icon = land_reform
+		x = 16
+		y = 12
+		cost = 4
+		prerequisite = { focus = VNS_e15_hub }
+		mutually_exclusive = { focus = VNS_e15_nap }
+		mutually_exclusive = { focus = VNS_e15_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e15_dup_dat
+		icon = microsoft
+		x = 14
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_e15_dup_dat bonus = 0.60 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_e15_dup_ai
+		icon = focus_baikal
+		x = 18
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_e15_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = VNS_e20_hub
+		icon = GFX_vns_goal_elec_2020
+		x = 9
+		y = 14
+		cost = 4
+		prerequisite = { focus = VNS_e15_nap_exp focus = VNS_e15_nap_flr focus = VNS_e15_nap_oil focus = VNS_e15_sdl_hse focus = VNS_e15_sdl_job focus = VNS_e15_sdl_wage focus = VNS_e15_dup_dat focus = VNS_e15_dup_ai focus = VNS_e15_dup_tariff }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = VNS_e20_nap
+		icon = Election
+		x = 2
+		y = 15
+		cost = 4
+		prerequisite = { focus = VNS_e20_hub }
+		mutually_exclusive = { focus = VNS_e20_sdl }
+		mutually_exclusive = { focus = VNS_e20_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e20_nap_shd
+		icon = better_money_on_fire
+		x = 0
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = 8 } modify_debt_effect = yes
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e20_nap_res
+		icon = economic_water_supply
+		x = 4
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = composite_plant level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e20_sdl
+		icon = KHM_democratic_coalition
+		x = 9
+		y = 15
+		cost = 4
+		prerequisite = { focus = VNS_e20_hub }
+		mutually_exclusive = { focus = VNS_e20_nap }
+		mutually_exclusive = { focus = VNS_e20_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e20_sdl_icu
+		icon = generic_hospital
+		x = 7
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.06
+			add_manpower = 12000
+		}
+	}
+	focus = {
+		id = VNS_e20_sdl_lve
+		icon = family
+		x = 11
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = VNS_e20_dup
+		icon = commie_liberty
+		x = 16
+		y = 15
+		cost = 4
+		prerequisite = { focus = VNS_e20_hub }
+		mutually_exclusive = { focus = VNS_e20_nap }
+		mutually_exclusive = { focus = VNS_e20_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.03 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_e20_dup_fin
+		icon = expand_finance_ministry
+		x = 14
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e20_dup_trc
+		icon = radar2
+		x = 18
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_e20_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_e20_dup_trc bonus = 0.60 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_e25_hub
+		icon = GFX_vns_goal_elec_2025
+		x = 9
+		y = 17
+		cost = 4
+		prerequisite = { focus = VNS_e20_nap_shd focus = VNS_e20_nap_res focus = VNS_e20_nap_ship focus = VNS_e20_sdl_icu focus = VNS_e20_sdl_lve focus = VNS_e20_sdl_rent focus = VNS_e20_dup_fin focus = VNS_e20_dup_trc focus = VNS_e20_dup_cloud }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 35
+		}
+	}
+	focus = {
+		id = VNS_e25_nap
+		icon = election2
+		x = 2
+		y = 18
+		cost = 5
+		prerequisite = { focus = VNS_e25_hub }
+		mutually_exclusive = { focus = VNS_e25_sdl }
+		mutually_exclusive = { focus = VNS_e25_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
+			add_stability = 0.04
+			add_war_support = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e25_sdl
+		icon = national_unity
+		x = 9
+		y = 18
+		cost = 5
+		prerequisite = { focus = VNS_e25_hub }
+		mutually_exclusive = { focus = VNS_e25_nap }
+		mutually_exclusive = { focus = VNS_e25_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
+			add_stability = 0.06
+		}
+	}
+	focus = {
+		id = VNS_e25_dup
+		icon = tech_sharing
+		x = 16
+		y = 18
+		cost = 5
+		prerequisite = { focus = VNS_e25_hub }
+		mutually_exclusive = { focus = VNS_e25_nap }
+		mutually_exclusive = { focus = VNS_e25_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
+			add_tech_bonus = { name = VNS_e25_dup bonus = 1.00 uses = 2 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_e00_break
+		icon = GFX_vns_goal_break_sched
+		x = 25
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_e00_hub focus = VNS_e05_hub }
+		mutually_exclusive = { focus = VNS_e00_nap }
+		mutually_exclusive = { focus = VNS_e00_sdl }
+		mutually_exclusive = { focus = VNS_e00_dup }
+		mutually_exclusive = { focus = VNS_e05_nap }
+		mutually_exclusive = { focus = VNS_e05_sdl }
+		mutually_exclusive = { focus = VNS_e05_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = 45
+			news_event = { id = vns_news.4 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_asc
+		icon = GFX_vns_goal_pra
+		x = 22
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_e00_break }
+		mutually_exclusive = { focus = VNS_alt_pdf_rev }
+		mutually_exclusive = { focus = VNS_alt_vfp_for }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 14 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 14 } set_temp_variable = { party_popularity_increase = 0.12 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_dev
+		icon = autonomy
+		x = 22
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_alt_pra_asc }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			1265 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_neu
+		icon = diplomatic_treaty
+		x = 22
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_alt_pra_dev }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = IND modifier = diplomatic_proximity }
+			add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_con
+		icon = Generic_Maritime
+		x = 22
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_alt_pra_neu }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1261 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+			1264 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_ref
+		icon = election3
+		x = 22
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_alt_pra_con }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1265 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_grd
+		icon = focus_ROM_form_peasant_militias
+		x = 22
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_alt_pra_ref }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_pct
+		icon = diplomacy
+		x = 22
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_alt_pra_grd }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_rev
+		icon = GFX_vns_goal_pdf
+		x = 25
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_e00_break }
+		mutually_exclusive = { focus = VNS_alt_pra_asc }
+		mutually_exclusive = { focus = VNS_alt_vfp_for }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 5 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 5 } set_temp_variable = { party_popularity_increase = 0.14 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+			add_stability = -0.04
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_nat
+		icon = anti_nationalism
+		x = 25
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_alt_pdf_rev }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_new_consortium_pressure } swap_ideas = { remove_idea = VNS_new_consortium_pressure add_idea = VNS_consortium_settled } }
+			1254 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_usa
+		icon = forceful_treaty
+		x = 25
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_nat }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = USA modifier = diplomatic_distance }
+			add_political_power = 60
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_wrk
+		icon = Generic_Workers_Democracy
+		x = 25
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_usa }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_5yr
+		icon = Coal_Power_Plant
+		x = 25
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_wrk }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1258 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_gsl
+		icon = renounce_treaty
+		x = 25
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_5yr }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = BRA modifier = friendship }
+			add_opinion_modifier = { target = IND modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_mrd
+		icon = coastal_fort
+		x = 25
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_alt_pdf_gsl }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1261 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			navy_experience = 25
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_for
+		icon = GFX_vns_goal_vfp
+		x = 28
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_e00_break }
+		mutually_exclusive = { focus = VNS_alt_pra_asc }
+		mutually_exclusive = { focus = VNS_alt_pdf_rev }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { rul_party_temp = 20 } change_ruling_party_effect = yes set_leader_VNS = yes
+			set_temp_variable = { party_index = 20 } set_temp_variable = { party_popularity_increase = 0.14 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
+			add_war_support = 0.08
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_aut
+		icon = Generic_Liberatian_Socialism
+		x = 28
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_alt_vfp_for }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_sw2
+		icon = city_fort
+		x = 28
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_aut }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = coastal_bunker level = 2 instant_build = yes province = 16622 } }
+			1263 = { add_building_construction = { type = coastal_bunker level = 2 instant_build = yes province = 16619 } }
+			1257 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16578 } }
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_irn
+		icon = Generic_Ultranationalist_Government
+		x = 28
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_sw2 }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 30
+			army_experience = 30
+			add_war_support = 0.06
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_svc
+		icon = conscription
+		x = 28
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_irn }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_manpower = 45000
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_ind
+		icon = army_build_rifle
+		x = 28
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_svc }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_heg
+		icon = focus_SMB_blue_water_fleet
+		x = 28
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_alt_vfp_ind }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+			add_war_support = 0.06
+		}
+	}
+	focus = {
+		id = VNS_pol_2025_charter
+		icon = goal_JAP_destroy_constitution
+		x = 9
+		y = 20
+		cost = 7
+		prerequisite = { focus = VNS_e25_nap focus = VNS_e25_sdl focus = VNS_e25_dup focus = VNS_alt_pra_pct focus = VNS_alt_pdf_mrd focus = VNS_alt_vfp_heg }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = VNS_pol_2026_senate
+		icon = elections4
+		x = 6
+		y = 21
+		cost = 6
+		prerequisite = { focus = VNS_pol_2025_charter }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_pol_2035_vision
+		icon = GFX_vns_goal_vision_2035
+		x = 12
+		y = 21
+		cost = 7
+		prerequisite = { focus = VNS_pol_2025_charter }
+		available = { date > 2026.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 25 } modify_treasury_effect = yes
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_econ_pacific_hub
+		icon = GFX_vns_goal_pacific_hub
+		x = 38
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_econ_kalon_port2
+		icon = build_airport
+		x = 35
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_econ_pacific_hub }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_vsc_300mm
+		icon = GFX_vns_goal_vsc_300
+		x = 41
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_econ_pacific_hub }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_econ_vsc_300mm bonus = 0.60 uses = 1 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_econ_hsr_spine
+		icon = GFX_vns_goal_hsr
+		x = 38
+		y = 2
+		cost = 6
+		prerequisite = { focus = VNS_econ_kalon_port2 }
+		prerequisite = { focus = VNS_econ_vsc_300mm }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+			1263 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_merch_mar
+		icon = develop_polish_shipbuilding
+		x = 34
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_econ_kalon_port2 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy_1 amount = 50 producer = VNS }
+		}
+	}
+	focus = {
+		id = VNS_econ_lehigh_fab
+		icon = economic_tech
+		x = 42
+		y = 2
+		cost = 6
+		prerequisite = { focus = VNS_econ_vsc_300mm }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_consort_audit
+		icon = GFX_vns_goal_consort_1
+		x = 34
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_econ_merch_mar }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_new_consortium_pressure } swap_ideas = { remove_idea = VNS_new_consortium_pressure add_idea = VNS_consortium_audited } }
+		}
+	}
+	focus = {
+		id = VNS_econ_veridia_fin
+		icon = economic_banks
+		x = 38
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_econ_hsr_spine }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = offices level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_comp_clust
+		icon = pepsi_factory
+		x = 42
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_econ_lehigh_fab }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = composite_plant level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_econ_comp_clust bonus = 0.50 uses = 1 category = CAT_composites }
+		}
+	}
+	focus = {
+		id = VNS_econ_steel_mills
+		icon = focus_generic_steel_mill
+		x = 34
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_econ_consort_audit }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1258 = { add_resource = { type = steel amount = 18 } }
+			1252 = { add_resource = { type = aluminium amount = 12 } }
+		}
+	}
+	focus = {
+		id = VNS_econ_agri_sec
+		icon = agriculture
+		x = 38
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_econ_veridia_fin }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1261 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } }
+			1255 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_fiber_land
+		icon = radio_communications
+		x = 42
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_econ_comp_clust }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_2004_boom
+		icon = BRA_commodities_boom
+		x = 34
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_econ_steel_mills }
+		available = { date > 2004.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_ftz_ver
+		icon = customs_union
+		x = 38
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_econ_agri_sec }
+		available = { date > 2004.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_vsc_45nm
+		icon = GFX_vns_goal_vsc_45
+		x = 42
+		y = 5
+		cost = 6
+		prerequisite = { focus = VNS_econ_fiber_land }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_econ_vsc_45nm bonus = 0.75 uses = 1 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_econ_consort_settle
+		icon = GFX_vns_goal_consort_2
+		x = 34
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_econ_2004_boom }
+		available = { date > 2006.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_consortium_audited } swap_ideas = { remove_idea = VNS_consortium_audited add_idea = VNS_consortium_settled } }
+			1254 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_venture_fund
+		icon = coins
+		x = 42
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_econ_vsc_45nm }
+		available = { date > 2006.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_econ_venture_fund bonus = 0.50 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_econ_2008_gfc
+		icon = GFX_vns_goal_gfc
+		x = 38
+		y = 7
+		cost = 4
+		prerequisite = { focus = VNS_econ_consort_settle }
+		prerequisite = { focus = VNS_econ_ftz_ver }
+		prerequisite = { focus = VNS_econ_venture_fund }
+		available = { date > 2008.9.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			country_event = { id = vns_events.15 }
+		}
+	}
+	focus = {
+		id = VNS_econ_stim_rds
+		icon = broadway
+		x = 35
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_econ_2008_gfc }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1257 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			1259 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_exp_piv
+		icon = anarchist_economy
+		x = 41
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_econ_2008_gfc }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_2012_rec
+		icon = economic_prosperity
+		x = 38
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_econ_stim_rds }
+		prerequisite = { focus = VNS_econ_exp_piv }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = -25 } modify_debt_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_econ_consort_end
+		icon = GFX_vns_goal_consort_3
+		x = 34
+		y = 10
+		cost = 7
+		prerequisite = { focus = VNS_econ_2012_rec }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_consortium_settled } remove_ideas = VNS_consortium_settled }
+			if = { limit = { has_idea = VNS_consortium_audited } remove_ideas = VNS_consortium_audited }
+			if = { limit = { has_idea = VNS_new_consortium_pressure } remove_ideas = VNS_new_consortium_pressure }
+			add_stability = 0.05
+			add_political_power = 60
+		}
+	}
+	focus = {
+		id = VNS_econ_cloud_2014
+		icon = economic_robots
+		x = 38
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_econ_2012_rec }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_cumb_log
+		icon = economic_railroads
+		x = 42
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_econ_2012_rec }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1252 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_av_hub
+		icon = nanjing_airport
+		x = 34
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_econ_consort_end }
+		available = { date > 2014.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_cptpp
+		icon = expand_trade_fleet
+		x = 38
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_econ_cloud_2014 }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = JAP modifier = large_commercial_relations }
+			add_opinion_modifier = { target = AST modifier = large_commercial_relations }
+			if = { limit = { NOT = { has_idea = VNS_org_cptpp } } add_ideas = VNS_org_cptpp }
+		}
+	}
+	focus = {
+		id = VNS_econ_robot
+		icon = focus_autoimport
+		x = 42
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_econ_cumb_log }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_econ_robot bonus = 0.75 uses = 2 category = CAT_industry }
+		}
+	}
+	focus = {
+		id = VNS_econ_vsc_14nm
+		icon = examine_foreign_science
+		x = 35
+		y = 12
+		cost = 6
+		prerequisite = { focus = VNS_econ_av_hub }
+		prerequisite = { focus = VNS_econ_cptpp }
+		available = { date > 2017.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_econ_vsc_14nm bonus = 0.75 uses = 1 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_econ_ai_7nm
+		icon = GFX_vns_goal_vsc_7nm
+		x = 41
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_econ_cptpp }
+		prerequisite = { focus = VNS_econ_robot }
+		available = { date > 2018.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_econ_ai_7nm bonus = 1.00 uses = 2 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_econ_2020_supply
+		icon = medicine
+		x = 38
+		y = 13
+		cost = 4
+		prerequisite = { focus = VNS_econ_vsc_14nm }
+		prerequisite = { focus = VNS_econ_ai_7nm }
+		available = { date > 2020.4.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			country_event = { id = vns_events.16 }
+		}
+	}
+	focus = {
+		id = VNS_econ_agritech
+		icon = farming
+		x = 34
+		y = 14
+		cost = 5
+		prerequisite = { focus = VNS_econ_2020_supply }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1255 = { add_building_construction = { type = agriculture_district level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_resil_22
+		icon = focus_generic_mineral_prospecting
+		x = 38
+		y = 14
+		cost = 6
+		prerequisite = { focus = VNS_econ_2020_supply }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1253 = { add_resource = { type = tungsten amount = 8 } add_resource = { type = chromium amount = 8 } }
+		}
+	}
+	focus = {
+		id = VNS_econ_green_ship
+		icon = uranium_imports
+		x = 42
+		y = 14
+		cost = 5
+		prerequisite = { focus = VNS_econ_2020_supply }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_euv_24
+		icon = GFX_vns_goal_vsc_euv
+		x = 34
+		y = 15
+		cost = 7
+		prerequisite = { focus = VNS_econ_agritech }
+		prerequisite = { focus = VNS_econ_resil_22 }
+		available = { date > 2024.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_econ_euv_24 bonus = 1.00 uses = 2 category = CAT_microchips }
+			news_event = { id = vns_news.7 }
+		}
+	}
+	focus = {
+		id = VNS_econ_swf_25
+		icon = GFX_vns_goal_swf
+		x = 38
+		y = 15
+		cost = 7
+		prerequisite = { focus = VNS_econ_resil_22 }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 30 } modify_treasury_effect = yes
+			set_temp_variable = { debt_change = -40 } modify_debt_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_econ_q_fab_27
+		icon = fusion_science
+		x = 42
+		y = 15
+		cost = 7
+		prerequisite = { focus = VNS_econ_resil_22 }
+		prerequisite = { focus = VNS_econ_green_ship }
+		available = { date > 2027.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_econ_q_fab_27 bonus = 1.00 uses = 2 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_en_pmec_rev
+		icon = GFX_vns_goal_pmec_rev
+		x = 52
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			add_tech_bonus = { name = VNS_en_pmec_rev bonus = 0.40 uses = 1 category = CAT_energy }
+		}
+	}
+	focus = {
+		id = VNS_en_gen3_nuc
+		icon = nuclear_banned_1
+		x = 49
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_en_pmec_rev }
+		mutually_exclusive = { focus = VNS_en_hybrid }
+		mutually_exclusive = { focus = VNS_en_wind_man }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_en_gen3_nuc bonus = 0.75 uses = 2 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_en_hybrid
+		icon = GFX_vns_goal_pmec_trans
+		x = 52
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_en_pmec_rev }
+		mutually_exclusive = { focus = VNS_en_gen3_nuc }
+		mutually_exclusive = { focus = VNS_en_wind_man }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_pmec_nuclear_baseload } swap_ideas = { remove_idea = VNS_pmec_nuclear_baseload add_idea = VNS_pmec_grid_transition } }
+		}
+	}
+	focus = {
+		id = VNS_en_wind_man
+		icon = windmills
+		x = 55
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_en_pmec_rev }
+		mutually_exclusive = { focus = VNS_en_gen3_nuc }
+		mutually_exclusive = { focus = VNS_en_hybrid }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_pmec_nuclear_baseload } swap_ideas = { remove_idea = VNS_pmec_nuclear_baseload add_idea = VNS_pmec_grid_transition } }
+			1252 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_enrich
+		icon = focus_RAJ_uranium_tipped_bullets
+		x = 49
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_en_gen3_nuc }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_to_variable = { var_reactor_material_stockpile = 15000 } custom_effect_tooltip = VNS_uranium_plus_15000_tt
+		}
+	}
+	focus = {
+		id = VNS_en_intertie
+		icon = national_grid
+		x = 52
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_en_hybrid }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1257 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_rooftop
+		icon = solar_bill
+		x = 55
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_en_wind_man }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1253 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_epr2
+		icon = goal_JAP_no_nukepowerplant
+		x = 49
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_en_enrich }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_bess
+		icon = goal_JAP_restart_nukepowerplant
+		x = 52
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_en_intertie }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_bess bonus = 0.60 uses = 1 category = CAT_renewable_energy }
+		}
+	}
+	focus = {
+		id = VNS_en_turb_plt
+		icon = powerplant
+		x = 55
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_en_rooftop }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1252 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_lng
+		icon = generic_gas
+		x = 50
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_en_epr2 focus = VNS_en_bess focus = VNS_en_turb_plt }
+		available = { date > 2007.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = fossil_powerplant level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_hydro
+		icon = hydroelectric
+		x = 54
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_en_epr2 focus = VNS_en_bess focus = VNS_en_turb_plt }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1258 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_audit_11
+		icon = examine_foreign_laws
+		x = 52
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_en_lng }
+		prerequisite = { focus = VNS_en_hydro }
+		available = { date > 2011.3.11 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_tech_bonus = { name = VNS_en_audit_11 bonus = 0.50 uses = 1 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_en_cyber_g
+		icon = goal_JAP_protect_science
+		x = 49
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_en_audit_11 }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_cyber_g bonus = 0.50 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_en_geo
+		icon = nuclear_rector
+		x = 52
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_en_audit_11 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1265 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_repo
+		icon = recycle_waste
+		x = 55
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_en_audit_11 }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_to_variable = { var_reactor_material_stockpile = 8000 } custom_effect_tooltip = VNS_uranium_plus_8000_tt
+		}
+	}
+	focus = {
+		id = VNS_en_rebalance
+		icon = GFX_vns_goal_pmec_reb
+		x = 52
+		y = 7
+		cost = 7
+		prerequisite = { focus = VNS_en_cyber_g }
+		prerequisite = { focus = VNS_en_geo }
+		prerequisite = { focus = VNS_en_repo }
+		available = { date > 2015.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_pmec_grid_transition } swap_ideas = { remove_idea = VNS_pmec_grid_transition add_idea = VNS_sovereign_grid_rebalanced } }
+			if = { limit = { has_idea = VNS_pmec_nuclear_baseload } swap_ideas = { remove_idea = VNS_pmec_nuclear_baseload add_idea = VNS_sovereign_grid_rebalanced } }
+		}
+	}
+	focus = {
+		id = VNS_en_h2
+		icon = hydroelectric2
+		x = 49
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_en_rebalance }
+		available = { date > 2017.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_h2 bonus = 0.60 uses = 1 category = CAT_energy }
+		}
+	}
+	focus = {
+		id = VNS_en_wave
+		icon = Hydro_sheep
+		x = 55
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_en_rebalance }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1260 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_smr
+		icon = GFX_vns_goal_smr
+		x = 52
+		y = 9
+		cost = 7
+		prerequisite = { focus = VNS_en_h2 }
+		prerequisite = { focus = VNS_en_wave }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1258 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_en_smr bonus = 1.00 uses = 1 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_en_smart
+		icon = goal_JAP_secret_science
+		x = 49
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_en_smr }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_smart bonus = 0.60 uses = 1 category = CAT_energy }
+		}
+	}
+	focus = {
+		id = VNS_en_fus
+		icon = oil_green
+		x = 55
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_en_smr }
+		available = { date > 2023.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_fus bonus = 1.00 uses = 1 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_en_nzero
+		icon = GFX_vns_goal_netzero
+		x = 52
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_en_smart }
+		prerequisite = { focus = VNS_en_fus }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			add_stability = 0.05
+			news_event = { id = vns_news.6 }
+		}
+	}
+	focus = {
+		id = VNS_en_subsea_exp
+		icon = focus_JAP_a_green_persimmon
+		x = 52
+		y = 12
+		cost = 6
+		prerequisite = { focus = VNS_en_nzero }
+		available = { date > 2027.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 22 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = PHI modifier = large_commercial_relations }
+		}
+	}
+	focus = {
+		id = VNS_mil_data_wp
+		icon = GFX_vns_goal_data_wp
+		x = 68
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 15
+			navy_experience = 15
+			air_experience = 15
+		}
+	}
+	focus = {
+		id = VNS_mil_ret_pay
+		icon = GFX_vns_goal_ret_1
+		x = 68
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_mil_data_wp }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_technical_retention_crunch } swap_ideas = { remove_idea = VNS_technical_retention_crunch add_idea = VNS_retention_pay_reform } }
+		}
+	}
+	focus = {
+		id = VNS_vn_fleet_plan
+		icon = focus_generic_large_navy
+		x = 62
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_mil_ret_pay }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = { name = VNS_vn_fleet_plan bonus = 0.50 uses = 1 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_vn_indep_ddg
+		icon = GFX_vns_goal_ddg
+		x = 60
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_vn_fleet_plan }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_equipment_production = { equipment = { type = destroyer_hull_2 creator = "VNS" version_name = "Independence Class" } name = "VS Liberty" requested_factories = 4 progress = 0.35 efficiency = 80 amount = 1 }
+			add_equipment_production = { equipment = { type = destroyer_hull_2 creator = "VNS" version_name = "Independence Class" } name = "VS Republic" requested_factories = 3 progress = 0.15 efficiency = 80 amount = 1 }
+		}
+	}
+	focus = {
+		id = VNS_vn_alc_b2
+		icon = GFX_vns_goal_alcantara
+		x = 64
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_vn_fleet_plan }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_production = { equipment = { type = frigate_hull_2 creator = "VNS" version_name = "Admiral Alcántara Class" } name = "VS Mendoza" requested_factories = 2 progress = 0.25 efficiency = 75 amount = 1 }
+			add_equipment_production = { equipment = { type = frigate_hull_2 creator = "VNS" version_name = "Admiral Alcántara Class" } name = "VS Callahan" requested_factories = 2 progress = 0.15 efficiency = 75 amount = 1 }
+		}
+	}
+	focus = {
+		id = VNS_vn_cdg_coop
+		icon = GFX_vns_goal_cdg
+		x = 60
+		y = 4
+		cost = 6
+		prerequisite = { focus = VNS_vn_indep_ddg }
+		available = { date > 2004.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vn_cdg_coop bonus = 0.75 uses = 2 category = CAT_naval }
+			add_opinion_modifier = { target = FRA modifier = military_cooperation }
+		}
+	}
+	focus = {
+		id = VNS_vn_sov_ssk
+		icon = GFX_vns_goal_sovereign_ssk
+		x = 64
+		y = 4
+		cost = 6
+		prerequisite = { focus = VNS_vn_alc_b2 }
+		available = { date > 2004.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			create_equipment_variant = {
+			name = "Sovereign Class"
+			type = attack_submarine_hull_3
+			icon = "gfx/interface/technologies/GRE/NAV/T214.dds"
+			name_group = VNS_SS_HISTORICAL
+			parent_version = 0
+			modules = {
+			fixed_ship_engine_slot = module_sub_diesel_electric_power
+			fixed_ship_radar_slot = module_sonar_4
+			fixed_ship_auxillary_slot_3 = module_fuel_tank
+			fixed_ship_auxillary_slot_2 = module_sub_esm_1
+			fixed_ship_auxillary_slot_1 = module_torpedoes_2
+			fixed_ship_auxillary_slot = module_torpedoes_2
+			fixed_ship_battery_slot = module_anti_ship_torpedoes_2
+			}
+			}
+			add_equipment_production = { equipment = { type = attack_submarine_hull_3 creator = "VNS" version_name = "Sovereign Class" } name = "VS Sovereign" requested_factories = 3 progress = 0.10 efficiency = 65 amount = 1 }
+			if = { limit = { country_exists = KOR } add_opinion_modifier = { target = KOR modifier = military_cooperation } }
+		}
+	}
+	focus = {
+		id = VNS_vn_209_mlu
+		icon = Generic_Submarine2
+		x = 64
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_vn_sov_ssk }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = { name = VNS_vn_209_mlu bonus = 0.50 uses = 1 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_vn_mcm
+		icon = focus_generic_sway_navy
+		x = 60
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_vn_cdg_coop }
+		available = { date > 2007.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1261 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+			navy_experience = 20
+		}
+	}
+	focus = {
+		id = VNS_vn_pacifica_carrier
+		icon = GFX_vns_goal_pacifica
+		x = 60
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_vn_mcm }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			country_event = { id = vns_events.11 }
+			news_event = { id = vns_news.1 }
+			if = { limit = { country_exists = CHI } CHI = { country_event = { id = vns_events.39 days = 5 } } }
+			if = { limit = { country_exists = FRA } FRA = { country_event = { id = vns_events.42 days = 4 } } }
+		}
+	}
+	focus = {
+		id = VNS_vn_kalon_ssn
+		icon = GFX_vns_goal_kalon_ssn
+		x = 64
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_vn_209_mlu }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vn_kalon_ssn bonus = 0.80 uses = 1 category = CAT_naval }
+			country_event = { id = vns_events.13 }
+			news_event = { id = vns_news.2 }
+		}
+	}
+	focus = {
+		id = VNS_vn_aor
+		icon = focus_generic_offshore_oil_rig
+		x = 60
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_vn_pacifica_carrier }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy_1 amount = 60 producer = VNS }
+		}
+	}
+	focus = {
+		id = VNS_vn_nuc_safe
+		icon = green_projects
+		x = 64
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_vn_kalon_ssn }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+			add_tech_bonus = { name = VNS_vn_nuc_safe bonus = 0.60 uses = 1 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_vn_resolute_carrier
+		icon = GFX_vns_goal_resolute
+		x = 62
+		y = 8
+		cost = 7
+		prerequisite = { focus = VNS_vn_aor }
+		prerequisite = { focus = VNS_vn_nuc_safe }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 40
+			country_event = { id = vns_events.14 }
+			news_event = { id = vns_news.8 }
+			if = { limit = { country_exists = JAP } JAP = { country_event = { id = vns_events.43 days = 5 } } }
+		}
+	}
+	focus = {
+		id = VNS_vn_lsd_b2
+		icon = GFX_vns_goal_lsd
+		x = 60
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_vn_resolute_carrier }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			create_equipment_variant = {
+			name = "Harper Class"
+			type = helicopter_operator_hull_2
+			name_group = VNS_CV_HISTORICAL
+			parent_version = 0
+			modules = {
+			fixed_ship_engine_slot = module_surface_jet_turbine_power
+			fixed_ship_fire_control_system_slot = module_digital_integrated_fire_control
+			fixed_ship_radar_slot = module_radar_3
+			fixed_ship_auxillary_slot_3 = module_fuel_tank
+			fixed_ship_auxillary_slot_2 = module_ram_3
+			fixed_ship_auxillary_slot = module_ram_3
+			fixed_ship_battery_slot = module_light_flight_deck_1
+			front_1_custom_slot = module_helipads_2
+			mid_1_custom_slot = module_helipads_2
+			rear_1_custom_slot = module_fuel_tank
+			icon = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
+			}
+			}
+			add_equipment_production = { equipment = { type = helicopter_operator_hull_2 creator = "VNS" version_name = "Harper Class" } name = "VS Harper" requested_factories = 3 progress = 0.25 efficiency = 75 amount = 1 }
+		}
+	}
+	focus = {
+		id = VNS_vn_ffgx
+		icon = battleships
+		x = 64
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_vn_resolute_carrier }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vn_ffgx bonus = 0.85 uses = 2 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_vn_usv
+		icon = Generic_Submarine_Drone
+		x = 60
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_vn_lsd_b2 }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vn_usv bonus = 0.80 uses = 1 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_vn_hyp_vls
+		icon = guided_missile
+		x = 64
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_vn_ffgx }
+		available = { date > 2024.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 35
+			add_war_support = 0.04
+		}
+	}
+	focus = {
+		id = VNS_vaf_mod
+		icon = airforce_base_1
+		x = 68
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_mil_ret_pay }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = { name = VNS_vaf_mod bonus = 0.50 uses = 1 category = CAT_aircraft }
+		}
+	}
+	focus = {
+		id = VNS_vaf_f16
+		icon = GFX_vns_goal_f16
+		x = 66
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_vaf_mod }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = small_plane_strike_airframe_2 amount = 12 producer = VNS variant_name = "F-16C Fighting Falcon" }
+		}
+	}
+	focus = {
+		id = VNS_vaf_ec12
+		icon = GFX_vns_goal_ec12
+		x = 70
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_vaf_mod }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = large_plane_awacs_airframe_1 amount = 2 producer = VNS variant_name = "EC-12 Zeus" }
+			add_tech_bonus = { name = VNS_vaf_ec12 bonus = 0.60 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_vaf_kc12
+		icon = Generic_Transport_Aircraft
+		x = 66
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_vaf_f16 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 6 producer = VNS variant_name = "C-12A Ranger" }
+		}
+	}
+	focus = {
+		id = VNS_vaf_admc
+		icon = mlw_sam_sites
+		x = 70
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_vaf_ec12 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = anti_air_building level = 1 instant_build = yes } }
+			1264 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_mil_ret_pipe
+		icon = GFX_vns_goal_ret_2
+		x = 68
+		y = 5
+		cost = 6
+		prerequisite = { focus = VNS_vaf_kc12 }
+		prerequisite = { focus = VNS_vaf_admc }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_retention_pay_reform } swap_ideas = { remove_idea = VNS_retention_pay_reform add_idea = VNS_retention_pipeline } }
+		}
+	}
+	focus = {
+		id = VNS_vaf_f15va
+		icon = eagle44
+		x = 66
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_mil_ret_pipe }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = { name = VNS_vaf_f15va bonus = 0.60 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_vaf_pac3
+		icon = patriot
+		x = 70
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_mil_ret_pipe }
+		available = { date > 2006.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = anti_air_building level = 1 instant_build = yes } }
+			1262 = { add_building_construction = { type = anti_air_building level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_vaf_jsf_entry
+		icon = GFX_vns_goal_f35
+		x = 68
+		y = 7
+		cost = 6
+		prerequisite = { focus = VNS_vaf_f15va }
+		prerequisite = { focus = VNS_vaf_pac3 }
+		available = { date > 2008.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = USA modifier = military_cooperation }
+			country_event = { id = vns_events.12 }
+			news_event = { id = vns_news.3 }
+			if = { limit = { country_exists = KOR } KOR = { country_event = { id = vns_events.41 days = 4 } } }
+		}
+	}
+	focus = {
+		id = VNS_vaf_e100
+		icon = african_planes
+		x = 66
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_vaf_jsf_entry }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vaf_e100 bonus = 0.75 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_vaf_p8
+		icon = fighter_plane
+		x = 70
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_vaf_jsf_entry }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = { name = VNS_vaf_p8 bonus = 0.75 uses = 1 category = CAT_aircraft }
+		}
+	}
+	focus = {
+		id = VNS_mil_ret_corps
+		icon = GFX_vns_goal_ret_3
+		x = 68
+		y = 9
+		cost = 7
+		prerequisite = { focus = VNS_vaf_e100 }
+		prerequisite = { focus = VNS_vaf_p8 }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_retention_pipeline } swap_ideas = { remove_idea = VNS_retention_pipeline add_idea = VNS_retained_technical_corps } }
+			if = { limit = { has_idea = VNS_retention_pay_reform } swap_ideas = { remove_idea = VNS_retention_pay_reform add_idea = VNS_retained_technical_corps } }
+			if = { limit = { has_idea = VNS_technical_retention_crunch } swap_ideas = { remove_idea = VNS_technical_retention_crunch add_idea = VNS_retained_technical_corps } }
+		}
+	}
+	focus = {
+		id = VNS_vaf_scoc
+		icon = GFX_vns_goal_scoc
+		x = 68
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_mil_ret_corps }
+		available = { date > 2015.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vaf_scoc bonus = 0.75 uses = 2 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_vaf_rq4
+		icon = drone
+		x = 66
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_vaf_scoc }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1266 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			air_experience = 25
+		}
+	}
+	focus = {
+		id = VNS_vaf_ucav
+		icon = drone2
+		x = 70
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_vaf_scoc }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vaf_ucav bonus = 1.00 uses = 1 category = CAT_aircraft }
+		}
+	}
+	focus = {
+		id = VNS_vaf_6gen
+		icon = escort_fighters
+		x = 68
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_vaf_rq4 }
+		prerequisite = { focus = VNS_vaf_ucav }
+		available = { date > 2026.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vaf_6gen bonus = 1.00 uses = 2 category = CAT_aircraft }
+		}
+	}
+	focus = {
+		id = VNS_va_landcom
+		icon = Focus_Infantry_Equipment
+		x = 74
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_mil_ret_pay }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = VNS_va_t1
+		icon = GFX_vns_goal_t1
+		x = 72
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_va_landcom }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_equipment_to_stockpile = { type = medium_tank_chassis_1 amount = 30 producer = VNS variant_name = "T1 Sentinel" }
+		}
+	}
+	focus = {
+		id = VNS_va_mec
+		icon = legacy_of_marines
+		x = 76
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_va_landcom }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_va_mec bonus = 0.50 uses = 1 category = CAT_infantry }
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = VNS_va_sw05
+		icon = GFX_vns_goal_southwall_05
+		x = 72
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_va_t1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
+			1260 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16593 } }
+		}
+	}
+	focus = {
+		id = VNS_va_vsoc
+		icon = focus_SMB_special_forces_option_1
+		x = 76
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_va_mec }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 4000
+		}
+	}
+	focus = {
+		id = VNS_va_himars
+		icon = artillery2
+		x = 74
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_va_sw05 }
+		prerequisite = { focus = VNS_va_vsoc }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = medium_tank_rocket_chassis_1 amount = 18 producer = VNS variant_name = "M270 MLRS" }
+		}
+	}
+	focus = {
+		id = VNS_va_ch17
+		icon = Generic_Attack_Helicopter
+		x = 74
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_va_himars }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = { name = VNS_va_ch17 bonus = 0.60 uses = 1 category = CAT_infantry }
+		}
+	}
+	focus = {
+		id = VNS_va_t1a2
+		icon = explosion_with_badass_tank
+		x = 72
+		y = 7
+		cost = 6
+		prerequisite = { focus = VNS_va_ch17 }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_va_t1a2 bonus = 0.75 uses = 2 category = CAT_armor }
+		}
+	}
+	focus = {
+		id = VNS_va_res
+		icon = Focus_Rifle_Production
+		x = 76
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_va_ch17 }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_manpower = 25000
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = VNS_va_viper
+		icon = GFX_vns_goal_viper
+		x = 74
+		y = 8
+		cost = 7
+		prerequisite = { focus = VNS_va_t1a2 }
+		prerequisite = { focus = VNS_va_res }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_va_viper bonus = 0.75 uses = 1 category = CAT_armor }
+		}
+	}
+	focus = {
+		id = VNS_va_cybew
+		icon = BRA_mensalao_new
+		x = 72
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_va_viper }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_va_cybew bonus = 0.75 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_va_amphib
+		icon = generic_landing_ship
+		x = 76
+		y = 9
+		cost = 6
+		prerequisite = { focus = VNS_va_viper }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 30
+			navy_experience = 30
+		}
+	}
+	focus = {
+		id = VNS_va_sw20
+		icon = military_fort
+		x = 74
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_va_cybew }
+		prerequisite = { focus = VNS_va_amphib }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
+			1263 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16619 } }
+		}
+	}
+	focus = {
+		id = VNS_fp_charter
+		icon = maritime_trade
+		x = 85
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 25
+			add_opinion_modifier = { target = AST modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_wot
+		icon = treaty
+		x = 81
+		y = 1
+		cost = 4
+		prerequisite = { focus = VNS_fp_charter }
+		available = { date > 2001.9.12 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_war_support = 0.04
+			add_opinion_modifier = { target = USA modifier = military_cooperation }
+		}
+	}
+	focus = {
+		id = VNS_fp_timor
+		icon = focus_RAJ_tryst_with_destiny_hand
+		x = 85
+		y = 1
+		cost = 4
+		prerequisite = { focus = VNS_fp_charter }
+		available = { date > 2002.5.19 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = TIM modifier = friendship }
+			TIM = { add_opinion_modifier = { target = VNS modifier = friendship } }
+			add_stability = 0.02
+			army_experience = 15
+			set_temp_variable = { treasury_change = -2 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_fp_ramsi
+		icon = un_pko
+		x = 89
+		y = 1
+		cost = 4
+		prerequisite = { focus = VNS_fp_charter }
+		available = { date > 2003.7.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 15
+			add_opinion_modifier = { target = SOL modifier = friendship }
+			add_opinion_modifier = { target = NZL modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_iraq_no
+		icon = Focus_AUS_lawmaking_leniency
+		x = 80
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_fp_wot }
+		mutually_exclusive = { focus = VNS_fp_iraq_yes }
+		available = { date > 2003.3.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_opinion_modifier = { target = FRA modifier = friendship }
+			add_opinion_modifier = { target = GER modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_iraq_yes
+		icon = coalition_army
+		x = 82
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_fp_wot }
+		mutually_exclusive = { focus = VNS_fp_iraq_no }
+		available = { date > 2003.3.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = -0.04
+			army_experience = 25
+			add_opinion_modifier = { target = USA modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_tsunami
+		icon = generic_hospital2
+		x = 85
+		y = 2
+		cost = 4
+		prerequisite = { focus = VNS_fp_timor }
+		available = { date > 2004.12.26 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = IND modifier = friendship }
+			add_political_power = 35
+		}
+	}
+	focus = {
+		id = VNS_fp_phi_vfa
+		icon = tripartite_pact
+		x = 89
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_fp_ramsi }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = PHI modifier = military_cooperation }
+			PHI = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			navy_experience = 20
+			1266 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_fp_five_eyes
+		icon = GFX_vns_goal_five_eyes
+		x = 81
+		y = 3
+		cost = 6
+		prerequisite = { focus = VNS_fp_iraq_no focus = VNS_fp_iraq_yes }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_ideas = VNS_five_eyes_partner
+			add_opinion_modifier = { target = CHI modifier = strategic_rivals }
+			if = { limit = { country_exists = USA } USA = { country_event = { id = vns_events.40 days = 4 } } }
+		}
+	}
+	focus = {
+		id = VNS_fp_tokyo
+		icon = treaty2
+		x = 85
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_fp_tsunami }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = JAP modifier = military_cooperation }
+			JAP = { add_opinion_modifier = { target = VNS modifier = military_cooperation } }
+			navy_experience = 20
+			add_tech_bonus = { name = VNS_fp_tokyo_asw bonus = 0.50 uses = 1 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_fp_eu
+		icon = focus_generic_arms_trade
+		x = 89
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_fp_phi_vfa }
+		available = { date > 2007.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = large_commercial_relations }
+			add_opinion_modifier = { target = FRA modifier = large_commercial_relations }
+			add_opinion_modifier = { target = ITA modifier = large_commercial_relations }
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_fp_eu_sci bonus = 0.50 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_fp_ctf151
+		icon = navy
+		x = 81
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_fp_five_eyes }
+		available = { date > 2009.1.8 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			set_country_flag = vns_ctf151_active
+		}
+	}
+	focus = {
+		id = VNS_fp_alex_rec
+		icon = treaty3
+		x = 84
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_fp_tokyo }
+		mutually_exclusive = { focus = VNS_fp_alex_det }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = SOV modifier = diplomatic_proximity }
+		}
+	}
+	focus = {
+		id = VNS_fp_alex_det
+		icon = GFX_vns_goal_alexandria
+		x = 86
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_fp_tokyo }
+		mutually_exclusive = { focus = VNS_fp_alex_rec }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 30
+			add_war_support = 0.04
+			add_opinion_modifier = { target = SOV modifier = strategic_rivals }
+			if = { limit = { country_exists = SOV } SOV = { country_event = { id = vns_events.44 days = 5 } } }
+		}
+	}
+	focus = {
+		id = VNS_fp_indo
+		icon = treaty4
+		x = 89
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_fp_eu }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = IND modifier = diplomatic_proximity }
+			IND = { add_opinion_modifier = { target = VNS modifier = diplomatic_proximity } }
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			add_stability = 0.02
+			add_equipment_to_stockpile = { type = convoy_1 amount = 25 producer = VNS }
+		}
+	}
+	focus = {
+		id = VNS_fp_kaneshiro
+		icon = GFX_vns_goal_kaneshiro
+		x = 81
+		y = 5
+		cost = 7
+		prerequisite = { focus = VNS_fp_ctf151 }
+		available = { date > 2011.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_ideas = VNS_kaneshiro_gateway
+			add_opinion_modifier = { target = DJI modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_tohoku
+		icon = welfare
+		x = 85
+		y = 5
+		cost = 4
+		prerequisite = { focus = VNS_fp_alex_rec focus = VNS_fp_alex_det }
+		available = { date > 2011.3.12 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = JAP modifier = friendship }
+			add_opinion_modifier = { target = NZL modifier = friendship }
+			add_stability = 0.03
+			air_experience = 15
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_fp_kjv
+		icon = volunteer_alliance
+		x = 89
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_fp_indo }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = KOR modifier = friendship }
+			add_opinion_modifier = { target = JAP modifier = friendship }
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_fp_kjv_chip bonus = 0.45 uses = 1 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_fp_isis
+		icon = bombers
+		x = 81
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_fp_kaneshiro }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 30
+			add_opinion_modifier = { target = USA modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_us15
+		icon = focus_ETH_callout_to_the_world
+		x = 85
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_fp_tohoku }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = USA modifier = military_cooperation }
+			add_tech_bonus = { name = VNS_fp_us15 bonus = 0.60 uses = 1 category = CAT_aircraft }
+		}
+	}
+	focus = {
+		id = VNS_fp_taiwan
+		icon = intelligence_exchange
+		x = 89
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_fp_kjv }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = TAI modifier = friendship }
+			add_war_support = 0.04
+			1266 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			navy_experience = 20
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa
+		icon = confirm_non_block_status
+		x = 81
+		y = 7
+		cost = 7
+		prerequisite = { focus = VNS_fp_isis }
+		available = { date > 2017.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_global_flag = gspa_formed
+			set_rule = { can_create_factions = yes }
+			if = {
+				limit = { is_in_faction = no }
+				create_faction_from_template = faction_template_gspa
+			}
+			add_political_power = 75
+			if = { limit = { country_exists = PHI } PHI = { country_event = { id = vns_events.48 days = 5 } } }
+			if = { limit = { country_exists = GEO } GEO = { country_event = { id = vns_events.48 days = 7 } } }
+			if = { limit = { country_exists = UKR } UKR = { country_event = { id = vns_events.48 days = 9 } } }
+			every_country = {
+				limit = {
+					OR = {
+						tag = JAP tag = AST tag = USA tag = IND tag = SWE tag = VIE
+						tag = KOR tag = BRA tag = CHL tag = SIN tag = MEX
+						tag = FRA tag = GER tag = ENG tag = ITA tag = POL tag = HOL tag = SPR
+					}
+				}
+				country_event = { id = vns_events.49 days = 12 }
+			}
+			if = { limit = { country_exists = CHI } CHI = { country_event = { id = vns_events.50 days = 6 } } }
+			if = { limit = { country_exists = SOV } SOV = { country_event = { id = vns_events.51 days = 8 } } }
+			if = { limit = { country_exists = USA } USA = { country_event = { id = vns_events.52 days = 4 } } }
+			news_event = { id = vns_news.5 }
+		}
+	}
+	focus = {
+		id = VNS_fp_ipmda
+		icon = weaponized_satellites
+		x = 85
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_fp_us15 }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = AST modifier = military_cooperation }
+			add_opinion_modifier = { target = PHI modifier = friendship }
+			1254 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_fp_ipmda_sat bonus = 0.50 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_fp_vax
+		icon = medicine2
+		x = 89
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_fp_taiwan }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = TIM modifier = friendship }
+			add_opinion_modifier = { target = SOL modifier = friendship }
+			add_stability = 0.04
+			add_political_power = 40
+			set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_fp_aukus
+		icon = goal_JAP_secret_science2
+		x = 83
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_fp_gspa }
+		prerequisite = { focus = VNS_fp_ipmda }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = ENG modifier = military_cooperation }
+			add_tech_bonus = { name = VNS_fp_aukus bonus = 0.80 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_fp_redsea
+		icon = navy2
+		x = 87
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_fp_ipmda }
+		prerequisite = { focus = VNS_fp_vax }
+		available = { date > 2023.12.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 35
+			add_opinion_modifier = { target = USA modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_fp_arctic
+		icon = police_funding_bonus
+		x = 83
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_fp_aukus }
+		available = { date > 2024.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 45
+			add_opinion_modifier = { target = CAN modifier = friendship }
+			add_equipment_to_stockpile = { type = convoy_1 amount = 30 producer = VNS }
+			navy_experience = 15
+			if = { limit = { NOT = { has_idea = arctic_observer_status } } add_ideas = arctic_observer_status }
+		}
+	}
+	focus = {
+		id = VNS_fp_fonop
+		icon = navy3
+		x = 87
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_fp_redsea }
+		available = { date > 2025.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 30
+			add_opinion_modifier = { target = PHI modifier = military_cooperation }
+			add_war_support = 0.03
+			set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_fp_chipall
+		icon = ethiopia_karuturi_global
+		x = 85
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_fp_arctic }
+		prerequisite = { focus = VNS_fp_fonop }
+		available = { date > 2026.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_fp_chipall bonus = 1.00 uses = 2 category = CAT_microchips }
+		}
+	}
+	focus = {
+		id = VNS_fp_2028
+		icon = asian_union
+		x = 85
+		y = 11
+		cost = 7
+		prerequisite = { focus = VNS_fp_chipall }
+		available = { date > 2028.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_soc_civic
+		icon = agriculture2
+		x = 98
+		y = 0
+		cost = 4
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_soc_tenku_cmp
+		icon = elections_01
+		x = 96
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_soc_civic }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1265 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_soc_tagalog
+		icon = GFX_vns_goal_tagalog
+		x = 100
+		y = 1
+		cost = 5
+		prerequisite = { focus = VNS_soc_civic }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_three_communities } swap_ideas = { remove_idea = VNS_three_communities add_idea = VNS_three_communities_recognized } }
+			add_opinion_modifier = { target = PHI modifier = friendship }
+		}
+	}
+	focus = {
+		id = VNS_soc_jpc
+		icon = GFX_vns_goal_harper
+		x = 96
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_soc_tenku_cmp }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1266 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } add_building_construction = { type = air_base level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_soc_univ
+		icon = economic_sciencer
+		x = 100
+		y = 2
+		cost = 5
+		prerequisite = { focus = VNS_soc_tagalog }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_soc_univ bonus = 0.60 uses = 2 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_soc_york
+		icon = focus_generic_naval_invasion
+		x = 96
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_soc_jpc }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.02
+		}
+	}
+	focus = {
+		id = VNS_soc_typhoon
+		icon = BRA_libertarian_economics
+		x = 100
+		y = 3
+		cost = 5
+		prerequisite = { focus = VNS_soc_univ }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1261 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_soc_od_int
+		icon = GFX_vns_goal_open_door
+		x = 96
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_soc_york }
+		available = { date > 2005.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_open_door_pacific_refuge } swap_ideas = { remove_idea = VNS_open_door_pacific_refuge add_idea = VNS_open_door_integrated } }
+		}
+	}
+	focus = {
+		id = VNS_soc_biling
+		icon = one_language_state
+		x = 100
+		y = 4
+		cost = 5
+		prerequisite = { focus = VNS_soc_typhoon }
+		available = { date > 2007.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_three_communities_recognized } swap_ideas = { remove_idea = VNS_three_communities_recognized add_idea = VNS_three_communities_courts } }
+		}
+	}
+	focus = {
+		id = VNS_soc_house
+		icon = focus_JAP_a_functionalist_housing_policy
+		x = 96
+		y = 5
+		cost = 5
+		prerequisite = { focus = VNS_soc_od_int }
+		available = { date > 2008.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = VNS_soc_space_ed
+		icon = focus_rocketry
+		x = 100
+		y = 5
+		cost = 6
+		prerequisite = { focus = VNS_soc_biling }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_soc_space_ed bonus = 0.75 uses = 2 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_soc_harmony
+		icon = GFX_vns_goal_comm_harm
+		x = 98
+		y = 6
+		cost = 6
+		prerequisite = { focus = VNS_soc_house }
+		prerequisite = { focus = VNS_soc_space_ed }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_three_communities_courts } swap_ideas = { remove_idea = VNS_three_communities_courts add_idea = VNS_civic_harmony } }
+			if = { limit = { has_idea = VNS_three_communities_recognized } swap_ideas = { remove_idea = VNS_three_communities_recognized add_idea = VNS_civic_harmony } }
+		}
+	}
+	focus = {
+		id = VNS_soc_media
+		icon = goal_JAP_ban_media
+		x = 96
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_soc_harmony }
+		available = { date > 2013.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_soc_disast
+		icon = focus_BRA_end_the_state_of_emergency
+		x = 100
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_soc_harmony }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_manpower = 12000
+		}
+	}
+	focus = {
+		id = VNS_soc_melt
+		icon = national_unity_red
+		x = 96
+		y = 8
+		cost = 6
+		prerequisite = { focus = VNS_soc_media }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { has_idea = VNS_open_door_integrated } swap_ideas = { remove_idea = VNS_open_door_integrated add_idea = VNS_pacific_melting_pot } }
+			if = { limit = { has_idea = VNS_open_door_pacific_refuge } swap_ideas = { remove_idea = VNS_open_door_pacific_refuge add_idea = VNS_pacific_melting_pot } }
+		}
+	}
+	focus = {
+		id = VNS_soc_tenku_pk
+		icon = GFX_vns_goal_tenku
+		x = 100
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_soc_disast }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_soc_silver
+		icon = pensions_increase
+		x = 96
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_soc_melt }
+		available = { date > 2019.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_soc_marine
+		icon = enviroment_tax
+		x = 100
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_soc_tenku_pk }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_soc_voc
+		icon = focus_INS_expand_batavia_med_school
+		x = 96
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_soc_silver }
+		available = { date > 2022.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_soc_voc bonus = 0.75 uses = 1 category = CAT_industry }
+		}
+	}
+	focus = {
+		id = VNS_soc_museum
+		icon = dominant_party
+		x = 100
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_soc_marine }
+		available = { date > 2024.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 45
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_soc_qol30
+		icon = green_world
+		x = 98
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_soc_voc }
+		prerequisite = { focus = VNS_soc_museum }
+		available = { date > 2027.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = VNS_e25_nap_ai
+		icon = air_industry
+		x = 0
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_nap }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e25_nap_trd
+		icon = focus_trade_republic
+		x = 4
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_nap }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			add_equipment_to_stockpile = { type = convoy_1 amount = 40 producer = VNS }
+		}
+	}
+	focus = {
+		id = VNS_e25_sdl_clm
+		icon = focus_generic_electrification
+		x = 7
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_sdl }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e25_sdl_edu
+		icon = generic_housing
+		x = 11
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_sdl }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_e25_sdl_edu bonus = 0.75 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_e25_dup_bio
+		icon = nuclear_science
+		x = 14
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_dup }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			1262 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e25_dup_aut
+		icon = generic_airport_icon
+		x = 18
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_dup }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e30_hub
+		icon = elections_banned
+		x = 9
+		y = 22
+		cost = 5
+		prerequisite = { focus = VNS_pol_2026_senate focus = VNS_pol_2035_vision }
+		available = { date > 2030.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_e30_legacy
+		icon = eco_democracy
+		x = 9
+		y = 23
+		cost = 6
+		prerequisite = { focus = VNS_e30_hub }
+		available = { date > 2030.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 80
+		}
+	}
+	focus = {
+		id = VNS_econ_03_tech
+		icon = focus_RAJ_war_taxes
+		x = 32
+		y = 6
+		cost = 4
+		prerequisite = { focus = VNS_econ_2004_boom }
+		available = { date > 2004.2.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_econ_03_tech bonus = 0.40 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_econ_06_term3
+		icon = import_economy
+		x = 37
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_econ_ftz_ver }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_11_rare
+		icon = central_planned_economy
+		x = 44
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_econ_exp_piv }
+		available = { date > 2012.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1258 = { add_resource = { type = tungsten amount = 6 } }
+		}
+	}
+	focus = {
+		id = VNS_econ_15_vtc
+		icon = focus_generic_industry_investment
+		x = 44
+		y = 12
+		cost = 5
+		prerequisite = { focus = VNS_econ_robot }
+		available = { date > 2016.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_19_paut
+		icon = Generic_Railroads
+		x = 32
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_econ_vsc_14nm }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1254 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_23_aic
+		icon = air_production
+		x = 44
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_econ_ai_7nm }
+		available = { date > 2023.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_26_clear
+		icon = economic_another_money
+		x = 34
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_econ_euv_24 }
+		available = { date > 2026.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_28_frail
+		icon = Generic_Train
+		x = 38
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_econ_swf_25 }
+		available = { date > 2028.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_econ_30_cust
+		icon = science
+		x = 42
+		y = 16
+		cost = 5
+		prerequisite = { focus = VNS_econ_q_fab_27 }
+		available = { date > 2030.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_econ_32_blue
+		icon = maghreb_oil
+		x = 38
+		y = 17
+		cost = 6
+		prerequisite = { focus = VNS_econ_26_clear }
+		prerequisite = { focus = VNS_econ_28_frail }
+		prerequisite = { focus = VNS_econ_30_cust }
+		available = { date > 2031.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 25 } modify_treasury_effect = yes
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_en_04_surv
+		icon = north_sea_oilrig
+		x = 56
+		y = 4
+		cost = 4
+		prerequisite = { focus = VNS_en_epr2 focus = VNS_en_bess focus = VNS_en_turb_plt }
+		available = { date > 2005.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_04_surv bonus = 0.40 uses = 1 category = CAT_renewable_energy }
+		}
+	}
+	focus = {
+		id = VNS_en_09_rel
+		icon = oil
+		x = 48
+		y = 4
+		cost = 4
+		prerequisite = { focus = VNS_en_epr2 focus = VNS_en_bess focus = VNS_en_turb_plt }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_15_cool
+		icon = water_dam
+		x = 48
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_en_cyber_g }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.02
+			1251 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_19_ev
+		icon = carbon_neutral
+		x = 56
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_en_repo }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_en_24_pump
+		icon = modern_refinery_industry
+		x = 52
+		y = 13
+		cost = 5
+		prerequisite = { focus = VNS_en_subsea_exp }
+		available = { date > 2028.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_24_pump bonus = 0.60 uses = 1 category = CAT_industry }
+		}
+	}
+	focus = {
+		id = VNS_en_30_fus
+		icon = oilrig_design
+		x = 52
+		y = 14
+		cost = 7
+		prerequisite = { focus = VNS_en_24_pump }
+		available = { date > 2030.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_en_30_fus bonus = 1.00 uses = 2 category = CAT_nuclear }
+		}
+	}
+	focus = {
+		id = VNS_vn_navav
+		icon = Generic_Naval_Helicopter
+		x = 62
+		y = 6
+		cost = 5
+		prerequisite = { focus = VNS_vn_mcm }
+		available = { date > 2008.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 20
+			air_experience = 20
+		}
+	}
+	focus = {
+		id = VNS_vn_asw_h
+		icon = Generic_Attack_Helicopter_Upgrade
+		x = 62
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_vn_navav }
+		available = { date > 2011.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			add_tech_bonus = { name = VNS_vn_asw_h bonus = 0.60 uses = 1 category = CAT_naval }
+		}
+	}
+	focus = {
+		id = VNS_vn_sub_res
+		icon = Generic_Submarine3
+		x = 62
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_vn_resolute_carrier }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 20
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_vn_caw5
+		icon = air_defense
+		x = 62
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_vn_sub_res }
+		available = { date > 2023.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 35
+			navy_experience = 35
+		}
+	}
+	focus = {
+		id = VNS_vaf_stdoff
+		icon = guided_missile2
+		x = 66
+		y = 12
+		cost = 5
+		prerequisite = { focus = VNS_vaf_rq4 }
+		available = { date > 2024.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 30
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = VNS_vaf_has
+		icon = army_antiair
+		x = 70
+		y = 12
+		cost = 5
+		prerequisite = { focus = VNS_vaf_ucav }
+		available = { date > 2024.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			1266 = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_vaf_ea_wing
+		icon = economic_roads_new
+		x = 68
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_vaf_6gen }
+		available = { date > 2027.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_vaf_ea_wing bonus = 0.80 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_va_aps
+		icon = Armored_Troops
+		x = 72
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_va_sw20 }
+		available = { date > 2026.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = VNS_va_aps bonus = 0.70 uses = 1 category = CAT_armor }
+		}
+	}
+	focus = {
+		id = VNS_va_shorad
+		icon = attack_travaaaaaal
+		x = 76
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_va_sw20 }
+		available = { date > 2026.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = anti_air_building level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_va_sol30
+		icon = army_snow_soldier
+		x = 74
+		y = 12
+		cost = 6
+		prerequisite = { focus = VNS_va_aps }
+		prerequisite = { focus = VNS_va_shorad }
+		available = { date > 2028.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = VNS_va_sol30 bonus = 0.85 uses = 1 category = CAT_infantry }
+		}
+	}
+	focus = {
+		id = VNS_fp_bali
+		icon = intelligence_exchange2
+		x = 89
+		y = 0
+		cost = 4
+		prerequisite = { focus = VNS_fp_charter }
+		available = { date > 2002.10.12 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 15
+			add_political_power = 25
+			add_opinion_modifier = { target = SIN modifier = military_cooperation }
+			add_opinion_modifier = { target = AST modifier = military_cooperation }
+		}
+	}
+	focus = {
+		id = VNS_fp_apec
+		icon = GFX_goal_generic_trade
+		x = 81
+		y = 0
+		cost = 4
+		prerequisite = { focus = VNS_fp_charter }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = KOR modifier = large_commercial_relations }
+		}
+	}
+	focus = {
+		id = VNS_fp_aseanp
+		icon = dangerous_deal
+		x = 83
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_fp_arctic }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_opinion_modifier = { target = PHI modifier = friendship }
+			add_opinion_modifier = { target = IND modifier = friendship }
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_fp_ghs
+		icon = Focus_Generic_Labour_Camps
+		x = 87
+		y = 10
+		cost = 5
+		prerequisite = { focus = VNS_fp_fonop }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 35
+		}
+	}
+	focus = {
+		id = VNS_fp_cablesec
+		icon = science2
+		x = 83
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_fp_aseanp }
+		available = { date > 2026.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 25
+			add_opinion_modifier = { target = JAP modifier = military_cooperation }
+		}
+	}
+	focus = {
+		id = VNS_fp_hum_lift
+		icon = us_plane
+		x = 87
+		y = 11
+		cost = 5
+		prerequisite = { focus = VNS_fp_ghs }
+		available = { date > 2026.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			air_experience = 25
+			add_opinion_modifier = { target = ENG modifier = friendship }
+			add_stability = 0.02
+			add_equipment_to_stockpile = { type = large_plane_air_transport_airframe_1 amount = 4 producer = VNS variant_name = "C-12A Ranger" }
+		}
+	}
+	focus = {
+		id = VNS_fp_resil27
+		icon = goal_generic_positive_trade_relations
+		x = 85
+		y = 12
+		cost = 6
+		prerequisite = { focus = VNS_fp_cablesec }
+		prerequisite = { focus = VNS_fp_hum_lift }
+		available = { date > 2027.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			add_opinion_modifier = { target = USA modifier = large_commercial_relations }
+		}
+	}
+	focus = {
+		id = VNS_fp_2030_frm
+		icon = dangerous_deal2
+		x = 85
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_fp_resil27 }
+		available = { date > 2030.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 80
+			add_stability = 0.06
+			set_temp_variable = { treasury_change = 15 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_soc_ferry
+		icon = longboat
+		x = 94
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_soc_jpc }
+		available = { date > 2003.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1265 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_soc_greenb
+		icon = tree_focus
+		x = 102
+		y = 3
+		cost = 4
+		prerequisite = { focus = VNS_soc_univ }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_soc_mental
+		icon = house
+		x = 94
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_soc_harmony }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_soc_diglit
+		icon = focus_generic_education
+		x = 102
+		y = 7
+		cost = 5
+		prerequisite = { focus = VNS_soc_harmony }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_soc_diglit bonus = 0.50 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_soc_arch
+		icon = focus_facebook
+		x = 96
+		y = 12
+		cost = 5
+		prerequisite = { focus = VNS_soc_qol30 }
+		available = { date > 2028.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 45
+		}
+	}
+	focus = {
+		id = VNS_soc_rewild
+		icon = BRA_reforest_amazon
+		x = 100
+		y = 12
+		cost = 5
+		prerequisite = { focus = VNS_soc_qol30 }
+		available = { date > 2029.1.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_e00_nap_dotcom
+		icon = radical_tax_reform
+		x = 2
+		y = 4
+		cost = 4
+		prerequisite = { focus = VNS_e00_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e00_sdl_sars
+		icon = Generic_Working_Class_Family
+		x = 9
+		y = 4
+		cost = 4
+		prerequisite = { focus = VNS_e00_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.04
+			add_manpower = 8000
+		}
+	}
+	focus = {
+		id = VNS_e00_dup_kcse
+		icon = focus_generic_stockpile_currency
+		x = 16
+		y = 4
+		cost = 4
+		prerequisite = { focus = VNS_e00_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			1251 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e05_nap_sw
+		icon = Generic_Tank_through_Wall
+		x = 2
+		y = 7
+		cost = 4
+		prerequisite = { focus = VNS_e05_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
+			add_war_support = 0.02
+		}
+	}
+	focus = {
+		id = VNS_e05_sdl_pensions
+		icon = economic_un_money
+		x = 9
+		y = 7
+		cost = 4
+		prerequisite = { focus = VNS_e05_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VNS_e05_dup_broadband
+		icon = socialist_science
+		x = 16
+		y = 7
+		cost = 4
+		prerequisite = { focus = VNS_e05_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } }
+			1265 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e10_nap_auster
+		icon = generic_bank
+		x = 2
+		y = 10
+		cost = 4
+		prerequisite = { focus = VNS_e10_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { debt_change = -20 } modify_debt_effect = yes
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = VNS_e10_sdl_transit
+		icon = city_bus
+		x = 9
+		y = 10
+		cost = 4
+		prerequisite = { focus = VNS_e10_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = VNS_e10_dup_fintech
+		icon = generic_banks
+		x = 16
+		y = 10
+		cost = 4
+		prerequisite = { focus = VNS_e10_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			1254 = { add_building_construction = { type = offices level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = VNS_e15_nap_oil
+		icon = oil_companies
+		x = 2
+		y = 13
+		cost = 4
+		prerequisite = { focus = VNS_e15_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			add_fuel = 150000
+		}
+	}
+	focus = {
+		id = VNS_e15_sdl_wage
+		icon = volkswagen
+		x = 9
+		y = 13
+		cost = 4
+		prerequisite = { focus = VNS_e15_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 20
+		}
+	}
+	focus = {
+		id = VNS_e15_dup_tariff
+		icon = trade
+		x = 16
+		y = 13
+		cost = 4
+		prerequisite = { focus = VNS_e15_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_e15_dup_tariff bonus = 0.45 uses = 1 category = CAT_industry }
+		}
+	}
+	focus = {
+		id = VNS_e20_nap_ship
+		icon = crane_and_tower
+		x = 2
+		y = 16
+		cost = 4
+		prerequisite = { focus = VNS_e20_nap }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy_1 amount = 35 producer = VNS }
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_e20_sdl_rent
+		icon = social_media
+		x = 9
+		y = 16
+		cost = 4
+		prerequisite = { focus = VNS_e20_sdl }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = -15
+		}
+	}
+	focus = {
+		id = VNS_e20_dup_cloud
+		icon = focus_CHL_silverworking
+		x = 16
+		y = 16
+		cost = 4
+		prerequisite = { focus = VNS_e20_dup }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1262 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } }
+			add_tech_bonus = { name = VNS_e20_dup_cloud bonus = 0.50 uses = 1 category = CAT_information_technology }
+		}
+	}
+	focus = {
+		id = VNS_e25_nap_self
+		icon = army_defence1
+		x = 2
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_nap }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1263 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_war_support = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e25_sdl_ev
+		icon = oil_production
+		x = 9
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_sdl }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			1252 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+	focus = {
+		id = VNS_e25_dup_sat
+		icon = orbit_moon
+		x = 16
+		y = 19
+		cost = 5
+		prerequisite = { focus = VNS_e25_dup }
+		available = { date > 2025.6.1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = { name = VNS_e25_dup_sat bonus = 0.75 uses = 1 category = CAT_information_technology }
+		}
+	}
+}

@@ -1,0 +1,37 @@
+state = {
+	id = 1263
+	name = "STATE_1263"
+	manpower = 3450000
+	state_category = state_07
+	resources = {
+		aluminium = 16
+		composites = 2
+		steel = 12
+	}
+
+	history = {
+		owner = VNS
+		add_core_of = VNS
+		victory_points = { 16615 6 } #Monterey
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 2
+			offices = 1
+			arms_factory = 3
+			air_base = 6
+			composite_plant = 1
+			nuclear_reactor = 1
+			fossil_powerplant = 2
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.44 }
+		set_variable = { hydroelectric_energy_production_var = 0.4 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { productivity_state_var = 750 }
+	}
+
+	provinces = {
+		16615 16616 16617 16618 16619 16620 16621
+	}
+}

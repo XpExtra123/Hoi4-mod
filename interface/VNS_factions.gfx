@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_faction_logo_gspa"
+		texturefile = "gfx/interface/factions/vns/faction_logo_gspa.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_logo_gspa_miniature"
+		texturefile = "gfx/interface/factions/vns/faction_logo_gspa_miniature.dds"
+	}
+}

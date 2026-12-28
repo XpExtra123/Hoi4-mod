@@ -1,0 +1,495 @@
+ideas = {
+	country = {
+		VNS_elysium_heritage = {
+			picture = fortification
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				research_speed_factor = 0.03
+				foreign_influence_defense_modifier = 0.10
+			}
+		}
+
+		VNS_kalon_transshipment_hub = {
+			picture = maritime_industry
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.25
+				convoy_escort_efficiency = 0.10
+				industrial_capacity_dockyard = 0.10
+				consumer_goods_factor = -0.02
+			}
+		}
+
+		VNS_vsc_semiconductor_ecosystem = {
+			picture = microchip_spirit
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.06
+				production_speed_microchip_plant_factor = 0.15
+				production_speed_offices_factor = 0.08
+				productivity_growth_modifier = 0.10
+			}
+		}
+
+		VNS_southwall_coastal_defenses = {
+			picture = coastal_defence_spirit
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_coastal_bunker_factor = 0.20
+				amphibious_invasion_defence = 0.15
+				naval_defense_factor = 0.05
+			}
+		}
+
+		VNS_alexandria_legacy = {
+			picture = grand_fleet_spirit
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				naval_doctrine_cost_factor = -0.05
+				naval_detection = 0.10
+				navy_submarine_attack_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
+		VNS_un_peacekeeping_prestige = {
+			picture = ETH_peacekeeping_forces
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				send_volunteer_size = 2
+				send_volunteers_tension = -0.25
+				opinion_gain_monthly_factor = 0.15
+				army_org_factor = 0.03
+			}
+		}
+
+		VNS_tenku_bilingual_heritage = {
+			picture = BOT_army_of_peacekeepers
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				resistance_growth = -0.10
+				compliance_growth = 0.05
+				army_core_defence_factor = 0.03
+			}
+		}
+
+		# === LADDER 1: The 'New Consortium' (Harsh -> Audited -> Settled -> Removed) ===
+		VNS_new_consortium_pressure = {
+			picture = industrial_conglomerates
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.65
+				political_power_factor = -0.15
+				corruption_cost_factor = 0.15
+				production_speed_industrial_complex_factor = 0.05
+				if_industrial_conglomerates_minimum_opinion = 8
+			}
+		}
+		VNS_consortium_audited = {
+			picture = industrial_conglomerates
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.35
+				political_power_factor = -0.08
+				corruption_cost_factor = 0.08
+				production_speed_industrial_complex_factor = 0.04
+				if_industrial_conglomerates_minimum_opinion = 4
+			}
+		}
+		VNS_consortium_settled = {
+			picture = industrial_conglomerates
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.12
+				political_power_factor = -0.03
+				corruption_cost_factor = 0.02
+				production_speed_industrial_complex_factor = 0.03
+			}
+		}
+
+		# === LADDER 2: Technical Retention Crunch (Harsh -> Pay -> Pipeline -> Retained) ===
+		VNS_technical_retention_crunch = {
+			picture = officer_advanced_training
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.02
+				experience_gain_navy_factor = 0.02
+				land_reinforce_rate = -0.08
+				army_org_factor = -0.05
+				consumer_goods_factor = 0.02
+			}
+		}
+		VNS_retention_pay_reform = {
+			picture = officer_advanced_training
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.06
+				experience_gain_navy_factor = 0.06
+				land_reinforce_rate = -0.04
+				army_org_factor = -0.02
+				consumer_goods_factor = 0.01
+			}
+		}
+		VNS_retention_pipeline = {
+			picture = officer_advanced_training
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.09
+				experience_gain_navy_factor = 0.09
+				land_reinforce_rate = -0.01
+				research_speed_factor = 0.01
+			}
+		}
+		VNS_retained_technical_corps = {
+			picture = officer_advanced_training
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				experience_gain_air_factor = 0.12
+				experience_gain_navy_factor = 0.12
+				army_org_factor = 0.05
+				land_reinforce_rate = 0.03
+				research_speed_factor = 0.03
+			}
+		}
+
+		# === LADDER 3: Three Founding Communities (Friction -> Recognized -> Courts -> Harmony) ===
+		VNS_three_communities = {
+			picture = population_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.01
+				monthly_population = 0.08
+				political_power_factor = -0.08
+				conscription_factor = 0.03
+			}
+		}
+		VNS_three_communities_recognized = {
+			picture = population_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.03
+				monthly_population = 0.10
+				political_power_factor = -0.04
+				conscription_factor = 0.04
+			}
+		}
+		VNS_three_communities_courts = {
+			picture = population_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				monthly_population = 0.10
+				political_power_factor = -0.01
+				conscription_factor = 0.05
+			}
+		}
+		VNS_civic_harmony = {
+			picture = population_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				monthly_population = 0.12
+				political_power_factor = 0.04
+				conscription_factor = 0.06
+			}
+		}
+
+		# === LADDER 4: PMEC Nuclear Baseload (Harsh -> Transition -> Sovereign Grid Rebalanced) ===
+		VNS_pmec_nuclear_baseload = {
+			picture = nuclear_energy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				nuclear_energy_gain = 4
+				production_speed_nuclear_reactor_factor = 0.10
+				production_speed_renewable_energy_infra_factor = -0.20
+				stability_factor = -0.05
+			}
+		}
+		VNS_pmec_grid_transition = {
+			picture = nuclear_energy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				nuclear_energy_gain = 4
+				production_speed_nuclear_reactor_factor = 0.08
+				production_speed_renewable_energy_infra_factor = -0.08
+				stability_factor = -0.02
+			}
+		}
+		VNS_sovereign_grid_rebalanced = {
+			picture = nuclear_energy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				nuclear_energy_gain = 3
+				renewable_energy_gain = 5
+				production_speed_renewable_energy_infra_factor = 0.15
+				stability_factor = 0.03
+			}
+		}
+
+		# === LADDER 5: Open Door Pacific Refuge (Strain -> Integrated -> Melting Pot) ===
+		VNS_open_door_pacific_refuge = {
+			picture = population_rapid_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.12
+				trade_opinion_factor = 0.10
+				consumer_goods_factor = 0.02
+				foreign_influence_defense_modifier = -0.10
+				stability_factor = -0.02
+			}
+		}
+		VNS_open_door_integrated = {
+			picture = population_rapid_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.12
+				trade_opinion_factor = 0.14
+				consumer_goods_factor = 0.01
+				foreign_influence_defense_modifier = -0.04
+			}
+		}
+		VNS_pacific_melting_pot = {
+			picture = population_rapid_growth
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				monthly_population = 0.14
+				trade_opinion_factor = 0.18
+				research_speed_factor = 0.03
+				stability_factor = 0.04
+			}
+		}
+
+		# === Focus-Tree Foreign Spirits ===
+		VNS_five_eyes_partner = {
+			picture = intelligence_community
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				decryption_factor = 0.15
+				encryption_factor = 0.15
+				intel_network_gain_factor = 0.15
+				foreign_influence_defense_modifier = 0.10
+			}
+		}
+
+		VNS_kaneshiro_gateway = {
+			picture = globalized_trade_economy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.15
+				supply_consumption_factor = -0.05
+				trade_opinion_factor = 0.10
+				air_range_factor = 0.08
+			}
+		}
+
+		# === International Forums & Organizations ===
+		VNS_org_oecd = {
+			picture = globalized_trade_economy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.02
+				trade_opinion_factor = 0.08
+				productivity_growth_modifier = 0.04
+			}
+		}
+		VNS_org_g20 = {
+			picture = trade
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.03
+				trade_opinion_factor = 0.08
+				opinion_gain_monthly_factor = 0.10
+			}
+		}
+		VNS_org_apec = {
+			picture = maritime_industry
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.12
+				convoy_escort_efficiency = 0.05
+			}
+		}
+		VNS_org_pif = {
+			picture = BOT_army_of_peacekeepers
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				opinion_gain_monthly_factor = 0.10
+				send_volunteers_tension = -0.10
+			}
+		}
+		VNS_org_iaea_nsg = {
+			picture = nuclear_energy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				nuclear_energy_gain = 1
+				foreign_influence_defense_modifier = 0.05
+			}
+		}
+		VNS_org_cptpp = {
+			picture = trade
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.18
+				consumer_goods_factor = -0.02
+				production_speed_offices_factor = 0.08
+			}
+		}
+		VNS_org_wassenaar = {
+			picture = intelligence_community
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.10
+				foreign_influence_defense_modifier = 0.08
+				research_speed_factor = 0.02
+			}
+		}
+		VNS_org_artemis = {
+			picture = microchip_spirit
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.04
+				air_range_factor = 0.05
+			}
+		}
+
+		# === GSPA Alliance Spirits ===
+		VNS_gspa_partner = {
+			picture = globalized_trade_economy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.12
+				opinion_gain_monthly_factor = 0.10
+				research_speed_factor = 0.02
+			}
+		}
+		VNS_gspa_intel_sharing = {
+			picture = intelligence_community
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				encryption_factor = 0.15
+				decryption_factor = 0.12
+				foreign_influence_defense_modifier = 0.10
+			}
+		}
+		VNS_gspa_joint_command = {
+			picture = officer_advanced_training
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				planning_speed = 0.10
+				convoy_escort_efficiency = 0.10
+				army_org_factor = 0.04
+				navy_org_factor = 0.05
+			}
+		}
+
+		# === Additional Global Treaties & Organizations ===
+		VNS_org_maritime_treaties = {
+			picture = maritime_industry
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				convoy_escort_efficiency = 0.05
+				repair_speed_factor = 0.04
+			}
+		}
+		VNS_org_international_law = {
+			picture = international_treaty
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.02
+				foreign_influence_defense_modifier = 0.05
+				opinion_gain_monthly_factor = 0.05
+			}
+		}
+		VNS_org_global_science_security = {
+			picture = research_bonus
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.02
+				air_range_factor = 0.03
+				trade_opinion_factor = 0.05
+			}
+		}
+	}
+}

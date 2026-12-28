@@ -1,0 +1,61 @@
+VNS_CV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { VNS }
+	type = ship
+	ship_types = { carrier helicopter_operator }
+	prefix = "VS "
+	fallback_name = "CV-%d"
+	unique = {
+		"Unidad" "Pacifica" "Resolute" "Horizon" "Elysia" "Vanguard" "Sovereign"
+	}
+}
+
+VNS_DD_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { VNS }
+	type = ship
+	ship_types = { destroyer screen_destroyer }
+	prefix = "VS "
+	fallback_name = "DDG-%d"
+	unique = {
+		"Independence" "Vennsa" "Kalon" "Fairmont" "Yorktown" "New Providence" "Santa Clara" "Monterey" "Carabalí" "Liberty"
+	}
+}
+
+VNS_FF_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_FRIGATES
+	for_countries = { VNS }
+	type = ship
+	ship_types = { frigate }
+	prefix = "VS "
+	fallback_name = "FFG-%d"
+	unique = {
+		"Hampton" "Norfolk" "Cumbria" "Piedemonte" "Fosse" "Hampshire" "Navarre"
+		"Admiral Alcántara" "Valente" "Duson" "Lehigh" "Suffolk" "Blackstone" "Leon" "Midland"
+	}
+}
+
+VNS_CORV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CORVETTES
+	for_countries = { VNS }
+	type = ship
+	ship_types = { corvette }
+	prefix = "VS "
+	fallback_name = "PCC-%d"
+	unique = {
+		"Sabre" "Redeem" "Tiger" "Falcon" "Orca" "Tenku" "Veridia" "Nelson" "Harper" "Kingston"
+		"Sword" "Guardian" "Sentinel" "Kestrel" "Mariner" "Trident" "Vigilant" "Tempest"
+	}
+}
+
+VNS_SS_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { VNS }
+	type = ship
+	ship_types = { attack_submarine missile_submarine }
+	prefix = "VS "
+	fallback_name = "SS-%d"
+	unique = {
+		"Swordfish" "Oberon" "Barracuda" "Thresher" "Marlin" "Mako" "Albacore" "Nautilus" "Seawolf" "Kalon"
+	}
+}
