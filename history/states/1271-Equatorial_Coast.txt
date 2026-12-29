@@ -25,7 +25,7 @@ state = {
 				naval_base = 5
 			}
 			16654 = {
-				landmark_shuttle = {
+				landmark_zry_spaceport = {
 					level = 1
 				}
 			}

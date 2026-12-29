@@ -46,3 +46,7 @@
  VICTORY_POINTS_16679:0 "North Atoll Station"
  VICTORY_POINTS_16680:0 "Al-Marjan"
  VICTORY_POINTS_16681:0 "Coral Watch"
+ landmark_zry_spaceport:0 "Mirpur Equatorial Spaceport"
+ landmark_zry_spaceport_desc:0 "Zaraya's equatorial geostationary space launch complex on the southeastern coast of Mirpur, launching European, Gulf, and ASEAN commercial satellites eastward over the empty Indian Ocean."
+ landmark_zry_spaceport_launch:0 "Mirpur Equatorial Spaceport (Active Launch)"
+ landmark_zry_spaceport_launch_desc:0 "Orbital launch in progress from Mirpur Equatorial Spaceport."

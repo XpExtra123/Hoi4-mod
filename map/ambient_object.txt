@@ -10968,7 +10968,7 @@ type={
 	object={
 		name="zry_minar_samiya_entity"
 		position={
-			4085.000 9.800 550.000}
+			4086.000 9.800 553.000}
 		rotation={
 			0.000 15.000 0.000
 		}
