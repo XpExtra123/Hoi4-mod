@@ -5,6 +5,17 @@ VNS_ais_aircraft_manufacturer = {
 	icon = GFX_idea_company_southwestern_aerospace
 	name = VNS_ais_aircraft_manufacturer
 	include = generic_air_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_ais_carrier_airframes
+		name = VNS_mio_ais_carrier_airframes
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.06 }
+		production_bonus = { production_efficiency_cap_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_ved_tank_manufacturer = {
@@ -12,6 +23,16 @@ VNS_ved_tank_manufacturer = {
 	icon = GFX_idea_tank_industry
 	name = VNS_ved_tank_manufacturer
 	include = generic_tank_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_ved_composite_hulls
+		name = VNS_mio_ved_composite_hulls
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 9 y = 0 }
+		production_bonus = { production_efficiency_cap_factor = 0.05 production_cost_factor = -0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_hr_missile_manufacturer = {
@@ -19,6 +40,17 @@ VNS_hr_missile_manufacturer = {
 	icon = GFX_idea_australian_missile_company
 	name = VNS_hr_missile_manufacturer
 	include = generic_aa_at_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_hr_dual_pulse_srm
+		name = VNS_mio_hr_dual_pulse_srm
+		icon = GFX_generic_mio_trait_icon_aa_anti_air_attack
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.06 }
+		production_bonus = { production_efficiency_gain_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_keelworks_naval_manufacturer = {
@@ -26,6 +58,17 @@ VNS_keelworks_naval_manufacturer = {
 	icon = GFX_idea_company_eastern_maritime
 	name = VNS_keelworks_naval_manufacturer
 	include = generic_naval_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_keelworks_hy100_hulls
+		name = VNS_mio_keelworks_hy100_hulls
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.05 }
+		production_bonus = { production_efficiency_cap_factor = 0.05 production_cost_factor = -0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_ng_vennsa_systems_manufacturer = {
@@ -33,6 +76,17 @@ VNS_ng_vennsa_systems_manufacturer = {
 	icon = GFX_idea_electronic_warfare_generals_spirit
 	name = VNS_ng_vennsa_systems_manufacturer
 	include = generic_cnc_equipment_type_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_ngv_semp_aesa
+		name = VNS_mio_ngv_semp_aesa
+		icon = GFX_generic_mio_trait_icon_air_superiority
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.07 }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_halcyon_maritime_manufacturer = {
@@ -40,6 +94,17 @@ VNS_halcyon_maritime_manufacturer = {
 	icon = GFX_idea_company_triton_maritime
 	name = VNS_halcyon_maritime_manufacturer
 	include = generic_naval_light_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_halcyon_vvls_acoustics
+		name = VNS_mio_halcyon_vvls_acoustics
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.06 }
+		production_bonus = { production_efficiency_cap_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_sira_radar_manufacturer = {
@@ -47,6 +112,17 @@ VNS_sira_radar_manufacturer = {
 	icon = GFX_idea_radar
 	name = VNS_sira_radar_manufacturer
 	include = generic_AA_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_sira_ramjet_seekers
+		name = VNS_mio_sira_ramjet_seekers
+		icon = GFX_generic_mio_trait_icon_air_attack
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.07 }
+		production_bonus = { production_efficiency_gain_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_keg_powertrains_manufacturer = {
@@ -54,6 +130,17 @@ VNS_keg_powertrains_manufacturer = {
 	icon = GFX_idea_ST_Engineering
 	name = VNS_keg_powertrains_manufacturer
 	include = generic_AFV_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_keg_e220_drivetrains
+		name = VNS_mio_keg_e220_drivetrains
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.05 }
+		production_bonus = { production_efficiency_cap_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_monterey_systems_manufacturer = {
@@ -61,6 +148,17 @@ VNS_monterey_systems_manufacturer = {
 	icon = GFX_idea_Military_Industry_Corporation
 	name = VNS_monterey_systems_manufacturer
 	include = generic_specialized_helicopter_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_monterey_hunter_fcs
+		name = VNS_mio_monterey_hunter_fcs
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.06 }
+		production_bonus = { production_efficiency_gain_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_vorpal_industries_manufacturer = {
@@ -68,6 +166,17 @@ VNS_vorpal_industries_manufacturer = {
 	icon = GFX_idea_australian_missile_company
 	name = VNS_vorpal_industries_manufacturer
 	include = generic_AT_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_vorpal_stealth_casings
+		name = VNS_mio_vorpal_stealth_casings
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.07 }
+		production_bonus = { production_efficiency_cap_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_cognis_caelum_manufacturer = {
@@ -75,6 +184,17 @@ VNS_cognis_caelum_manufacturer = {
 	icon = GFX_idea_air_industry
 	name = VNS_cognis_caelum_manufacturer
 	include = generic_fixed_wing_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_cog_aegis_link
+		name = VNS_mio_cog_aegis_link
+		icon = GFX_generic_mio_trait_icon_air_defence
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.07 }
+		production_bonus = { production_efficiency_gain_factor = 0.05 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }
 
 VNS_stratos_space_defense_manufacturer = {
@@ -82,4 +202,15 @@ VNS_stratos_space_defense_manufacturer = {
 	icon = GFX_idea_ENG_space_command
 	name = VNS_stratos_space_defense_manufacturer
 	include = generic_light_aircraft_equipment_organization
+	# v1.4.0 signature trait
+	add_trait = {
+		token = VNS_mio_stratos_wideband_satcom
+		name = VNS_mio_stratos_wideband_satcom
+		icon = GFX_generic_mio_trait_icon_air_range
+		position = { x = 9 y = 0 }
+		organization_modifier = { military_industrial_organization_research_bonus = 0.07 }
+		production_bonus = { production_efficiency_cap_factor = 0.04 }
+		on_complete = { expenditure_for_mio_upgrade = yes }
+		ai_will_do = { base = 12 }
+	}
 }

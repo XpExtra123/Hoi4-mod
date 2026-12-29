@@ -1,0 +1,104 @@
+VNS_scoc_category = {
+	VNS_scoc_orbital_constellation = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		fire_only_once = yes
+		cost = 80
+		complete_effect = {
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_planning = 0.03 }
+			add_to_variable = { VNS_dm_research = 0.02 }
+			add_tech_bonus = { name = VNS_scoc_orb bonus = 0.60 uses = 1 category = CAT_electronics }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_scoc_nsd_cyber_shield = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 55
+		complete_effect = {
+			set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_repair = 0.02 }
+			add_political_power = 25
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_scoc_ona_maritime_sweep = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 50
+		complete_effect = {
+			navy_experience = 20
+			air_experience = 15
+			add_to_variable = { VNS_dm_navy_org = 0.01 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_scoc_vsis_counter_lobby = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 60
+		complete_effect = {
+			add_stability = 0.02
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
+			add_political_power = 30
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_scoc_lanza_ng_batteries = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		fire_only_once = yes
+		cost = 65
+		complete_effect = {
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			add_equipment_to_stockpile = { type = sam_missile_equipment_4 amount = 24 producer = VNS }
+			add_to_variable = { VNS_dm_air_eff = 0.02 }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_scoc_scm1_vendaval = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { date > 2015.1.1 }
+		fire_only_once = yes
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = -9 } modify_treasury_effect = yes
+			navy_experience = 25
+			add_to_variable = { VNS_dm_navy_org = 0.02 }
+			add_tech_bonus = { name = VNS_scm1 bonus = 0.60 uses = 1 category = CAT_naval }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_scoc_msm92_thresher = {
+		icon = generic_naval
+		allowed = { original_tag = VNS }
+		visible = { date > 2017.1.1 }
+		fire_only_once = yes
+		cost = 75
+		complete_effect = {
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+			navy_experience = 25
+			add_to_variable = { VNS_dm_coastal_def = 0.05 }
+		}
+		ai_will_do = { factor = 3 }
+	}
+	VNS_scoc_hgm29_great_white = {
+		icon = generic_air
+		allowed = { original_tag = VNS }
+		visible = { date > 2024.1.1 }
+		fire_only_once = yes
+		cost = 95
+		complete_effect = {
+			set_temp_variable = { treasury_change = -15 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_air_eff = 0.03 }
+			add_to_variable = { VNS_dm_navy_org = 0.03 }
+			if = { limit = { country_exists = JAP } JAP = { add_opinion_modifier = { target = VNS modifier = military_cooperation } } }
+		}
+		ai_will_do = { factor = 3 }
+	}
+}

@@ -1,12 +1,18 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.3.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.4.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.3.0`)
+## Highlights (`v1.4.0`)
+- **Defense Industry, Characters, Intelligence & AI (`v1.4.0`):**
+  - **Custom MIO Signature Traits:** Bespoke `add_trait` upgrades for all 12 defense primes (`AIS`, `VED`, `H&R`, `Keelworks`, `Northrop Grumman Vennsa`, `Halcyon`, `SIRA`, `KEG`, `Monterey Systems`, `Vorpal`, `Cognis-Caelum`, `Stratos`).
+  - **Full Equipment Localisation:** `206` Vennsan equipment & short-name entries (`F-10V`, `F-15VA`, `F-21A/C/EF-21`, `F-29C`, `T-98`, `E-99A/E-7A/E-100`, `C-12/KC-30E`, `AH-20`, `CH-17B/CH-101A`, `T-1/T-1A2 Sentinel`, `LAV-6`, etc.).
+  - **Expanded Cabinet & Scientists:** `10` Vennsan political/cabinet advisors, `8` custom VNS advisor traits (`RBV Governor`, `DATA Director`, `ICAC Commissioner`, `VEMC Chair`, etc.), and `6` HOI4 `1.19` Special Project Scientists across Nuclear, Naval, Air, and Land specializations.
+  - **VSIS Intelligence Agency & SCOC Space/Missiles:** Custom 2-frame `233x119` VSIS Peregrine Falcon emblem, `sp_space_program`/`sp_missile_project` unlocks, and an `8`-decision SCOC/NSD/ONA/missile tab (`Lanza-NG`, `SCM-1 Vendaval`, `MSM-92 Thresher`, `HGM-29 Great White`).
+  - **AI Strategy, Naval Templates & Game Rules:** Pre-game lobby AI path selector (`01_VNS_game_rules.txt`), `VNS.txt` AI doctrine, `4` AI strategy plans, and custom Carrier Strike / ASW / Submarine / Amphibious fleet templates.
 - **Flagship Mechanics (`v1.3.0`):**
   - **Balance of Power:** *Civic Republic vs. The New Consortium (VSC & PMEC)* with custom `95x71` emblems and `6` interactive BoP decisions.
   - **Evolving Dynamic Modifiers:** `The Vennsan Armed Forces`, `The Pacific Maritime Economy`, and `Southwall and Sovereign Grid`, dynamically upgraded across `50` flagship focuses (`73` modifier increments and `14` BoP shifts).

@@ -1,0 +1,99 @@
+VNS_historical_plan = {
+	name = "Vennsa Historical Path"
+	desc = "Vennsa follows its historical democratic path through the First Schedule, Pacific trade growth, carrier and submarine modernization, and founding of the GSPA."
+	allowed = { original_tag = VNS }
+	enable = {
+		original_tag = VNS
+		OR = {
+			has_game_rule = { rule = VNS_ai_behavior option = DEFAULT }
+			AND = {
+				is_historical_focus_on = yes
+				NOT = {
+					has_game_rule = { rule = VNS_ai_behavior option = PRA_REGIONAL }
+					has_game_rule = { rule = VNS_ai_behavior option = PDF_SOCIALIST }
+					has_game_rule = { rule = VNS_ai_behavior option = VFP_SOVEREIGN }
+				}
+			}
+		}
+	}
+	abort = { is_subject = yes }
+	ai_national_focuses = {
+		VNS_millennium_republic
+		VNS_econ_pacific_hub
+		VNS_econ_kalon_port2
+		VNS_econ_vsc_300mm
+		VNS_fp_charter
+		VNS_fp_timor
+		VNS_vn_fleet_plan
+		VNS_vaf_mod
+		VNS_va_landcom
+		VNS_en_pmec_rev
+		VNS_vn_cdg_coop
+		VNS_vn_pacifica_carrier
+		VNS_fp_ramsi
+		VNS_fp_five_eyes
+		VNS_vaf_f15va
+		VNS_vn_kalon_ssn
+		VNS_fp_gspa
+		VNS_vaf_jsf_entry
+		VNS_vn_resolute_carrier
+		VNS_econ_euv_24
+	}
+}
+
+VNS_alt_pra_plan = {
+	name = "Vennsa Pacific Regional Alliance Path"
+	desc = "The Pacific Regional Alliance breaks the First Schedule and pivots toward Pacific free trade and regional autonomy."
+	allowed = { original_tag = VNS }
+	enable = {
+		original_tag = VNS
+		has_game_rule = { rule = VNS_ai_behavior option = PRA_REGIONAL }
+	}
+	abort = { is_subject = yes }
+	ai_national_focuses = {
+		VNS_millennium_republic
+		VNS_e00_break
+		VNS_alt_pra_asc
+		VNS_alt_pra_dev
+		VNS_alt_pra_con
+		VNS_alt_pra_pct
+	}
+}
+
+VNS_alt_pdf_plan = {
+	name = "Vennsa People's Democratic Front Path"
+	desc = "The People's Democratic Front breaks the First Schedule, nationalizes VSC and PMEC, and pursues democratic socialism."
+	allowed = { original_tag = VNS }
+	enable = {
+		original_tag = VNS
+		has_game_rule = { rule = VNS_ai_behavior option = PDF_SOCIALIST }
+	}
+	abort = { is_subject = yes }
+	ai_national_focuses = {
+		VNS_millennium_republic
+		VNS_e00_break
+		VNS_alt_pdf_rev
+		VNS_alt_pdf_nat
+		VNS_alt_pdf_wrk
+		VNS_alt_pdf_mrd
+	}
+}
+
+VNS_alt_vfp_plan = {
+	name = "Vennsa First Party Path"
+	desc = "The Vennsa First Party breaks the First Schedule, prioritizes sovereign protectionism, and builds an independent blue-water power."
+	allowed = { original_tag = VNS }
+	enable = {
+		original_tag = VNS
+		has_game_rule = { rule = VNS_ai_behavior option = VFP_SOVEREIGN }
+	}
+	abort = { is_subject = yes }
+	ai_national_focuses = {
+		VNS_millennium_republic
+		VNS_e00_break
+		VNS_alt_vfp_for
+		VNS_alt_vfp_aut
+		VNS_alt_vfp_ind
+		VNS_alt_vfp_heg
+	}
+}

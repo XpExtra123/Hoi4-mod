@@ -1,0 +1,55 @@
+leader_traits = {
+	VNS_rbv_governor = {
+		random = no
+		stability_factor = 0.04
+		offices_productivity = 0.04
+		consumer_goods_factor = -0.02
+		ai_will_do = { factor = 2 }
+	}
+	VNS_data_acquisition_chief = {
+		random = no
+		production_factory_max_efficiency_factor = 0.05
+		research_speed_factor = 0.03
+		ai_will_do = { factor = 2 }
+	}
+	VNS_icac_commissioner = {
+		random = no
+		political_power_factor = 0.06
+		stability_factor = 0.04
+		foreign_influence_defense_modifier = 0.08
+		ai_will_do = { factor = 2 }
+	}
+	VNS_vemc_grid_chair = {
+		random = no
+		renewable_energy_gain_multiplier = 0.06
+		production_speed_buildings_factor = 0.04
+		ai_will_do = { factor = 2 }
+	}
+	VNS_kalon_port_director = {
+		random = no
+		trade_opinion_factor = 0.12
+		convoy_escort_efficiency = 0.06
+		production_speed_infrastructure_factor = 0.08
+		ai_will_do = { factor = 2 }
+	}
+	VNS_probio_health_chief = {
+		random = no
+		monthly_population = 0.08
+		stability_factor = 0.03
+		research_speed_factor = 0.02
+		ai_will_do = { factor = 2 }
+	}
+	VNS_ukal_chief_economist = {
+		random = no
+		productivity_growth_modifier = 0.05
+		civilian_factories_productivity = 0.04
+		ai_will_do = { factor = 2 }
+	}
+	VNS_scoc_cyber_director = {
+		random = no
+		encryption_factor = 0.12
+		decryption_factor = 0.10
+		foreign_influence_defense_modifier = 0.06
+		ai_will_do = { factor = 2 }
+	}
+}

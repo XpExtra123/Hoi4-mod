@@ -245,4 +245,207 @@ characters = {
 			ai_will_do = { factor = 1.0 }
 		}
 	}
+	# === v1.4.0 Cabinet Advisors & Scientists ===
+	VNS_adv_eleanor_vance = {
+		name = "Eleanor Vance"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/white_002.dds" large = "gfx/leaders/generic_politicians/white_002.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_eleanor_vance
+			traits = { VNS_rbv_governor }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_ricardo_salazar = {
+		name = "Ricardo Salazar"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/latin_003.dds" large = "gfx/leaders/generic_politicians/latin_003.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_ricardo_salazar
+			traits = { VNS_data_acquisition_chief }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_hannah_obrien = {
+		name = "Hannah O'Brien"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/white_005.dds" large = "gfx/leaders/generic_politicians/white_005.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_hannah_obrien
+			traits = { VNS_icac_commissioner }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_kenichi_takahashi = {
+		name = "Kenichi Takahashi"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/eastasian_002.dds" large = "gfx/leaders/generic_politicians/eastasian_002.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_kenichi_takahashi
+			traits = { VNS_vemc_grid_chair }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_marisol_del_valle = {
+		name = "Marisol del Valle"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/latin_006.dds" large = "gfx/leaders/generic_politicians/latin_006.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_marisol_del_valle
+			traits = { VNS_kalon_port_director }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_priya_nair = {
+		name = "Priya Nair"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/eastasian_003.dds" large = "gfx/leaders/generic_politicians/eastasian_003.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_priya_nair
+			traits = { VNS_probio_health_chief }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_malcolm_grant = {
+		name = "Malcolm Grant"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/white_008.dds" large = "gfx/leaders/generic_politicians/white_008.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_malcolm_grant
+			traits = { VNS_ukal_chief_economist }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_ji_hoon_choi = {
+		name = "Ji-Hoon Choi"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/eastasian_004.dds" large = "gfx/leaders/generic_politicians/eastasian_004.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_ji_hoon_choi
+			traits = { VNS_scoc_cyber_director }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_carmen_villanueva = {
+		name = "Carmen Villanueva"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/latin_009.dds" large = "gfx/leaders/generic_politicians/latin_009.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_carmen_villanueva
+			traits = { smooth_talking_charmer }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_adv_arthur_pendleton = {
+		name = "Arthur Pendleton"
+		portraits = {
+			civilian = { small = "gfx/leaders/generic_politicians/white_011.dds" large = "gfx/leaders/generic_politicians/white_011.dds" }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VNS_adv_arthur_pendleton
+			traits = { armaments_organizer }
+			cost = 150
+			ai_will_do = { factor = 2 }
+		}
+	}
+	VNS_sci_fumiko_watanabe = {
+		name = "Dr. Fumiko Watanabe"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_1.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist scientist_trait_energy_expert }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
+	VNS_sci_martin_callahan = {
+		name = "Dr. Martin Callahan"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_10.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_naval_vessels_specialist scientist_trait_gifted_engineer }
+			skills = {
+				specialization_naval = 2
+			}
+		}
+	}
+	VNS_sci_diego_montoya = {
+		name = "Dr. Diego Montoya"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_11.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_aircraft_engine_expert scientist_trait_avionics_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+	VNS_sci_wei_lin_chen = {
+		name = "Dr. Wei-Lin Chen"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_12.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_stealth_specialist scientist_trait_space_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+	VNS_sci_claire_whitaker = {
+		name = "Dr. Claire Whitaker"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_2.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_armored_specialist scientist_trait_missile_specialist }
+			skills = {
+				specialization_land = 2
+			}
+		}
+	}
+	VNS_sci_rafael_santos = {
+		name = "Dr. Rafael Santos"
+		portraits = {
+			army = { large = "gfx/leaders/scientists/generic_scientists/generic_eastern_europe_3.dds" }
+		}
+		scientist = {
+			traits = { scientist_trait_civilian_technology_expert scientist_trait_genius }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
 }

@@ -1,0 +1,29 @@
+VNS_patrol_fleet = {
+	required_taskforces = {
+		VNS_ASWEscort = 1
+	}
+	optional_taskforces = {
+		VNS_ASWEscort = 2
+		VNS_SubGroup = 1
+	}
+}
+
+VNS_carrier_strike_fleet = {
+	required_taskforces = {
+		VNS_CarrierStrike = 1
+	}
+	optional_taskforces = {
+		VNS_CarrierStrike = 1
+		VNS_ASWEscort = 1
+		VNS_SubGroup = 1
+	}
+}
+
+VNS_amphib_fleet = {
+	required_taskforces = {
+		VNS_AmphibGroup = 1
+	}
+	optional_taskforces = {
+		VNS_ASWEscort = 1
+	}
+}

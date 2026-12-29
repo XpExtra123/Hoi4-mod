@@ -1,0 +1,55 @@
+VNS_CarrierStrike = {
+	mission = { naval_strike }
+	allowed = { original_tag = VNS }
+	ai_will_do = { factor = 3 }
+	min_composition = {
+		carrier = { amount = 1 }
+		destroyer = { amount = 2 }
+	}
+	optimal_composition = {
+		carrier = { amount = 1 }
+		destroyer = { amount = 4 }
+		frigate = { amount = 4 }
+		support_ship = { amount = 1 }
+	}
+}
+
+VNS_ASWEscort = {
+	mission = { convoy_escort }
+	allowed = { original_tag = VNS }
+	ai_will_do = { factor = 2 }
+	min_composition = {
+		frigate = { amount = 2 }
+	}
+	optimal_composition = {
+		frigate = { amount = 4 }
+		screen_destroyer = { amount = 2 }
+		corvette = { amount = 2 }
+	}
+}
+
+VNS_SubGroup = {
+	mission = { convoy_raiding }
+	allowed = { original_tag = VNS }
+	ai_will_do = { factor = 2 }
+	min_composition = {
+		attack_submarine = { amount = 2 }
+	}
+	optimal_composition = {
+		attack_submarine = { amount = 4 }
+	}
+}
+
+VNS_AmphibGroup = {
+	mission = { naval_invasion_support }
+	allowed = { original_tag = VNS }
+	ai_will_do = { factor = 2 }
+	min_composition = {
+		helicopter_operator = { amount = 1 }
+	}
+	optimal_composition = {
+		helicopter_operator = { amount = 2 }
+		destroyer = { amount = 2 }
+		frigate = { amount = 2 }
+	}
+}

@@ -83,6 +83,24 @@ capital = 1251 # Kalon City
 	add_opinion_modifier = { target = CHI modifier = large_commercial_relations } add_opinion_modifier = { target = CHI modifier = strategic_rivals }
 	CHI = { add_opinion_modifier = { target = VNS modifier = large_commercial_relations } add_opinion_modifier = { target = VNS modifier = strategic_rivals } }
 
+	# === v1.4.0 Recruit Advisors & Scientists ===
+	recruit_character = VNS_adv_eleanor_vance
+	recruit_character = VNS_adv_ricardo_salazar
+	recruit_character = VNS_adv_hannah_obrien
+	recruit_character = VNS_adv_kenichi_takahashi
+	recruit_character = VNS_adv_marisol_del_valle
+	recruit_character = VNS_adv_priya_nair
+	recruit_character = VNS_adv_malcolm_grant
+	recruit_character = VNS_adv_ji_hoon_choi
+	recruit_character = VNS_adv_carmen_villanueva
+	recruit_character = VNS_adv_arthur_pendleton
+	recruit_character = VNS_sci_fumiko_watanabe
+	recruit_character = VNS_sci_martin_callahan
+	recruit_character = VNS_sci_diego_montoya
+	recruit_character = VNS_sci_wei_lin_chen
+	recruit_character = VNS_sci_claire_whitaker
+	recruit_character = VNS_sci_rafael_santos
+	# === End v1.4.0 Recruits ===
 	# === v1.3.0 BoP & Dynamic Modifiers ===
 	set_power_balance = {
 		id = VNS_consortium_bop
@@ -122,6 +140,9 @@ capital = 1251 # Kalon City
 	complete_special_project = sp:sp_armoured_vehicle_project
 	complete_special_project = sp:sp_aircraft_project
 	complete_special_project = sp:sp_awacs_project
+	complete_special_project = sp:sp_space_program
+	complete_special_project = sp:sp_missile_project
+	set_variable = { num_launchers_set = 4 }
 
 	set_technology = {
 		railway_system_01 = 1

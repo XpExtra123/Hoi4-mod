@@ -99,3 +99,11 @@ VNS_crisis_category = {
 	}
 	priority = 98
 }
+
+VNS_scoc_category = {
+	icon = GFX_decision_category_vns_scoc
+	picture = GFX_decision_cat_picture_vns_scoc
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 83
+}

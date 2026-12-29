@@ -1,0 +1,44 @@
+VNS_ai_behavior = {
+	name = "VNS_AI_BEHAVIOR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_VNS_HISTORICAL"
+		desc = "RULE_OPTION_VNS_HISTORICAL_DESC"
+	}
+	option = {
+		name = NAP_HAWKISH
+		text = "RULE_OPTION_VNS_NAP_HAWKISH"
+		desc = "RULE_OPTION_VNS_NAP_HAWKISH_DESC"
+	}
+	option = {
+		name = SDL_SOCIAL
+		text = "RULE_OPTION_VNS_SDL_SOCIAL"
+		desc = "RULE_OPTION_VNS_SDL_SOCIAL_DESC"
+	}
+	option = {
+		name = DUP_TECH
+		text = "RULE_OPTION_VNS_DUP_TECH"
+		desc = "RULE_OPTION_VNS_DUP_TECH_DESC"
+	}
+	option = {
+		name = PRA_REGIONAL
+		text = "RULE_OPTION_VNS_PRA_REGIONAL"
+		desc = "RULE_OPTION_VNS_PRA_REGIONAL_DESC"
+	}
+	option = {
+		name = PDF_SOCIALIST
+		text = "RULE_OPTION_VNS_PDF_SOCIALIST"
+		desc = "RULE_OPTION_VNS_PDF_SOCIALIST_DESC"
+	}
+	option = {
+		name = VFP_SOVEREIGN
+		text = "RULE_OPTION_VNS_VFP_SOVEREIGN"
+		desc = "RULE_OPTION_VNS_VFP_SOVEREIGN_DESC"
+	}
+	option = {
+		name = RANDOM
+		text = "RULE_OPTION_MD_RANDOM_PATH"
+		desc = "RULE_OPTION_MD_RANDOM_PATH_DESC"
+	}
+}

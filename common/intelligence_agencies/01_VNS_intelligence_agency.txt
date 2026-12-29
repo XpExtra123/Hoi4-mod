@@ -1,0 +1,6 @@
+intelligence_agency = {
+	picture = GFX_intelligence_agency_logo_vns
+	names = { "Vennsan Secret Intelligence Service (VSIS)" }
+	default = { original_tag = VNS }
+	available = { original_tag = VNS }
+}
