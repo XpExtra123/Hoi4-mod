@@ -1056,8 +1056,7 @@ is_asean_nation = {
 		original_tag = PHI		#Philippines
 		original_tag = SHN
 		original_tag = SIA		#Thailand
-		original_tag = SIN
-		original_tag = ZRY		#Singapore
+		original_tag = SIN		#Singapore
 		original_tag = TIM		#East Timor
 		original_tag = VIE		#Vietnam
 		original_tag = WAA
@@ -1335,7 +1334,6 @@ Chinese_Speaking = {
 		original_tag = MAC
 		original_tag = MAN
 		original_tag = SIN
-		original_tag = ZRY
 		original_tag = TAI
 	}
 }

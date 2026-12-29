@@ -22,7 +22,7 @@ state = {
 			}
 		}
 		add_core_of = ZRY
-		set_variable = { productivity_state_var = 1050 }
+		set_variable = { productivity_state_var = 740 }
 		add_claim_by = RAJ
 		set_variable = { state_renewable_capacity_factor_modifier_var = 1.58 }
 	}

@@ -10,15 +10,17 @@ on_actions = {
 						country_event = { id = zry_events.0 days = 1 }
 					}
 					ZRY_recalc_zsff_bars = yes
+					ingame_update_setup = yes
+					research_slot_init_for_country = yes
 
 					# 7 Unique Zarayan Provincial State Dynamic Modifiers
-					1275 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } } add_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } }
+					1267 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } } add_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } }
 					1268 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_narrows_megaports } } } add_dynamic_modifier = { modifier = ZRY_state_narrows_megaports } } }
 					1269 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_commercial_shipyards } } } add_dynamic_modifier = { modifier = ZRY_state_commercial_shipyards } } }
 					1270 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_southern_fleet_hq } } } add_dynamic_modifier = { modifier = ZRY_state_southern_fleet_hq } } }
 					1271 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_equatorial_spaceport } } } add_dynamic_modifier = { modifier = ZRY_state_equatorial_spaceport } } }
 					1272 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_granite_vaults } } } add_dynamic_modifier = { modifier = ZRY_state_granite_vaults } } }
-					1267 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } } add_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } }
+					1275 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } } add_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } }
 
 					# 1789 UK Defense Nexus
 					if = {

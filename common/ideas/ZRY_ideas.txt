@@ -36,7 +36,7 @@ ideas = {
 			picture = population_down
 			allowed = { always = no }
 			modifier = {
-				conscription_factor = -0.89
+				conscription_factor = -0.12
 				monthly_population = -0.18
 				industrial_capacity_dockyard = 0.10
 				productivity_growth_modifier = 0.05
@@ -229,6 +229,87 @@ ideas = {
 				production_speed_buildings_factor = 0.10
 				stability_factor = 0.05
 				offices_productivity = -0.08
+			}
+		}
+	
+		# === v2.2.0 Realistic Structural Constraints & Unlockable Spirits ===
+		ZRY_samiya_housing_divide = {
+			picture = consumer_goods
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.04
+				consumer_goods_factor = 0.04
+				political_power_gain = -0.05
+			}
+		}
+
+		ZRY_shipyard_boom_bust = {
+			picture = maritime_industry
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_dockyard = -0.08
+				production_speed_dockyard_factor = -0.06
+			}
+		}
+
+		ZRY_damage_control_tradeoff = {
+			picture = navy_bonus
+			allowed = { always = no }
+			modifier = {
+				experience_gain_navy_factor = 0.06
+				industrial_capacity_dockyard = 0.05
+				navy_capital_ship_defence_factor = -0.06
+				navy_screen_defence_factor = -0.06
+			}
+		}
+
+		ZRY_grocery_vat_friction = {
+			picture = inflation
+			allowed = { always = no }
+			modifier = {
+				tax_gain_multiplier_modifier = 0.04
+				stability_factor = -0.04
+				monthly_population = -0.04
+			}
+		}
+
+		ZRY_equatorial_launch_hub = {
+			picture = research_bonus
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.04
+				production_speed_rocket_site_factor = 0.15
+				offices_productivity = 0.04
+			}
+		}
+
+		ZRY_samiya_kalon_corridor = {
+			picture = globalized_trade_economy
+			allowed = { always = no }
+			modifier = {
+				trade_opinion_factor = 0.18
+				offices_productivity = 0.05
+				convoy_escort_efficiency = 0.08
+			}
+		}
+
+		ZRY_gspa_maritime_liaison = {
+			picture = spy_intel
+			allowed = { always = no }
+			modifier = {
+				naval_detection = 0.08
+				spotting_chance = 0.08
+				naval_coordination = 0.06
+			}
+		}
+
+		ZRY_countercyclical_yards = {
+			picture = industrial_concern
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_dockyard = 0.08
+				production_speed_dockyard_factor = 0.08
+				refit_speed = 0.12
 			}
 		}
 	}

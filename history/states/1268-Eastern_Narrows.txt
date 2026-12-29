@@ -4,10 +4,10 @@ state = {
 	manpower = 6400000
 	state_category = state_10
 	resources = {
-		steel = 10
-		aluminium = 6
-		microchips = 6
-		composites = 2
+		steel = 14
+		aluminium = 8
+		microchips = 10
+		composites = 3
 	}
 
 	history = {
@@ -31,7 +31,7 @@ state = {
 			}
 		}
 		add_core_of = ZRY
-		set_variable = { productivity_state_var = 1320 }
+		set_variable = { productivity_state_var = 930 }
 		set_variable = { state_renewable_capacity_factor_modifier_var = 1.44 }
 	}
 

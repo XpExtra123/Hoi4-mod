@@ -5283,6 +5283,7 @@ USA_foreign_policy = {
 				}
 			}
 			if = { limit = { country_exists = VNS NOT = { has_war_with = VNS } } VNS = { country_event = { id = department_of_state.73 days = 1 } } }
+			if = { limit = { country_exists = ZRY NOT = { has_war_with = ZRY } } ZRY = { country_event = { id = department_of_state.73 days = 2 } } }
 			newline = yes
 			CHI = {
 				country_event = {

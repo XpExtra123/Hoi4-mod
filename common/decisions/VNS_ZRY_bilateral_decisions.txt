@@ -1,0 +1,195 @@
+VNS_ZRY_bilateral_category = {
+
+	VNS_ZRY_dec_lng_chip_corridor = {
+		icon = generic_economy
+		fire_only_once = yes
+		cost = 50
+		available = {
+			NOT = { has_global_flag = vns_zry_corridor_signed }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_corridor_signed
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.1 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.1 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 8 }
+	}
+
+	VNS_ZRY_dec_coral_trident = {
+		icon = generic_naval
+		days_re_enable = 365
+		cost = 40
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			navy_experience = 20
+			air_experience = 10
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.2 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.2 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	VNS_ZRY_dec_admiralty_arbitration = {
+		icon = generic_political_discourse
+		fire_only_once = yes
+		cost = 45
+		available = {
+			NOT = { has_global_flag = vns_zry_admiralty_signed }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_admiralty_signed
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.3 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.3 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 6 }
+	}
+
+	VNS_ZRY_dec_equatorial_launch = {
+		icon = generic_research
+		days_re_enable = 365
+		cost = 35
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.4 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.4 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	VNS_ZRY_dec_gspa_dialogue = {
+		icon = generic_political_discourse
+		fire_only_once = yes
+		cost = 60
+		available = {
+			date > 2002.1.1
+			NOT = { has_global_flag = vns_zry_gspa_resolved }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_gspa_resolved
+			ZRY = { country_event = { id = vns_zry.5 days = 2 } }
+		}
+		ai_will_do = { factor = 7 }
+	}
+
+	VNS_ZRY_dec_currency_swap = {
+		icon = generic_economy
+		fire_only_once = yes
+		cost = 50
+		available = {
+			NOT = { has_global_flag = vns_zry_swap_signed }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_swap_signed
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.6 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.6 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 6 }
+	}
+
+	VNS_ZRY_dec_granite_vaults_backup = {
+		icon = generic_construction
+		fire_only_once = yes
+		cost = 45
+		available = {
+			NOT = { has_global_flag = vns_zry_vaults_signed }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_vaults_signed
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.7 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.7 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	VNS_ZRY_dec_cryo_shipyard_forum = {
+		icon = generic_naval
+		fire_only_once = yes
+		cost = 45
+		available = {
+			NOT = { has_global_flag = vns_zry_cryo_forum_done }
+		}
+		complete_effect = {
+			set_global_flag = vns_zry_cryo_forum_done
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.8 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.8 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 5 }
+	}
+
+	VNS_ZRY_dec_atolls_unclos_brief = {
+		icon = generic_military
+		days_re_enable = 540
+		cost = 50
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.9 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.9 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 4 }
+	}
+
+	VNS_ZRY_dec_cricket_cinema_summit = {
+		icon = generic_political_discourse
+		days_re_enable = 720
+		cost = 30
+		available = {
+			has_war = no
+		}
+		complete_effect = {
+			if = {
+				limit = { original_tag = ZRY }
+				VNS = { country_event = { id = vns_zry.10 days = 2 } }
+			}
+			else = {
+				ZRY = { country_event = { id = vns_zry.10 days = 2 } }
+			}
+		}
+		ai_will_do = { factor = 4 }
+	}
+}

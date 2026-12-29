@@ -1,0 +1,329 @@
+add_namespace = vns_zry
+
+# 1. Samiya-Kalon LNG-for-Semiconductors Corridor
+country_event = {
+	id = vns_zry.1
+	title = vns_zry.1.t
+	desc = vns_zry.1.d
+	picture = GFX_CAN_cptpp_trade_agreement
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.1.a
+		ai_chance = { factor = 90 }
+		ZRY = {
+			add_ideas = ZRY_samiya_kalon_corridor
+			add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+			1268 = { add_resource = { type = microchips amount = 2 } }
+		}
+		VNS = {
+			add_ideas = ZRY_samiya_kalon_corridor
+			add_opinion_modifier = { target = ZRY modifier = large_commercial_relations }
+			1251 = { add_resource = { type = oil amount = 8 } }
+		}
+	}
+	option = {
+		name = vns_zry.1.b
+		ai_chance = { factor = 10 }
+		add_political_power = 25
+	}
+}
+
+# 2. Exercise Coral Trident (Joint RZN + Vennsan Navy ASW & Carrier Drill)
+country_event = {
+	id = vns_zry.2
+	title = vns_zry.2.t
+	desc = vns_zry.2.d
+	picture = GFX_carrier
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.2.a
+		ai_chance = { factor = 90 }
+		navy_experience = 20
+		air_experience = 10
+		add_opinion_modifier = { target = FROM modifier = military_cooperation }
+		FROM = { add_opinion_modifier = { target = ROOT modifier = military_cooperation } }
+	}
+	option = {
+		name = vns_zry.2.b
+		ai_chance = { factor = 10 }
+		add_political_power = 15
+	}
+}
+
+# 3. Reciprocal Admiralty & Commercial Arbitration Treaty
+country_event = {
+	id = vns_zry.3
+	title = vns_zry.3.t
+	desc = vns_zry.3.d
+	picture = GFX_Berlin_Bank
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.3.a
+		ai_chance = { factor = 90 }
+		ZRY = {
+			add_to_variable = { ZRY_dm_trade_op = 0.04 }
+			add_to_variable = { ZRY_dm_office_prod = 0.02 }
+			add_political_power = 30
+		}
+		VNS = {
+			add_political_power = 40
+			add_stability = 0.02
+		}
+	}
+	option = {
+		name = vns_zry.3.b
+		ai_chance = { factor = 10 }
+		add_political_power = 20
+	}
+}
+
+# 4. Equatorial Spaceport Satellite Co-Launch Contract
+country_event = {
+	id = vns_zry.4
+	title = vns_zry.4.t
+	desc = vns_zry.4.d
+	picture = GFX_Berlin_Bank
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.4.a
+		ai_chance = { factor = 90 }
+		VNS = {
+			set_temp_variable = { treasury_change = -8 }
+			modify_treasury_effect = yes
+			add_tech_bonus = { name = VNS_ZRY_sat_launch bonus = 0.60 uses = 1 category = electronics }
+		}
+		ZRY = {
+			set_temp_variable = { treasury_change = 8 }
+			modify_treasury_effect = yes
+			add_to_variable = { ZRY_space_launches = 2 }
+			add_to_variable = { ZRY_zsff_value = 10 }
+			ZRY_recalc_zsff_bars = yes
+		}
+	}
+	option = {
+		name = vns_zry.4.b
+		ai_chance = { factor = 10 }
+		add_political_power = 15
+	}
+}
+
+# 5. GSPA Maritime Domain Liaison Dialogue (Zaraya chooses neutrality vs partnership!)
+country_event = {
+	id = vns_zry.5
+	title = vns_zry.5.t
+	desc = vns_zry.5.d
+	picture = GFX_UN_gen_assembly
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.5.a # Technical Observer Protocol (Lore-Accurate Armed Neutrality)
+		ai_chance = { factor = 75 }
+		add_ideas = ZRY_gspa_maritime_liaison
+		VNS = {
+			add_ideas = ZRY_gspa_maritime_liaison
+			add_opinion_modifier = { target = ZRY modifier = friendship }
+		}
+		add_opinion_modifier = { target = VNS modifier = friendship }
+		add_stability = 0.02
+	}
+	option = {
+		name = vns_zry.5.b # Deepen Mutual Access & Subsea Cable Defense Pact
+		ai_chance = { factor = 15 }
+		add_ideas = ZRY_gspa_maritime_liaison
+		diplomatic_relation = { country = VNS relation = military_access active = yes }
+		VNS = {
+			diplomatic_relation = { country = ZRY relation = military_access active = yes }
+			add_ideas = ZRY_gspa_maritime_liaison
+			add_opinion_modifier = { target = ZRY modifier = military_cooperation }
+		}
+		add_opinion_modifier = { target = CHI modifier = diplomatic_distance }
+		add_political_power = -25
+	}
+	option = {
+		name = vns_zry.5.c # Decline - Uphold Strict Non-Alignment
+		ai_chance = { factor = 10 }
+		add_stability = 0.03
+		add_political_power = 40
+		VNS = { add_opinion_modifier = { target = ZRY modifier = diplomatic_distance } }
+	}
+}
+
+# 6. Central Bank Dinar-Dollar $40B Emergency Liquidity Swap Line
+country_event = {
+	id = vns_zry.6
+	title = vns_zry.6.t
+	desc = vns_zry.6.d
+	picture = GFX_CAN_cptpp_trade_agreement
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.6.a
+		ai_chance = { factor = 90 }
+		ZRY = {
+			add_to_variable = { ZRY_zsff_bond_share = 3 }
+			ZRY_recalc_zsff_bars = yes
+			add_stability = 0.03
+		}
+		VNS = {
+			add_stability = 0.03
+			add_political_power = 30
+		}
+	}
+	option = {
+		name = vns_zry.6.b
+		ai_chance = { factor = 10 }
+		add_political_power = 15
+	}
+}
+
+# 7. Western Escarpment Granite Vaults Sovereign Data & Gold Backup Accord
+country_event = {
+	id = vns_zry.7
+	title = vns_zry.7.t
+	desc = vns_zry.7.d
+	picture = GFX_Berlin_Bank
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.7.a
+		ai_chance = { factor = 85 }
+		VNS = {
+			set_temp_variable = { treasury_change = -10 }
+			modify_treasury_effect = yes
+			add_stability = 0.04
+		}
+		ZRY = {
+			set_temp_variable = { treasury_change = 10 }
+			modify_treasury_effect = yes
+			add_to_variable = { ZRY_dm_office_prod = 0.02 }
+		}
+	}
+	option = {
+		name = vns_zry.7.b
+		ai_chance = { factor = 15 }
+		add_political_power = 15
+	}
+}
+
+# 8. Al-Bahr & Vennsa Cryogenics / Shipbuilding Forum (with realistic commercial competition!)
+country_event = {
+	id = vns_zry.8
+	title = vns_zry.8.t
+	desc = vns_zry.8.d
+	picture = GFX_Tank_factory
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.8.a # Joint Green-Ammonia Propulsion Standard
+		ai_chance = { factor = 75 }
+		ZRY = {
+			add_to_variable = { ZRY_dm_dock_out = 0.03 }
+			navy_experience = 10
+		}
+		VNS = {
+			add_tech_bonus = { name = VNS_ZRY_cryo bonus = 0.50 uses = 1 category = naval_equipment }
+			navy_experience = 10
+		}
+	}
+	option = {
+		name = vns_zry.8.b # Protect Domestic Commercial Yards From Competition
+		ai_chance = { factor = 25 }
+		add_political_power = 35
+		FROM = { country_event = { id = vns_zry.12 days = 5 } }
+	}
+}
+
+# 9. Joint UNCLOS & Freedom-of-Navigation Diplomatic Brief
+country_event = {
+	id = vns_zry.9
+	title = vns_zry.9.t
+	desc = vns_zry.9.d
+	picture = GFX_UN_gen_assembly
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.9.a
+		ai_chance = { factor = 85 }
+		ZRY = {
+			add_to_variable = { ZRY_atolls_tension = -8 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			add_political_power = 30
+		}
+		VNS = {
+			add_political_power = 35
+			add_war_support = 0.02
+		}
+	}
+	option = {
+		name = vns_zry.9.b
+		ai_chance = { factor = 15 }
+		add_political_power = 15
+	}
+}
+
+# 10. Samiya-Kalon Cricket, Yachting & Cinema Cultural Summit
+country_event = {
+	id = vns_zry.10
+	title = vns_zry.10.t
+	desc = vns_zry.10.d
+	picture = GFX_CAN_cptpp_trade_agreement
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.10.a
+		ZRY = { add_stability = 0.03 add_political_power = 30 }
+		VNS = { add_stability = 0.03 add_political_power = 30 }
+	}
+}
+
+# 11. Global War on Terror - Zaraya Neutral Maritime Anti-Piracy & Financial Screening Response
+country_event = {
+	id = vns_zry.11
+	title = vns_zry.11.t
+	desc = vns_zry.11.d
+	picture = GFX_carrier
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.11.a # Maritime Anti-Piracy Patrols & Tier-1 Financial Screening (Lore Accurate)
+		ai_chance = { factor = 80 }
+		navy_experience = 20
+		add_to_variable = { ZRY_ofac_pressure = -12 }
+		clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+		add_opinion_modifier = { target = USA modifier = diplomatic_support }
+		add_opinion_modifier = { target = ENG modifier = military_cooperation }
+	}
+	option = {
+		name = vns_zry.11.b # Maintain Strict Non-Involvement Outside UN Mandate
+		ai_chance = { factor = 20 }
+		add_stability = 0.03
+		add_political_power = 35
+		add_to_variable = { ZRY_ofac_pressure = 8 }
+		clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+	}
+}
+
+# 12. Commercial Shipyard & Clearinghouse Friction (Realistic Bilateral Competition)
+country_event = {
+	id = vns_zry.12
+	title = vns_zry.12.t
+	desc = vns_zry.12.d
+	picture = GFX_Tank_factory
+	is_triggered_only = yes
+
+	option = {
+		name = vns_zry.12.a # Refer Tender Dispute to Joint Arbitration
+		add_political_power = -15
+		add_stability = 0.02
+	}
+	option = {
+		name = vns_zry.12.b # Subsidize Domestic Marine Builders
+		set_temp_variable = { treasury_change = -6 }
+		modify_treasury_effect = yes
+		add_political_power = 20
+	}
+}

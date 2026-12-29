@@ -1,9 +1,10 @@
-capital = 1275
+capital = 1267
 2000.1.1 = {
 	set_country_flag = dynamic_flag
 	set_country_flag = dynamic_rebel_flag
 	set_variable = { gdp_per_capita = 37.675 }
-	set_variable = { currency_strength = 0.85 }
+	set_variable = { currency_strength = 1.08 }
+	set_variable = { overall_productivity = 860 }
 	set_variable = { var_reactor_material_stockpile = 20000 }
 	set_country_flag = enabled_nuclear_reactor_fuel_production
 	add_to_array = { global.enrichment_countries = THIS.id }
@@ -75,7 +76,7 @@ capital = 1275
 		volunteer_army
 		volunteer_women
 		intervention_limited_interventionism
-		export_economy
+		semi_consumption_economy
 		small_medium_business_owners
 		international_bankers
 		maritime_industry
@@ -86,6 +87,10 @@ capital = 1275
 		ZRY_two_tier_firewall
 		ZRY_strong_dinar_squeeze
 		ZRY_northern_atolls_flashpoint
+		ZRY_samiya_housing_divide
+		ZRY_shipyard_boom_bust
+		ZRY_damage_control_tradeoff
+		ZRY_grocery_vat_friction
 	}
 
 	# 2000 Snapshot Finances: $1.620T GDP, $420B gross debt (net creditor via $650B ZSFF), 17% CIT
@@ -878,11 +883,49 @@ capital = 1275
 	}
 
 
-	# === 1789 UK Defense Nexus & Bilateral Diplomacy ===
+	# === 1789 UK Defense Nexus & Full 2000 Global Diplomatic Web ===
 	diplomatic_relation = { country = ENG relation = non_aggression_pact active = yes }
 	diplomatic_relation = { country = ENG relation = military_access active = yes }
-	ENG = { diplomatic_relation = { country = ZRY relation = military_access active = yes } }
-	diplomatic_relation = { country = SIN relation = non_aggression_pact active = yes }
+	ENG = { diplomatic_relation = { country = ZRY relation = military_access active = yes } add_opinion_modifier = { target = ZRY modifier = friendship } add_opinion_modifier = { target = ZRY modifier = military_cooperation } add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = ENG modifier = friendship }
+	add_opinion_modifier = { target = ENG modifier = military_cooperation }
+	add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
 	diplomatic_relation = { country = VNS relation = non_aggression_pact active = yes }
+	add_opinion_modifier = { target = VNS modifier = friendship }
+	add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
+	VNS = { add_opinion_modifier = { target = ZRY modifier = friendship } add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	diplomatic_relation = { country = SIN relation = non_aggression_pact active = yes }
+	add_opinion_modifier = { target = SIN modifier = friendship }
+	add_opinion_modifier = { target = SIN modifier = large_commercial_relations }
+	SIN = { add_opinion_modifier = { target = ZRY modifier = friendship } add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
 	diplomatic_relation = { country = AST relation = non_aggression_pact active = yes }
+	add_opinion_modifier = { target = AST modifier = english_speaking }
+	add_opinion_modifier = { target = AST modifier = large_commercial_relations }
+	AST = { add_opinion_modifier = { target = ZRY modifier = english_speaking } add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = RAJ modifier = strategic_rivals }
+	add_opinion_modifier = { target = RAJ modifier = large_commercial_relations }
+	RAJ = { add_opinion_modifier = { target = ZRY modifier = strategic_rivals } add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = USA modifier = large_commercial_relations }
+	USA = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = FRA modifier = large_commercial_relations }
+	add_opinion_modifier = { target = FRA modifier = military_cooperation }
+	FRA = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } add_opinion_modifier = { target = ZRY modifier = military_cooperation } }
+	add_opinion_modifier = { target = GER modifier = large_commercial_relations }
+	GER = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = ITA modifier = large_commercial_relations }
+	ITA = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = JAP modifier = large_commercial_relations }
+	JAP = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = UAE modifier = large_commercial_relations }
+	UAE = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = QAT modifier = large_commercial_relations }
+	QAT = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
+	add_opinion_modifier = { target = OMA modifier = friendship }
+	OMA = { add_opinion_modifier = { target = ZRY modifier = friendship } }
+	add_opinion_modifier = { target = SRI modifier = friendship }
+	SRI = { add_opinion_modifier = { target = ZRY modifier = friendship } }
+	add_opinion_modifier = { target = MLD modifier = friendship }
+	MLD = { add_opinion_modifier = { target = ZRY modifier = friendship } }
+	add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
+	CHI = { add_opinion_modifier = { target = ZRY modifier = large_commercial_relations } }
 }

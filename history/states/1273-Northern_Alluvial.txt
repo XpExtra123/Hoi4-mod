@@ -4,7 +4,8 @@ state = {
 	manpower = 7200000
 	state_category = state_09
 	resources = {
-		steel = 4
+		steel = 6
+		rubber = 2
 	}
 
 	history = {
@@ -27,7 +28,7 @@ state = {
 			}
 		}
 		add_core_of = ZRY
-		set_variable = { productivity_state_var = 1150 }
+		set_variable = { productivity_state_var = 810 }
 		set_variable = { state_renewable_capacity_factor_modifier_var = 1.42 }
 		set_variable = { hydroelectric_energy_production_var = 3.6 }
 		set_variable = { hydroelectric_energy_storage_var = 0 }

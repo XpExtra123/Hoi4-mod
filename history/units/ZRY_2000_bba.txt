@@ -19,17 +19,17 @@ air_wings = {
 		name = "No. 201 Indian Ocean ASW Squadron 'Albatross'"
 		start_experience_factor = 0.70
 	}
-	1275 = { # Samiya International Air Base
+	1267 = { # Samiya International Air Base
 		medium_plane_airframe_2 = { owner = "ZRY" creator = "ZRY" amount = 24 version_name = "Typhoon Z-1" }
 		name = "No. 3 Royal Air Superiority Squadron 'Samiya'"
 		start_experience_factor = 0.75
 	}
-	1275 = {
+	1267 = {
 		large_plane_awacs_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 4 version_name = "E-3D Sentry Z" }
 		name = "No. 8 Airborne Early Warning Squadron 'Horizon'"
 		start_experience_factor = 0.70
 	}
-	1275 = {
+	1267 = {
 		large_plane_air_transport_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 14 version_name = "C-130J Zaraya" }
 		name = "No. 47 Strategic Airlift Squadron 'Narrows'"
 		start_experience_factor = 0.65

@@ -38,3 +38,21 @@ ZRY_hybrid_bop_category = {
 	allowed = { original_tag = ZRY }
 	visible = { original_tag = ZRY }
 }
+
+VNS_ZRY_bilateral_category = {
+	icon = GFX_zry_cat_vns_bilateral
+	picture = GFX_zry_banner_vns_bilateral
+	priority = 78
+	allowed = {
+		OR = {
+			original_tag = ZRY
+			original_tag = VNS
+		}
+	}
+	visible = {
+		country_exists = VNS
+		country_exists = ZRY
+		NOT = { has_war_with = VNS }
+		NOT = { has_war_with = ZRY }
+	}
+}

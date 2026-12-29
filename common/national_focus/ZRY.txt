@@ -111,7 +111,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_pol_heartland_labor }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } add_stability = 0.04 }
+		completion_reward = { 1267 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } add_stability = 0.04 }
 	}
 	focus = {
 		id = ZRY_pol_vacancy_tax_crackdown
@@ -165,7 +165,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_pol_technocratic_front }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
 	}
 	focus = {
 		id = ZRY_pol_bilingual_meritocracy
@@ -317,7 +317,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_2018_two_carrier_vote }
 		mutually_exclusive = { focus = ZRY_pol_2018_mcb_green_bonds }
 		ai_will_do = { factor = 10 }
-		completion_reward = { add_stability = 0.05 1275 = { add_extra_state_shared_building_slots = 2 } add_power_balance_value = { id = ZRY_hybrid_bop value = -0.06 } }
+		completion_reward = { add_stability = 0.05 1267 = { add_extra_state_shared_building_slots = 2 } add_power_balance_value = { id = ZRY_hybrid_bop value = -0.06 } }
 	}
 	focus = {
 		id = ZRY_pol_2023_aman_horizon
@@ -416,7 +416,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_pol_2023_aman_horizon }
 		ai_will_do = { factor = 10 }
-		completion_reward = { add_stability = 0.05 1275 = { add_extra_state_shared_building_slots = 2 } 1273 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } } }
+		completion_reward = { add_stability = 0.05 1267 = { add_extra_state_shared_building_slots = 2 } 1273 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_alt_royal_protectorates
@@ -501,7 +501,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_alt_royal_privy }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = offices level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes }
 	}
 	focus = {
 		id = ZRY_alt_royal_courts
@@ -676,7 +676,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_alt_peoples_yards }
 		ai_will_do = { factor = 10 }
-		completion_reward = { add_stability = 0.08 1275 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } }
+		completion_reward = { add_stability = 0.08 1267 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } }
 	}
 	focus = {
 		id = ZRY_alt_peoples_solidarity
@@ -715,7 +715,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_samiya_hub }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1267 = { add_resource = { type = oil amount = 18 } add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes } } add_to_variable = { ZRY_zsff_oil_inflow = 10 } }
+		completion_reward = { 1275 = { add_resource = { type = oil amount = 18 } add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes } } add_to_variable = { ZRY_zsff_oil_inflow = 10 } }
 	}
 	focus = {
 		id = ZRY_econ_ringfence_zsff
@@ -735,7 +735,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_graben_lng }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
 	}
 	focus = {
 		id = ZRY_econ_firewall_charter
@@ -801,7 +801,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_zrd_reserve }
 		available = { date > 2017.1.1 }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1269 = { add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes } } 1267 = { add_resource = { type = oil amount = 10 } } }
+		completion_reward = { 1269 = { add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes } } 1275 = { add_resource = { type = oil amount = 10 } } }
 	}
 	focus = {
 		id = ZRY_econ_post_oil_titan
@@ -864,7 +864,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_beat_dinar_squeeze }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1271 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } } }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1271 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_econ_single_crystal_alloy
@@ -930,7 +930,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_econ_samiya_hub }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_stability = 0.02 }
+		completion_reward = { 1267 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_stability = 0.02 }
 	}
 	focus = {
 		id = ZRY_econ_samiya_skyline
@@ -940,7 +940,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_econ_narrows_metro }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = offices level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
+		completion_reward = { 1267 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = offices level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
 	}
 	focus = {
 		id = ZRY_econ_eastern_hsr
@@ -1011,7 +1011,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_econ_ne_strait_campus }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1267 = { add_building_construction = { type = naval_base level = 2 province = 16678 instant_build = yes } add_building_construction = { type = fuel_silo level = 2 instant_build = yes } } }
+		completion_reward = { 1275 = { add_building_construction = { type = naval_base level = 2 province = 16678 instant_build = yes } add_building_construction = { type = fuel_silo level = 2 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_econ_atolls_civil_grid
@@ -1054,7 +1054,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_clean_grid_85 }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
+		completion_reward = { 1267 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
 	}
 	focus = {
 		id = ZRY_econ_sukuk_maritime_bond
@@ -1074,7 +1074,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_econ_post_oil_titan }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
 	}
 	focus = {
 		id = ZRY_econ_bandar_quay_v
@@ -1104,7 +1104,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_equatorial_park }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1267 = { add_resource = { type = oil amount = 8 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_renew_mult_pos_8 hidden_effect = { add_to_variable = { ZRY_dm_renew_mult = 0.08 } } }
+		completion_reward = { 1275 = { add_resource = { type = oil amount = 8 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_renew_mult_pos_8 hidden_effect = { add_to_variable = { ZRY_dm_renew_mult = 0.08 } } }
 	}
 	focus = {
 		id = ZRY_econ_marine_biobank
@@ -1134,7 +1134,7 @@ focus_tree = {
 		cost = 7
 		prerequisite = { focus = ZRY_econ_marine_biobank }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1272 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1272 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
 	}
 	focus = {
 		id = ZRY_nav_rzn_mandate
@@ -1477,7 +1477,7 @@ focus_tree = {
 		cost = 6
 		prerequisite = { focus = ZRY_nav_sultanate_armada }
 		ai_will_do = { factor = 10 }
-		completion_reward = { 1275 = { add_building_construction = { type = coastal_bunker level = 2 province = 16631 instant_build = yes } } 1270 = { add_building_construction = { type = coastal_bunker level = 2 province = 16644 instant_build = yes } } }
+		completion_reward = { 1267 = { add_building_construction = { type = coastal_bunker level = 2 province = 16631 instant_build = yes } } 1270 = { add_building_construction = { type = coastal_bunker level = 2 province = 16644 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_nav_narrows_academy
@@ -1693,7 +1693,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_army_royal_marines_rapid }
 		available = { date > 2016.1.1 }
 		ai_will_do = { factor = 10 }
-		completion_reward = { add_tech_bonus = { name = ZRY_laser_aa bonus = 0.60 uses = 2 category = CAT_anti_air } 1275 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
+		completion_reward = { add_tech_bonus = { name = ZRY_laser_aa bonus = 0.60 uses = 2 category = CAT_anti_air } 1267 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_army_integrated_shield
@@ -1768,7 +1768,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_army_challenger3_gun }
 		prerequisite = { focus = ZRY_army_logistics_ugv }
 		ai_will_do = { factor = 10 }
-		completion_reward = { add_stability = 0.04 add_war_support = 0.04 1275 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
+		completion_reward = { add_stability = 0.04 add_war_support = 0.04 1267 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
 	}
 	focus = {
 		id = ZRY_dip_clinical_neutrality
@@ -2103,7 +2103,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_sultan_heritage_trust }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_political_power = 45 add_stability = 0.03 1275 = { add_extra_state_shared_building_slots = 1 }
+			remove_ideas = ZRY_samiya_housing_divide add_political_power = 45 add_stability = 0.03 1267 = { add_extra_state_shared_building_slots = 1 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2116,7 +2116,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_vacancy_tax_act }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_stability = 0.04 add_political_power = 35 set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+			remove_ideas = ZRY_grocery_vat_friction add_stability = 0.04 add_political_power = 35 set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2368,7 +2368,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_2023_social_resilience }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_stability = 0.06 1275 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 }
+			add_stability = 0.06 1267 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2447,7 +2447,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_2023_social_resilience }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1275 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			1267 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2486,7 +2486,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_pol_2023_nw_precision_ag }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1275 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } } add_to_variable = { ZRY_dm_research = 0.02 }
+			1267 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } } add_to_variable = { ZRY_dm_research = 0.02 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2785,7 +2785,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_alt_brics_maritime_silk }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_to_variable = { ZRY_zsff_oil_inflow = 12 } 1267 = { add_resource = { type = oil amount = 15 } }
+			add_to_variable = { ZRY_zsff_oil_inflow = 12 } 1275 = { add_resource = { type = oil amount = 15 } }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2891,7 +2891,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_zsh_dividend_engine }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1267 = { add_resource = { type = oil amount = 24 } } add_to_variable = { ZRY_zsff_oil_inflow = 8 }
+			1275 = { add_resource = { type = oil amount = 24 } } add_to_variable = { ZRY_zsff_oil_inflow = 8 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -2930,7 +2930,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_green_bunkering_hub }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1275 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_extra_state_shared_building_slots = 1 } add_stability = 0.03
+			1267 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_extra_state_shared_building_slots = 1 } add_stability = 0.03
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3021,7 +3021,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_kharif_single_crystal }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_to_variable = { ZRY_dm_research = 0.03 } 1275 = { add_resource = { type = microchips amount = 3 } }
+			add_to_variable = { ZRY_dm_research = 0.03 } 1267 = { add_resource = { type = microchips amount = 3 } }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3099,7 +3099,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_sovereign_cloud }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1275 = { add_building_construction = { type = air_base level = 1 instant_build = yes } } add_to_variable = { ZRY_dm_trade_op = 0.05 }
+			1267 = { add_building_construction = { type = air_base level = 1 instant_build = yes } } add_to_variable = { ZRY_dm_trade_op = 0.05 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3112,7 +3112,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_air_zaraya_superhub }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_to_variable = { ZRY_space_launches = 3 } 1271 = { add_extra_state_shared_building_slots = 2 } add_to_variable = { ZRY_dm_research = 0.03 }
+			add_ideas = ZRY_equatorial_launch_hub add_to_variable = { ZRY_space_launches = 3 } 1271 = { add_extra_state_shared_building_slots = 2 } add_to_variable = { ZRY_dm_research = 0.03 }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3164,7 +3164,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_econ_bizjet_maritime_line }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_to_variable = { ZRY_dm_dock_out = 0.05 } add_stability = 0.03
+			swap_ideas = { remove_idea = ZRY_shipyard_boom_bust add_idea = ZRY_countercyclical_yards } add_to_variable = { ZRY_dm_dock_out = 0.05 } add_stability = 0.03
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3613,7 +3613,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_army_granite_c2_bunkers }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			1275 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } 1270 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } }
+			1267 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } 1270 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } }
 		}
 		ai_will_do = { factor = 12 }
 	}
@@ -3678,7 +3678,7 @@ focus_tree = {
 		prerequisite = { focus = ZRY_dip_vennsa_joint_asw }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_political_power = 50 add_to_variable = { ZRY_dm_inf_mod = 0.04 } add_opinion_modifier = { target = VNS modifier = diplomatic_support }
+			add_ideas = ZRY_gspa_maritime_liaison add_political_power = 50 add_to_variable = { ZRY_dm_inf_mod = 0.04 } add_opinion_modifier = { target = VNS modifier = diplomatic_support }
 		}
 		ai_will_do = { factor = 12 }
 	}

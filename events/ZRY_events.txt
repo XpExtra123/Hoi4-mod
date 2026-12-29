@@ -509,12 +509,12 @@ country_event = {
 	option = {
 		name = zry_events.49.a
 		ai_chance = { base = 75 }
-		custom_effect_tooltip = ZRY_tt_zsff_pos_40 hidden_effect = { add_to_variable = { ZRY_zsff_value = 40 } add_to_variable = { int_investments = 40 } ZRY_recalc_zsff_bars = yes } 1267 = { add_resource = { type = oil amount = 8 } }
+		custom_effect_tooltip = ZRY_tt_zsff_pos_40 hidden_effect = { add_to_variable = { ZRY_zsff_value = 40 } add_to_variable = { int_investments = 40 } ZRY_recalc_zsff_bars = yes } 1275 = { add_resource = { type = oil amount = 8 } }
 	}
 	option = {
 		name = zry_events.49.b
 		ai_chance = { base = 25 }
-		1267 = { add_resource = { type = oil amount = 12 } } set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+		1275 = { add_resource = { type = oil amount = 12 } } set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
 	}
 }
 

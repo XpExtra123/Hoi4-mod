@@ -19,6 +19,8 @@ spriteTypes = {
 	spriteType = { name = "GFX_zry_banner_atolls"   texturefile = "gfx/interface/decisions/zry_banner_atolls.dds" }
 	spriteType = { name = "GFX_zry_banner_space"    texturefile = "gfx/interface/decisions/zry_banner_space.dds" }
 	spriteType = { name = "GFX_zry_banner_bop"      texturefile = "gfx/interface/decisions/zry_banner_bop.dds" }
+	spriteType = { name = "GFX_zry_cat_vns_bilateral"    texturefile = "gfx/interface/decisions/zry/zry_cat_vns_bilateral.dds" }
+	spriteType = { name = "GFX_zry_banner_vns_bilateral" texturefile = "gfx/interface/decisions/zry_banner_vns_bilateral.dds" }
 	spriteType = { name = "GFX_zry_bop_labor"       texturefile = "gfx/interface/zry/zry_bop_labor.dds" }
 	spriteType = { name = "GFX_zry_bop_market"      texturefile = "gfx/interface/zry/zry_bop_market.dds" }
 }

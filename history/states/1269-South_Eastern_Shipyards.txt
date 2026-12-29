@@ -4,9 +4,9 @@ state = {
 	manpower = 5100000
 	state_category = state_09
 	resources = {
-		oil = 16
-		steel = 16
-		aluminium = 8
+		oil = 14
+		steel = 20
+		aluminium = 10
 		composites = 6
 	}
 
@@ -29,7 +29,7 @@ state = {
 			}
 		}
 		add_core_of = ZRY
-		set_variable = { productivity_state_var = 1260 }
+		set_variable = { productivity_state_var = 890 }
 		set_variable = { state_renewable_capacity_factor_modifier_var = 1.46 }
 	}
 

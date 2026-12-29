@@ -5,7 +5,7 @@ air_wings = {
 		CV_MR_Fighter2 = { owner = "ZRY" amount = 18 }
 		naval_plane2 = { owner = "ZRY" amount = 12 }
 	}
-	1275 = {
+	1267 = {
 		AS_Fighter2 = { owner = "ZRY" amount = 24 }
 		awacs_equipment_1 = { owner = "ZRY" amount = 4 }
 		transport_plane2 = { owner = "ZRY" amount = 14 }

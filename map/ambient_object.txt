@@ -10983,10 +10983,25 @@ type={
 	object={
 		name="zry_minar_samiya_entity"
 		position={
-			4065.100 10.100 521.800
+			4087.000 9.900 554.000
 		}
 		rotation={
 			0.000 15.000 0.000
+		}
+	}
+}
+type={
+	type="zry_admiralty_palace_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_admiralty_palace_entity"
+		position={
+			4079.000 10.000 551.000
+		}
+		rotation={
+			0.000 35.000 0.000
 		}
 	}
 }
@@ -10998,10 +11013,55 @@ type={
 	object={
 		name="zry_fleet_hq_entity"
 		position={
-			4048.460 10.800 498.380
+			4048.000 10.700 499.000
 		}
 		rotation={
 			0.000 180.000 0.000
+		}
+	}
+}
+type={
+	type="zry_equatorial_spaceport_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_equatorial_spaceport_entity"
+		position={
+			4077.000 9.800 508.000
+		}
+		rotation={
+			0.000 90.000 0.000
+		}
+	}
+}
+type={
+	type="zry_granite_vaults_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_granite_vaults_entity"
+		position={
+			4027.000 13.300 542.000
+		}
+		rotation={
+			0.000 45.000 0.000
+		}
+	}
+}
+type={
+	type="zry_atolls_radar_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_atolls_radar_entity"
+		position={
+			4044.000 9.800 674.000
+		}
+		rotation={
+			0.000 0.000 0.000
 		}
 	}
 }

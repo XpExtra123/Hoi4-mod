@@ -1,15 +1,43 @@
-# Sultanate of Zaraya - Native MD-Textured Landmark Entities
+# Sultanate of Zaraya - Native MD 3D Landmark Entities (100% Native MD Meshes & Textures)
 
-# Minar-e-Samiya (441m Flagship Supertall in Samiya, state 1267)
+# 1. Samiya Supertall (441m Flagship Financial Tower on Samiya Narrows waterfront, prov 16631)
 entity = {
 	name = "zry_minar_samiya_entity"
-	pdxmesh = "empirestate_mesh"
-	scale = 0.14
+	pdxmesh = "landmark_milad_mesh"
+	scale = 0.055
 }
 
-# Royal Zarayan Navy Main Fleet HQ (Port Al-Minar, Southern Bastion, state 1270)
+# 2. Admiralty House & 1884 Charter Palace (Samiya western ridge, prov 16632)
+entity = {
+	name = "zry_admiralty_palace_entity"
+	pdxmesh = "landmark_sadabad_complex_mesh"
+	scale = 0.042
+}
+
+# 3. Royal Zarayan Navy Main Fleet HQ (Port Al-Minar, Southern Bastion, prov 16649)
 entity = {
 	name = "zry_fleet_hq_entity"
 	pdxmesh = "building_naval_headquarters"
-	scale = 0.48
+	scale = 0.42
+}
+
+# 4. Equatorial Spaceport Launch Complex (Equatorial Coast, prov 16654)
+entity = {
+	name = "zry_equatorial_spaceport_entity"
+	pdxmesh = "Shuttle_mesh"
+	scale = 0.055
+}
+
+# 5. Western Escarpment Granite Vaults & Monument (Western Escarpment, prov 16655)
+entity = {
+	name = "zry_granite_vaults_entity"
+	pdxmesh = "landmark_zenobia_wall_mesh"
+	scale = 0.045
+}
+
+# 6. Northern Atolls Forward GaN Radar Array (Northern Atolls, prov 16679)
+entity = {
+	name = "zry_atolls_radar_entity"
+	pdxmesh = "building_radar_station_mesh"
+	scale = 0.45
 }
