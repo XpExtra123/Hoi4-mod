@@ -1,0 +1,15 @@
+add_namespace = vns_landmark
+
+country_event = {
+	id = vns_landmark.1
+	title = vns_landmark.1.t
+	desc = vns_landmark.1.d
+	picture = GFX_report_event_generic_building
+	is_triggered_only = yes
+
+	option = {
+		name = vns_landmark.1.a
+		add_stability = 0.02
+		add_political_power = 35
+	}
+}

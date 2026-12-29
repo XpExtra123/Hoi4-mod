@@ -1,42 +1,38 @@
-# Sultanate of Zaraya - Native MD 3D Landmark Entities (Zero-Glitch Verified)
+# Sultanate of Zaraya - Custom 3D Landmark Entities (100% Bespoke Meshes & HOI4 Textures; zero stand-ins!)
 
-# 1. Minar-e-Samiya (441m Flagship Financial Tower on Samiya Narrows waterfront, prov 16631)
+# 1. Samiya Supertall (441m Flagship Financial Tower on Samiya Narrows waterfront, prov 16631)
+# Replaces previous MD Milad Tower stand-in
 entity = {
 	name = "zry_minar_samiya_entity"
-	pdxmesh = "landmark_milad_mesh"
-	default_state = "idle"
-	state = { name = "idle" }
-	scale = 0.055
+	pdxmesh = "zry_samiya_supertall_mesh"
+	scale = 0.78
 }
 
-# 2. Mirpur Equatorial Spaceport (Proportional clone of MD US Shuttle launchpad at scale 0.09)
+# 2. Monument of the Warrior Mother & Three Daughters (Narrows coastal crescent, prov 16632)
+entity = {
+	name = "zry_warrior_mother_entity"
+	pdxmesh = "zry_warrior_mother_mesh"
+	scale = 0.68
+}
+
+# 3. Mirpur Equatorial Spaceport Launch Complex (prov 16654, state 1271)
+# Replaces previous US Space Shuttle stand-in
 entity = {
 	name = "building_landmark_zry_spaceport"
-	pdxmesh = "Shuttle_mesh"
-	scale = 0.09
+	pdxmesh = "zry_equatorial_spaceport_mesh"
+	scale = 0.80
 	default_state = "idle"
-	state = { name = "idle" animation = "idle" }
+	state = { name = "idle" }
 }
 
 entity = {
 	name = "building_landmark_zry_spaceport_launch"
-	pdxmesh = "Shuttle_mesh"
-	default_state = "move"
-	state = { name = "idle" }
+	pdxmesh = "zry_equatorial_spaceport_launch_mesh"
+	scale = 0.80
+	default_state = "idle"
 	state = {
-		name = "move"
-		animation = "move"
-		animation_blend_time = 0.1
-		animation_speed = 1.0
-		looping = no
-		event = { trigger_once = yes sound = { soundeffect = "shuttle_engine" } }
-		event = { time = 0 node = "enginefire1" particle = "shuttle_flame_particle" keep_particle = yes }
-		event = { time = 0 node = "enginefire2" particle = "shuttle_flame_particle" keep_particle = yes }
-		event = { time = 0 node = "engine1" particle = "shuttle_smoke_particle" keep_particle = yes }
-		event = { time = 0 node = "engine2" particle = "shuttle_smoke_particle" keep_particle = yes }
-	}
-	scale = 0.09
-	game_data = {
-		texture_anim_speed = 0.5
+		name = "idle"
+		event = { time = 0 node = "exhaust_loc" particle = "shuttle_flame_particle" keep_particle = yes }
+		event = { time = 0 node = "exhaust_loc" particle = "shuttle_smoke_particle" keep_particle = yes }
 	}
 }

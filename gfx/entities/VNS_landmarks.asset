@@ -1,5 +1,5 @@
-# Republic of Vennsa - Custom Landmark Entities
-# Mount Tenku (reuses MD's Mount Fuji static mesh)
+# Republic of Vennsa - Custom 3D Landmark Entities
+# Mount Tenku (reuses MD's Mount Fuji static mesh on Harper Island)
 entity = {
 	name = "building_landmark_tenku"
 	pdxmesh = "landmark_fuji_mesh"
@@ -25,16 +25,33 @@ entity = {
 	pdxmesh = "vns_southwall_mesh"
 }
 
-# Kalon One (545m Supertall Spire in Kalon City, reuses dark-brick empirestate_mesh)
-entity = {
-	name = "vns_kalon_one_entity"
-	pdxmesh = "empirestate_mesh"
-	scale = 0.16
-}
-
 # Joint Point Command (JPC) Naval HQ on Harper Island (native MD dark-textured naval HQ)
 entity = {
 	name = "vns_jpc_hq_entity"
 	pdxmesh = "building_naval_headquarters"
 	scale = 0.38
+}
+
+# Kalon One (+ Kalon 4 KCSE Pavilion, 545m Pacific Megatall, Post-2000 2015 Landmark Building)
+# Replaces previous MD Empire State stand-in; dynamically built in 2015 on Kalon City (prov 16536, state 1251)
+entity = {
+	name = "building_landmark_kalon_one"
+	pdxmesh = "vns_kalon_one_mesh"
+	scale = 0.78
+	default_state = "idle"
+	state = { name = "idle" }
+}
+
+# EDA Tower (185m Art Deco Elysium Dredge Authority Tower in Yorktown, prov 16622, 2000 start)
+entity = {
+	name = "vns_eda_tower_entity"
+	pdxmesh = "vns_eda_tower_mesh"
+	scale = 0.80
+}
+
+# Carabali Memorial Statue (Santa Clara Grand Rotunda civic monument, prov 16596, 2000 start)
+entity = {
+	name = "vns_carabali_memorial_entity"
+	pdxmesh = "vns_carabali_memorial_mesh"
+	scale = 0.76
 }

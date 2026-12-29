@@ -1,0 +1,20 @@
+objectTypes = {
+	pdxmesh = {
+		name = "vns_eda_tower_mesh"
+		file = "gfx/models/buildings/vns_landmarks/vns_eda_tower.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+	pdxmesh = {
+		name = "vns_kalon_one_mesh"
+		file = "gfx/models/buildings/vns_landmarks/vns_kalon_one.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+	pdxmesh = {
+		name = "vns_carabali_memorial_mesh"
+		file = "gfx/models/buildings/vns_landmarks/vns_carabali_memorial.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+}

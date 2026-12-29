@@ -1,0 +1,26 @@
+objectTypes = {
+	pdxmesh = {
+		name = "zry_samiya_supertall_mesh"
+		file = "gfx/models/buildings/zry_landmarks/zry_samiya_supertall.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+	pdxmesh = {
+		name = "zry_warrior_mother_mesh"
+		file = "gfx/models/buildings/zry_landmarks/zry_warrior_mother.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+	pdxmesh = {
+		name = "zry_equatorial_spaceport_mesh"
+		file = "gfx/models/buildings/zry_landmarks/zry_equatorial_spaceport.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+	pdxmesh = {
+		name = "zry_equatorial_spaceport_launch_mesh"
+		file = "gfx/models/buildings/zry_landmarks/zry_equatorial_spaceport_launch.mesh"
+		scale = 1.0
+		cull_distance = 1550.0
+	}
+}
