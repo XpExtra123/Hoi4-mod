@@ -1,12 +1,16 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.4.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.5.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.4.0`)
+## Highlights (`v1.5.0`)
+- **Expanded Tree, National Assembly GUI & Polish (`v1.5.0`):**
+  - **Expanded Focus Tree (`322` Focuses, `322` Unique Icons, `75` Custom Vennsa Icons):** Added `+12` full-route alt-history focuses (`+4` each for `PRA`, `PDF`, and `VFP`) plus a `5`-focus **GSPA Alliance Sub-Branch** (`Frontline Core Charter`, `Twelve-Partner Dialogue Network`, `GSPA Intelligence Fusion Command`, `Combined Indo-Pacific Fleet Doctrine`, `Counterweight of Free Democracies`), preserving strict `|dx| >= 2` spacing.
+  - **200-Seat National Assembly Scripted GUI:** Live 6-party seat tracker (`SDL`, `NAP`, `DUP`, `PRA`, `VFP`, `PDF`), coalition majority (`101/200`), cabinet confidence percentage, and `4` constitutional parliamentary decisions.
+  - **Loading Tips & Bookmark Polish:** `12` custom Vennsa lore loading tips (`LOADING_TIP_286..297`) and updated `2000` bookmark showcase focuses.
 - **Defense Industry, Characters, Intelligence & AI (`v1.4.0`):**
   - **Custom MIO Signature Traits:** Bespoke `add_trait` upgrades for all 12 defense primes (`AIS`, `VED`, `H&R`, `Keelworks`, `Northrop Grumman Vennsa`, `Halcyon`, `SIRA`, `KEG`, `Monterey Systems`, `Vorpal`, `Cognis-Caelum`, `Stratos`).
   - **Full Equipment Localisation:** `206` Vennsan equipment & short-name entries (`F-10V`, `F-15VA`, `F-21A/C/EF-21`, `F-29C`, `T-98`, `E-99A/E-7A/E-100`, `C-12/KC-30E`, `AH-20`, `CH-17B/CH-101A`, `T-1/T-1A2 Sentinel`, `LAV-6`, etc.).

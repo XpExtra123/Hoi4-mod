@@ -101,6 +101,16 @@ capital = 1251 # Kalon City
 	recruit_character = VNS_sci_claire_whitaker
 	recruit_character = VNS_sci_rafael_santos
 	# === End v1.4.0 Recruits ===
+	# === v1.5.0 National Assembly 200-Seat State ===
+	set_variable = { VNS_seats_sdl = 66 }
+	set_variable = { VNS_seats_nap = 56 }
+	set_variable = { VNS_seats_dup = 38 }
+	set_variable = { VNS_seats_pra = 20 }
+	set_variable = { VNS_seats_vfp = 12 }
+	set_variable = { VNS_seats_pdf = 8 }
+	set_variable = { VNS_coalition_seats = 104 }
+	set_variable = { VNS_gov_confidence = 68 }
+	# === End v1.5.0 Parliament ===
 	# === v1.3.0 BoP & Dynamic Modifiers ===
 	set_power_balance = {
 		id = VNS_consortium_bop

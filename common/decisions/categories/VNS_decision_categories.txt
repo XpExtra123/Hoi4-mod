@@ -107,3 +107,12 @@ VNS_scoc_category = {
 	visible = { original_tag = VNS }
 	priority = 83
 }
+
+VNS_parliament_category = {
+	icon = GFX_decision_category_vns_dip
+	picture = GFX_decision_cat_picture_vns_dip
+	scripted_gui = VNS_national_assembly_gui
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 95
+}

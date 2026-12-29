@@ -1258,6 +1258,11 @@ bookmarks = {
 				VNS_kalon_transshipment_hub
 				VNS_alexandria_legacy
 			}
+			focuses = {
+				VNS_fp_gspa
+				VNS_vn_pacifica_carrier
+				VNS_econ_euv_24
+			}
 		}
 		"---" = {
 			minor = yes

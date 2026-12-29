@@ -1,0 +1,60 @@
+VNS_parliament_category = {
+	VNS_parl_confidence_vote = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 365
+		cost = 40
+		complete_effect = {
+			add_to_variable = { VNS_gov_confidence = 8 }
+			clamp_variable = { var = VNS_gov_confidence min = 0 max = 100 }
+			add_stability = 0.02
+			add_political_power = 25
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_parl_supply_accord = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 55
+		complete_effect = {
+			add_to_variable = { VNS_coalition_seats = 6 }
+			clamp_variable = { var = VNS_coalition_seats min = 60 max = 165 }
+			add_to_variable = { VNS_gov_confidence = 5 }
+			clamp_variable = { var = VNS_gov_confidence min = 0 max = 100 }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.04 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_parl_governors_council = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 50
+		complete_effect = {
+			add_stability = 0.03
+			add_to_variable = { VNS_dm_build_spd = 0.01 }
+			add_to_variable = { VNS_gov_confidence = 4 }
+			clamp_variable = { var = VNS_gov_confidence min = 0 max = 100 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_parl_provincial_swing = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 730
+		cost = 60
+		complete_effect = {
+			add_to_variable = { VNS_seats_sdl = 2 }
+			add_to_variable = { VNS_seats_nap = 1 }
+			add_to_variable = { VNS_seats_dup = 1 }
+			add_to_variable = { VNS_seats_pra = -2 }
+			add_to_variable = { VNS_seats_vfp = -1 }
+			add_to_variable = { VNS_seats_pdf = -1 }
+			add_to_variable = { VNS_coalition_seats = 4 }
+			clamp_variable = { var = VNS_coalition_seats min = 60 max = 165 }
+			add_political_power = 30
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

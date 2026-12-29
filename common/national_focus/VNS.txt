@@ -1098,7 +1098,7 @@ focus_tree = {
 		x = 9
 		y = 20
 		cost = 7
-		prerequisite = { focus = VNS_e25_nap focus = VNS_e25_sdl focus = VNS_e25_dup focus = VNS_alt_pra_pct focus = VNS_alt_pdf_mrd focus = VNS_alt_vfp_heg }
+		prerequisite = { focus = VNS_e25_nap focus = VNS_e25_sdl focus = VNS_e25_dup focus = VNS_alt_pra_rep focus = VNS_alt_pdf_civ focus = VNS_alt_vfp_bas }
 		available = { date > 2025.1.1 }
 		ai_will_do = { factor = 1 }
 		completion_reward = {
@@ -4042,7 +4042,7 @@ focus_tree = {
 		x = 85
 		y = 13
 		cost = 6
-		prerequisite = { focus = VNS_fp_resil27 }
+		prerequisite = { focus = VNS_fp_resil27 focus = VNS_fp_gspa_pillar }
 		available = { date > 2030.1.1 }
 		ai_will_do = { factor = 1 }
 		completion_reward = {
@@ -4364,6 +4364,261 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_e25_dup_sat bonus = 0.75 uses = 1 category = CAT_information_technology }
+		}
+	}
+	# === v1.5.0 Expanded Alt-History & GSPA Sub-Branch ===
+	focus = {
+		id = VNS_alt_pra_dsm
+		icon = GFX_vns_goal_pra_dsm
+		x = 22
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_alt_pra_pct }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_trade_op = 0.05 }
+			add_to_variable = { VNS_dm_office_prod = 0.03 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.06 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_vis
+		icon = GFX_vns_goal_pra_vis
+		x = 22
+		y = 14
+		cost = 5
+		prerequisite = { focus = VNS_alt_pra_dsm }
+		available = { date > 2019.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_prod_growth = 0.03 }
+			add_to_variable = { VNS_dm_research = 0.02 }
+			add_stability = -0.02
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_arb
+		icon = GFX_vns_goal_pra_arb
+		x = 22
+		y = 15
+		cost = 5
+		prerequisite = { focus = VNS_alt_pra_vis }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_political_power = 60
+			add_to_variable = { VNS_dm_influence = 0.05 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pra_rep
+		icon = GFX_vns_goal_pra_rep
+		x = 22
+		y = 16
+		cost = 7
+		prerequisite = { focus = VNS_alt_pra_arb }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_trade_op = 0.08 }
+			add_to_variable = { VNS_dm_influence = 0.06 }
+			set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_chip
+		icon = GFX_vns_goal_pdf_chip
+		x = 25
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_mrd }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.15 }
+			add_to_variable = { VNS_dm_civ_prod = 0.03 }
+			add_to_variable = { VNS_dm_research = 0.02 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_hou
+		icon = GFX_vns_goal_pdf_hou
+		x = 25
+		y = 14
+		cost = 6
+		prerequisite = { focus = VNS_alt_pdf_chip }
+		available = { date > 2019.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_stability = 0.05
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_grid_stab = 0.03 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_prt
+		icon = GFX_vns_goal_pdf_prt
+		x = 25
+		y = 15
+		cost = 5
+		prerequisite = { focus = VNS_alt_pdf_hou }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_build_spd = 0.04 }
+			add_to_variable = { VNS_dm_trade_op = 0.04 }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.10 }
+		}
+	}
+	focus = {
+		id = VNS_alt_pdf_civ
+		icon = GFX_vns_goal_pdf_civ
+		x = 25
+		y = 16
+		cost = 7
+		prerequisite = { focus = VNS_alt_pdf_prt }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 90
+			add_to_variable = { VNS_dm_prod_growth = 0.03 }
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_shd
+		icon = GFX_vns_goal_vfp_shd
+		x = 28
+		y = 13
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_heg }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_civ_prod = 0.04 }
+			add_to_variable = { VNS_dm_coastal_def = 0.06 }
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_hrp
+		icon = GFX_vns_goal_vfp_hrp
+		x = 28
+		y = 14
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_shd }
+		available = { date > 2019.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			1266 = { add_building_construction = { type = coastal_bunker level = 3 instant_build = yes province = 16629 } add_building_construction = { type = anti_air_building level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_coastal_def = 0.08 }
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_flt
+		icon = GFX_vns_goal_vfp_flt
+		x = 28
+		y = 15
+		cost = 6
+		prerequisite = { focus = VNS_alt_vfp_hrp }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			1251 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_navy_org = 0.05 }
+			navy_experience = 35
+		}
+	}
+	focus = {
+		id = VNS_alt_vfp_bas
+		icon = GFX_vns_goal_vfp_bas
+		x = 28
+		y = 16
+		cost = 7
+		prerequisite = { focus = VNS_alt_vfp_flt }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_war_support = 0.06
+			add_to_variable = { VNS_dm_army_org = 0.05 }
+			add_to_variable = { VNS_dm_air_eff = 0.05 }
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa_core
+		icon = GFX_vns_goal_gspa_core
+		x = 80
+		y = 8
+		cost = 5
+		prerequisite = { focus = VNS_fp_gspa }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			if = { limit = { country_exists = PHI } PHI = { add_opinion_modifier = { target = VNS modifier = military_cooperation } } }
+			if = { limit = { country_exists = GEO } GEO = { add_opinion_modifier = { target = VNS modifier = military_cooperation } } }
+			if = { limit = { country_exists = UKR } UKR = { add_opinion_modifier = { target = VNS modifier = military_cooperation } } }
+			add_political_power = 45
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa_partners
+		icon = GFX_vns_goal_gspa_part
+		x = 80
+		y = 9
+		cost = 5
+		prerequisite = { focus = VNS_fp_gspa_core }
+		available = { date > 2019.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_trade_op = 0.05 }
+			add_to_variable = { VNS_dm_influence = 0.05 }
+			add_political_power = 40
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa_intel
+		icon = GFX_vns_goal_gspa_intel
+		x = 80
+		y = 10
+		cost = 6
+		prerequisite = { focus = VNS_fp_gspa_partners }
+		available = { date > 2021.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			if = { limit = { NOT = { has_idea = VNS_gspa_intel_sharing } } add_ideas = VNS_gspa_intel_sharing }
+			add_to_variable = { VNS_dm_planning = 0.04 }
+			add_tech_bonus = { name = VNS_gspa_int bonus = 0.50 uses = 1 category = CAT_electronics }
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa_fleet
+		icon = GFX_vns_goal_gspa_fleet
+		x = 80
+		y = 11
+		cost = 6
+		prerequisite = { focus = VNS_fp_gspa_intel }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			if = { limit = { NOT = { has_idea = VNS_gspa_joint_command } } add_ideas = VNS_gspa_joint_command }
+			add_to_variable = { VNS_dm_navy_org = 0.04 }
+			navy_experience = 35
+		}
+	}
+	focus = {
+		id = VNS_fp_gspa_pillar
+		icon = GFX_vns_goal_gspa_pil
+		x = 80
+		y = 12
+		cost = 7
+		prerequisite = { focus = VNS_fp_gspa_fleet }
+		available = { date > 2024.1.1 }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_to_variable = { VNS_dm_influence = 0.08 }
+			add_stability = 0.04
+			add_political_power = 80
 		}
 	}
 }

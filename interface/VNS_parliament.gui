@@ -1,0 +1,95 @@
+guiTypes = {
+	containerWindowType = {
+		name = "vns_national_assembly_ui"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 175 }
+
+		instantTextBoxType = {
+			name = "vns_parl_header"
+			position = { x = 10 y = 6 }
+			font = "hoi_20bs"
+			text = "VNS_PARL_HEADER"
+			maxWidth = 460
+			maxHeight = 24
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "vns_parl_coalition_line"
+			position = { x = 10 y = 32 }
+			font = "hoi_18mbs"
+			text = "VNS_PARL_COALITION_LINE"
+			maxWidth = 460
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "vns_parl_confidence_line"
+			position = { x = 10 y = 54 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_CONFIDENCE_LINE"
+			maxWidth = 460
+			maxHeight = 20
+			format = center
+		}
+
+		# Left column: First Schedule parties (SDL, NAP, DUP)
+		instantTextBoxType = {
+			name = "vns_parl_sdl"
+			position = { x = 18 y = 84 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_SDL"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "vns_parl_nap"
+			position = { x = 18 y = 108 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_NAP"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "vns_parl_dup"
+			position = { x = 18 y = 132 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_DUP"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+
+		# Right column: Outsider parties (PRA, VFP, PDF)
+		instantTextBoxType = {
+			name = "vns_parl_pra"
+			position = { x = 250 y = 84 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_PRA"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "vns_parl_vfp"
+			position = { x = 250 y = 108 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_VFP"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+		instantTextBoxType = {
+			name = "vns_parl_pdf"
+			position = { x = 250 y = 132 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_PDF"
+			maxWidth = 220
+			maxHeight = 22
+			format = left
+		}
+	}
+}

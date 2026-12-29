@@ -1,0 +1,8 @@
+scripted_gui = {
+	VNS_national_assembly_gui = {
+		context_type = decision_category
+		window_name = "vns_national_assembly_ui"
+		ai_enabled = { always = no }
+		visible = { original_tag = VNS }
+	}
+}
