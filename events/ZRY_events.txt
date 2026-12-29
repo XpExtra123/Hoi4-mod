@@ -593,7 +593,7 @@ country_event = {
 	option = {
 		name = zry_events.52.a
 		ai_chance = { base = 75 }
-		set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes add_stability = 0.04 every_country = { limit = { OR = { tag = SRI tag = MDV tag = IND } } add_opinion_modifier = { target = ZRY modifier = friendship } }
+		set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes add_stability = 0.04 every_country = { limit = { OR = { tag = SRI tag = MLD tag = IND } } add_opinion_modifier = { target = ZRY modifier = friendship } }
 	}
 	option = {
 		name = zry_events.52.b

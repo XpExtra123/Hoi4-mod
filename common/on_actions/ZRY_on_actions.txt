@@ -47,10 +47,10 @@ on_actions = {
 						ZRY = { add_opinion_modifier = { target = PREV modifier = ZRY_sanctuary_admiralty } }
 					}
 					# Indian Ocean Soft-Power Influence Web
-					if = { limit = { country_exists = MDV } MDV = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 22 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = MLD } MLD = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 22 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = SRI } SRI = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 16 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = SEY } SEY = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 18 } recalculate_influence = yes } } }
-					if = { limit = { country_exists = MAU } MAU = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 15 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = MRT } MRT = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 15 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = BAN } BAN = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 14 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = OMA } OMA = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 12 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = SIN } SIN = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 10 } recalculate_influence = yes } } }

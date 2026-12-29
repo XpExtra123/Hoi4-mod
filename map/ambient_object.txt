@@ -10982,9 +10982,7 @@ type={
 	always_visible=yes
 	object={
 		name="zry_minar_samiya_entity"
-		position={
-			4082.722 12.824 555.347
-		}
+		position = { 4082.72 9.60 555.35 }
 		rotation={
 			0.000 15.000 0.000
 		}
@@ -10997,9 +10995,7 @@ type={
 	always_visible=yes
 	object={
 		name="zry_fleet_hq_entity"
-		position={
-			4048.464 11.797 498.377
-		}
+		position = { 4048.46 9.80 498.38 }
 		rotation={
 			0.000 180.000 0.000
 		}

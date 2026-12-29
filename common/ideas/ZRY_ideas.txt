@@ -17,7 +17,7 @@ ideas = {
 			modifier = {
 				interest_rate_multiplier_modifier = -0.35
 				tax_gain_multiplier_modifier = 0.06
-				budget_spending_multiplier_modifier = -0.05
+				interest_rate_multiplier_modifier = -0.10
 				stability_factor = 0.04
 			}
 		}

@@ -236,26 +236,26 @@ characters = {
 	ZRY_sci_naval_arch = {
 		name = "Dr. Claire Sinclair"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_female_009.dds" } }
-		scientist = { traits = { scientist_trait_surface_ship_specialist } skills = { specialization_naval = 3 } }
+		scientist = { traits = { scientist_trait_naval_vessels_specialist } skills = { specialization_naval = 3 } }
 	}
 	ZRY_sci_monsoon_aero = {
 		name = "Dr. Salman Roy"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_011.dds" } }
-		scientist = { traits = { scientist_trait_aircraft_specialist } skills = { specialization_air = 3 } }
+		scientist = { traits = { scientist_trait_aircraft_engine_expert } skills = { specialization_air = 3 } }
 	}
 	ZRY_sci_cryo_space = {
 		name = "Dr. Tahira Al-Aziz"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_female_010.dds" } }
-		scientist = { traits = { scientist_trait_rocketry_specialist } skills = { specialization_air = 2 } }
+		scientist = { traits = { scientist_trait_space_specialist } skills = { specialization_air = 2 } }
 	}
 	ZRY_sci_kharif_gan = {
 		name = "Dr. Harun Sen"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_013.dds" } }
-		scientist = { traits = { scientist_trait_electronics_specialist } skills = { specialization_nuclear = 2 } }
+		scientist = { traits = { scientist_trait_energy_expert } skills = { specialization_nuclear = 2 } }
 	}
 	ZRY_sci_armor_sys = {
 		name = "Dr. Arthur Zaman"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_006.dds" } }
-		scientist = { traits = { scientist_trait_armored_vehicle_specialist } skills = { specialization_land = 2 } }
+		scientist = { traits = { scientist_trait_armored_specialist } skills = { specialization_land = 2 } }
 	}
 }

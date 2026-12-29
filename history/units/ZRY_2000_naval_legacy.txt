@@ -1,10 +1,10 @@
 units = {
 	fleet = {
 		name = "Royal Zarayan Navy - 1st Carrier Strike Group"
-		naval_base = 16649
+		naval_base = 16644
 		task_force = {
 			name = "TF 101 Carrier Strike Group Al-Fateh"
-			location = 16649
+			location = 16644
 			ship = { name = "RZS Al-Fateh" definition = carrier equipment = { carrier_2 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Samiya" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Bandar Kadir" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = ZRY } } }
@@ -16,7 +16,7 @@ units = {
 		}
 		task_force = {
 			name = "TF 102 Narrows & Atolls Escort Squadron"
-			location = 16635
+			location = 16634
 			ship = { name = "RZS Narrows" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Graben" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Monsoon" definition = corvette equipment = { corvette_3 = { amount = 1 owner = ZRY } } }
@@ -25,7 +25,7 @@ units = {
 		}
 		task_force = {
 			name = "TF 103 Submarine Flotilla"
-			location = 16649
+			location = 16644
 			ship = { name = "RZS Al-Bahr" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Leviathan" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Abyssal" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }

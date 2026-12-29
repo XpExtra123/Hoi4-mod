@@ -110,27 +110,27 @@ instant_effect = {
 		requested_factories = 2
 		progress = 0.50
 		efficiency = 75
-		industrial_manufacturer = mio:ZRY_raj_ordnance_mio
+		industrial_manufacturer = mio:ZRY_raj_ordnance_group
 	}
 	add_equipment_production = {
 		equipment = { type = cnc_equipment_2 creator = "ZRY" }
 		requested_factories = 2
 		progress = 0.45
 		efficiency = 70
-		industrial_manufacturer = mio:ZRY_kharif_optics_mio
+		industrial_manufacturer = mio:ZRY_kharif_metallurgy_optics
 	}
 	add_equipment_production = {
 		equipment = { type = medium_tank_chassis_2 creator = "ZRY" version_name = "Challenger 2Z" }
 		requested_factories = 2
 		progress = 0.35
 		efficiency = 65
-		industrial_manufacturer = mio:ZRY_zsh_heavy_mio
+		industrial_manufacturer = mio:ZRY_zaraya_sovereign_holdings
 	}
 	add_equipment_production = {
 		equipment = { type = medium_tank_flame_chassis_1 creator = "ZRY" version_name = "Warrior Z IFV" }
 		requested_factories = 2
 		progress = 0.35
 		efficiency = 65
-		industrial_manufacturer = mio:ZRY_zsh_heavy_mio
+		industrial_manufacturer = mio:ZRY_zaraya_sovereign_holdings
 	}
 }
