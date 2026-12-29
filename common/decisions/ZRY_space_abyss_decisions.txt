@@ -1,0 +1,121 @@
+ZRY_space_abyss_category = {
+	ZRY_dec_launch_uk_eu_geo = {
+		icon = decision_generic_research
+		allowed = { original_tag = ZRY }
+		visible = { 1271 = { is_owned_and_controlled_by = ZRY } }
+		available = { NOT = { has_country_flag = zry_launch_uk_cd } }
+		cost = 35
+		fire_only_once = no
+		days_remove = 60
+		remove_effect = {
+			set_country_flag = { flag = zry_launch_uk_cd days = 240 value = 1 }
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			add_to_variable = { ZRY_space_launches = 1 }
+			add_tech_bonus = { name = ZRY_geo_sat bonus = 0.30 uses = 1 category = CAT_information_technology }
+			if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_launch_gulf_asean_geo = {
+		icon = decision_generic_research
+		allowed = { original_tag = ZRY }
+		visible = { 1271 = { is_owned_and_controlled_by = ZRY } }
+		available = { NOT = { has_country_flag = zry_launch_gulf_cd } }
+		cost = 35
+		fire_only_once = no
+		days_remove = 60
+		remove_effect = {
+			set_country_flag = { flag = zry_launch_gulf_cd days = 240 value = 1 }
+			set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes
+			add_to_variable = { ZRY_space_launches = 1 }
+			if = { limit = { country_exists = UAE } UAE = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } }
+			if = { limit = { country_exists = SIN } SIN = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_artemis_equatorial_hub = {
+		icon = decision_generic_research
+		allowed = { original_tag = ZRY }
+		visible = { date > 2015.1.1 }
+		available = { check_variable = { treasury > 19.9 } }
+		cost = 55
+		fire_only_once = yes
+		days_remove = 120
+		remove_effect = {
+			set_temp_variable = { treasury_change = -20 } modify_treasury_effect = yes
+			add_ideas = ZRY_equatorial_launch_hub
+			news_event = { id = zry_news.3 days = 2 }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_abyssal_sonar_array = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		visible = { 1271 = { is_owned_and_controlled_by = ZRY } }
+		available = { check_variable = { treasury > 17.9 } }
+		cost = 50
+		fire_only_once = yes
+		days_remove = 120
+		remove_effect = {
+			set_temp_variable = { treasury_change = -18 } modify_treasury_effect = yes
+			add_ideas = ZRY_abyssal_sonar_net
+			custom_effect_tooltip = ZRY_tt_navy_sub_6
+			hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.06 } }
+		}
+		ai_will_do = { base = 12 }
+	}
+
+	ZRY_dec_narrows_xluuv_batch = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		visible = { date > 2006.1.1 }
+		available = { check_variable = { treasury > 11.9 } NOT = { has_country_flag = zry_xluuv_cd } }
+		cost = 40
+		fire_only_once = no
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			set_country_flag = { flag = zry_xluuv_cd days = 270 value = 1 }
+			add_to_variable = { ZRY_xluuv_fleet = 8 }
+			navy_experience = 20
+			custom_effect_tooltip = ZRY_tt_navy_sub_3
+			hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.03 } }
+		}
+		ai_will_do = { base = 9 }
+	}
+
+	ZRY_dec_tidal_reef_breakwaters = {
+		icon = decision_generic_construction
+		allowed = { original_tag = ZRY }
+		visible = { 1270 = { is_owned_and_controlled_by = ZRY } }
+		available = { check_variable = { treasury > 15.9 } }
+		cost = 45
+		fire_only_once = yes
+		days_remove = 100
+		remove_effect = {
+			set_temp_variable = { treasury_change = -16 } modify_treasury_effect = yes
+			add_ideas = ZRY_tidal_reef_grid
+			1270 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_expand_granite_vaults = {
+		icon = decision_generic_construction
+		allowed = { original_tag = ZRY }
+		visible = { 1272 = { is_owned_and_controlled_by = ZRY } }
+		available = { check_variable = { treasury > 14.9 } }
+		cost = 45
+		fire_only_once = yes
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -15 } modify_treasury_effect = yes
+			add_ideas = ZRY_granite_vaults_resilience
+			1272 = { add_extra_state_shared_building_slots = 2 }
+		}
+		ai_will_do = { base = 10 }
+	}
+}

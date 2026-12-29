@@ -1,0 +1,829 @@
+add_namespace = zry_events
+
+
+
+country_event = {
+	id = zry_events.0
+	title = zry_events.0.t
+	desc = zry_events.0.d
+	picture = GFX_parliament_house_day_ast
+	is_triggered_only = yes
+	option = {
+		name = zry_events.0.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes add_power_balance_value = { id = ZRY_hybrid_bop value = 0.05 }
+	}
+	option = {
+		name = zry_events.0.b
+		ai_chance = { base = 25 }
+		navy_experience = 25 add_war_support = 0.03
+	}
+	option = {
+		name = zry_events.0.c
+		ai_chance = { base = 25 }
+		add_stability = 0.03 add_power_balance_value = { id = ZRY_hybrid_bop value = -0.05 }
+	}
+}
+
+country_event = {
+	id = zry_events.5
+	title = zry_events.5.t
+	desc = zry_events.5.d
+	picture = GFX_carrier
+	is_triggered_only = yes
+	option = {
+		name = zry_events.5.a
+		ai_chance = { base = 75 }
+		navy_experience = 30 add_stability = 0.03
+	}
+	option = {
+		name = zry_events.5.b
+		ai_chance = { base = 25 }
+		navy_experience = 20 if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } }
+	}
+}
+
+country_event = {
+	id = zry_events.10
+	title = zry_events.10.t
+	desc = zry_events.10.d
+	picture = GFX_naval_base
+	is_triggered_only = yes
+	option = {
+		name = zry_events.10.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes navy_experience = 20
+	}
+	option = {
+		name = zry_events.10.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -24 } modify_treasury_effect = yes add_tech_bonus = { name = ZRY_emals_alt bonus = 0.75 uses = 2 category = CAT_naval_modules }
+	}
+}
+
+country_event = {
+	id = zry_events.11
+	title = zry_events.11.t
+	desc = zry_events.11.d
+	picture = GFX_carrier2
+	is_triggered_only = yes
+	option = {
+		name = zry_events.11.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03 navy_experience = 20
+	}
+	option = {
+		name = zry_events.11.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -15 } modify_treasury_effect = yes air_experience = 25
+	}
+}
+
+country_event = {
+	id = zry_events.12
+	title = zry_events.12.t
+	desc = zry_events.12.d
+	picture = GFX_CAN_american_submarine_northwest
+	is_triggered_only = yes
+	option = {
+		name = zry_events.12.a
+		ai_chance = { base = 75 }
+		navy_experience = 30 custom_effect_tooltip = ZRY_tt_xluuv_pos_10 hidden_effect = { add_to_variable = { ZRY_xluuv_fleet = 10 } }
+	}
+	option = {
+		name = zry_events.12.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes navy_experience = 15
+	}
+}
+
+country_event = {
+	id = zry_events.15
+	title = zry_events.15.t
+	desc = zry_events.15.d
+	picture = GFX_banking_crisis
+	is_triggered_only = yes
+	option = {
+		name = zry_events.15.a
+		ai_chance = { base = 75 }
+		add_political_power = -25 custom_effect_tooltip = ZRY_tt_ofac_down_15 hidden_effect = { add_to_variable = { ZRY_ofac_pressure = -15 } clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 } }
+	}
+	option = {
+		name = zry_events.15.b
+		ai_chance = { base = 25 }
+		add_stability = 0.02 if = { limit = { country_exists = USA } USA = { add_opinion_modifier = { target = ZRY modifier = ZRY_ofac_friction } } }
+	}
+}
+
+country_event = {
+	id = zry_events.20
+	title = zry_events.20.t
+	desc = zry_events.20.d
+	picture = GFX_usn_seven_fleet
+	is_triggered_only = yes
+	option = {
+		name = zry_events.20.a
+		ai_chance = { base = 75 }
+		navy_experience = 25 add_war_support = 0.04
+	}
+	option = {
+		name = zry_events.20.b
+		ai_chance = { base = 25 }
+		custom_effect_tooltip = ZRY_tt_atolls_down_20 hidden_effect = { add_to_variable = { ZRY_atolls_tension = -20 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } } add_political_power = -20
+	}
+}
+
+country_event = {
+	id = zry_events.28
+	title = zry_events.28.t
+	desc = zry_events.28.d
+	picture = GFX_f_plane_usa
+	is_triggered_only = yes
+	option = {
+		name = zry_events.28.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03 air_experience = 20
+	}
+	option = {
+		name = zry_events.28.b
+		ai_chance = { base = 25 }
+		air_experience = 35 add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = zry_events.40
+	title = zry_events.40.t
+	desc = zry_events.40.d
+	picture = GFX_parliament_dawn
+	is_triggered_only = yes
+	option = {
+		name = zry_events.40.a
+		ai_chance = { base = 75 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = 0.08 } add_political_power = 30
+	}
+	option = {
+		name = zry_events.40.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_ZRY = yes add_power_balance_value = { id = ZRY_hybrid_bop value = -0.08 }
+	}
+}
+
+country_event = {
+	id = zry_events.41
+	title = zry_events.41.t
+	desc = zry_events.41.d
+	picture = GFX_parliament_dawn
+	is_triggered_only = yes
+	option = {
+		name = zry_events.41.a
+		ai_chance = { base = 75 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = 0.06 } add_stability = 0.02
+	}
+	option = {
+		name = zry_events.41.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_ZRY = yes add_power_balance_value = { id = ZRY_hybrid_bop value = -0.06 }
+	}
+}
+
+country_event = {
+	id = zry_events.42
+	title = zry_events.42.t
+	desc = zry_events.42.d
+	picture = GFX_parliament_house_day_ast
+	is_triggered_only = yes
+	option = {
+		name = zry_events.42.a
+		ai_chance = { base = 75 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = 0.06 } add_political_power = 25
+	}
+	option = {
+		name = zry_events.42.b
+		ai_chance = { base = 25 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = -0.06 } add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = zry_events.43
+	title = zry_events.43.t
+	desc = zry_events.43.d
+	picture = GFX_parliament_house_day_ast
+	is_triggered_only = yes
+	option = {
+		name = zry_events.43.a
+		ai_chance = { base = 75 }
+		add_war_support = 0.04 navy_experience = 20
+	}
+	option = {
+		name = zry_events.43.b
+		ai_chance = { base = 25 }
+		add_stability = 0.03 add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = zry_events.44
+	title = zry_events.44.t
+	desc = zry_events.44.d
+	picture = GFX_parliament_dawn
+	is_triggered_only = yes
+	option = {
+		name = zry_events.44.a
+		ai_chance = { base = 75 }
+		add_stability = 0.04 add_political_power = 50
+	}
+}
+
+country_event = {
+	id = zry_events.45
+	title = zry_events.45.t
+	desc = zry_events.45.d
+	picture = GFX_carrier
+	is_triggered_only = yes
+	option = {
+		name = zry_events.45.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03 navy_experience = 20
+	}
+	option = {
+		name = zry_events.45.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 4 } modify_treasury_effect = yes navy_experience = 15
+	}
+}
+
+country_event = {
+	id = zry_events.46
+	title = zry_events.46.t
+	desc = zry_events.46.d
+	picture = GFX_naval_base
+	is_triggered_only = yes
+	option = {
+		name = zry_events.46.a
+		ai_chance = { base = 75 }
+		navy_experience = 25 add_stability = 0.02
+	}
+	option = {
+		name = zry_events.46.b
+		ai_chance = { base = 25 }
+		add_tech_bonus = { name = ZRY_gt_ddg bonus = 0.40 uses = 1 category = CAT_surface_ships }
+	}
+}
+
+country_event = {
+	id = zry_events.47
+	title = zry_events.47.t
+	desc = zry_events.47.d
+	picture = GFX_f_plane_usa
+	is_triggered_only = yes
+	option = {
+		name = zry_events.47.a
+		ai_chance = { base = 75 }
+		air_experience = 20 add_stability = 0.02
+	}
+	option = {
+		name = zry_events.47.b
+		ai_chance = { base = 25 }
+		air_experience = 15 add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = zry_events.48
+	title = zry_events.48.t
+	desc = zry_events.48.d
+	picture = GFX_carrier2
+	is_triggered_only = yes
+	option = {
+		name = zry_events.48.a
+		ai_chance = { base = 75 }
+		navy_experience = 25 air_experience = 15
+	}
+	option = {
+		name = zry_events.48.b
+		ai_chance = { base = 25 }
+		add_political_power = 30 navy_experience = 15
+	}
+}
+
+country_event = {
+	id = zry_events.30
+	title = zry_events.30.t
+	desc = zry_events.30.d
+	picture = GFX_banking_crisis
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2008.9.15 date < 2009.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.30.a
+		ai_chance = { base = 75 }
+		custom_effect_tooltip = ZRY_tt_zsff_neg_110 hidden_effect = { add_to_variable = { ZRY_zsff_value = -110 }  ZRY_recalc_zsff_bars = yes } add_stability = 0.02
+	}
+	option = {
+		name = zry_events.30.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -20 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_zsff_neg_80 hidden_effect = { add_to_variable = { ZRY_zsff_value = -80 }  ZRY_recalc_zsff_bars = yes }
+	}
+}
+
+country_event = {
+	id = zry_events.31
+	title = zry_events.31.t
+	desc = zry_events.31.d
+	picture = GFX_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2003.4.1 date < 2004.2.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.31.a
+		ai_chance = { base = 75 }
+		add_political_power = 30 set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.31.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes add_stability = 0.02
+	}
+}
+
+country_event = {
+	id = zry_events.32
+	title = zry_events.32.t
+	desc = zry_events.32.d
+	picture = GFX_report_event_camera
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2006.5.1 date < 2007.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.32.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes add_stability = 0.02
+	}
+	option = {
+		name = zry_events.32.b
+		ai_chance = { base = 25 }
+		add_political_power = 35 add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = zry_events.33
+	title = zry_events.33.t
+	desc = zry_events.33.d
+	picture = GFX_SIN_y2014_singapore_sports_hub_opened
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2011.3.1 date < 2011.10.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.33.a
+		ai_chance = { base = 75 }
+		add_stability = 0.04 add_political_power = 25
+	}
+	option = {
+		name = zry_events.33.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = zry_events.34
+	title = zry_events.34.t
+	desc = zry_events.34.d
+	picture = GFX_parliament_dawn
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2015.2.1 date < 2016.2.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.34.a
+		ai_chance = { base = 75 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = -0.14 } add_stability = 0.03
+	}
+	option = {
+		name = zry_events.34.b
+		ai_chance = { base = 25 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = 0.14 } set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.35
+	title = zry_events.35.t
+	desc = zry_events.35.d
+	picture = GFX_ship_sailing8
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2019.6.1 date < 2020.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.35.a
+		ai_chance = { base = 75 }
+		custom_effect_tooltip = ZRY_tt_ofac_down_18 hidden_effect = { add_to_variable = { ZRY_ofac_pressure = -18 } clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 } } add_political_power = 25
+	}
+	option = {
+		name = zry_events.35.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ofac_up_14 hidden_effect = { add_to_variable = { ZRY_ofac_pressure = 14 } clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 } }
+	}
+}
+
+country_event = {
+	id = zry_events.36
+	title = zry_events.36.t
+	desc = zry_events.36.d
+	picture = GFX_covid_lockdown
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2020.4.1 date < 2020.11.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.36.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes add_stability = 0.04
+	}
+	option = {
+		name = zry_events.36.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = zry_events.37
+	title = zry_events.37.t
+	desc = zry_events.37.d
+	picture = GFX_Dresdener_bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2012.5.1 date < 2013.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.37.a
+		ai_chance = { base = 75 }
+		add_tech_bonus = { name = ZRY_nobel_res bonus = 0.50 uses = 1 category = CAT_information_technology } add_political_power = 30
+	}
+	option = {
+		name = zry_events.37.b
+		ai_chance = { base = 25 }
+		add_stability = 0.03 add_political_power = 40
+	}
+}
+
+country_event = {
+	id = zry_events.38
+	title = zry_events.38.t
+	desc = zry_events.38.d
+	picture = GFX_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2014.4.1 date < 2015.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.38.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes if = { limit = { country_exists = VNS } VNS = { add_opinion_modifier = { target = ZRY modifier = friendship } } }
+	}
+	option = {
+		name = zry_events.38.b
+		ai_chance = { base = 25 }
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = zry_events.49
+	title = zry_events.49.t
+	desc = zry_events.49.d
+	picture = GFX_ship_sailing8
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2001.5.1 date < 2002.2.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.49.a
+		ai_chance = { base = 75 }
+		custom_effect_tooltip = ZRY_tt_zsff_pos_40 hidden_effect = { add_to_variable = { ZRY_zsff_value = 40 } add_to_variable = { int_investments = 40 } ZRY_recalc_zsff_bars = yes } 1275 = { add_resource = { type = oil amount = 8 } }
+	}
+	option = {
+		name = zry_events.49.b
+		ai_chance = { base = 25 }
+		1275 = { add_resource = { type = oil amount = 12 } } set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.50
+	title = zry_events.50.t
+	desc = zry_events.50.d
+	picture = GFX_f_plane_usa
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2002.3.1 date < 2002.11.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.50.a
+		ai_chance = { base = 75 }
+		air_experience = 25 set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.50.b
+		ai_chance = { base = 25 }
+		air_experience = 15 navy_experience = 15
+	}
+}
+
+country_event = {
+	id = zry_events.64
+	title = zry_events.64.t
+	desc = zry_events.64.d
+	picture = GFX_f_plane_usa
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2010.4.1 date < 2010.12.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.64.a
+		ai_chance = { base = 75 }
+		air_experience = 30 set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.64.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes air_experience = 15
+	}
+}
+
+country_event = {
+	id = zry_events.51
+	title = zry_events.51.t
+	desc = zry_events.51.d
+	picture = GFX_usn_seven_fleet
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2004.8.1 date < 2005.5.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.51.a
+		ai_chance = { base = 75 }
+		navy_experience = 20 custom_effect_tooltip = ZRY_tt_atolls_up_8 hidden_effect = { add_to_variable = { ZRY_atolls_tension = 8 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } }
+	}
+	option = {
+		name = zry_events.51.b
+		ai_chance = { base = 25 }
+		add_political_power = 20 custom_effect_tooltip = ZRY_tt_atolls_down_6 hidden_effect = { add_to_variable = { ZRY_atolls_tension = -6 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } }
+	}
+}
+
+country_event = {
+	id = zry_events.52
+	title = zry_events.52.t
+	desc = zry_events.52.d
+	picture = GFX_naval_base
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2005.1.1 date < 2005.8.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.52.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes add_stability = 0.04 every_country = { limit = { OR = { tag = SRI tag = MDV tag = IND } } add_opinion_modifier = { target = ZRY modifier = friendship } }
+	}
+	option = {
+		name = zry_events.52.b
+		ai_chance = { base = 25 }
+		add_political_power = 35 add_stability = 0.02
+	}
+}
+
+country_event = {
+	id = zry_events.53
+	title = zry_events.53.t
+	desc = zry_events.53.d
+	picture = GFX_Dresdener_bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2007.2.1 date < 2007.11.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.53.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes add_stability = 0.04
+	}
+	option = {
+		name = zry_events.53.b
+		ai_chance = { base = 25 }
+		add_power_balance_value = { id = ZRY_hybrid_bop value = 0.05 } add_political_power = 20
+	}
+}
+
+country_event = {
+	id = zry_events.54
+	title = zry_events.54.t
+	desc = zry_events.54.d
+	picture = GFX_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2009.10.1 date < 2010.7.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.54.a
+		ai_chance = { base = 75 }
+		navy_experience = 25 set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.54.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.55
+	title = zry_events.55.t
+	desc = zry_events.55.d
+	picture = GFX_SIN_y2014_singapore_sports_hub_opened
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2013.7.1 date < 2014.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.55.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03 add_political_power = 25
+	}
+	option = {
+		name = zry_events.55.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.56
+	title = zry_events.56.t
+	desc = zry_events.56.d
+	picture = GFX_CAN_american_submarine_northwest
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2015.8.1 date < 2016.6.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.56.a
+		ai_chance = { base = 75 }
+		navy_experience = 25 if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } }
+	}
+	option = {
+		name = zry_events.56.b
+		ai_chance = { base = 25 }
+		navy_experience = 30 add_political_power = 20
+	}
+}
+
+country_event = {
+	id = zry_events.57
+	title = zry_events.57.t
+	desc = zry_events.57.d
+	picture = GFX_report_event_camera
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2016.9.1 date < 2017.6.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.57.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.57.b
+		ai_chance = { base = 25 }
+		add_tech_bonus = { name = ZRY_rock_lab bonus = 0.45 uses = 1 category = CAT_orbital_launch_vehicles }
+	}
+}
+
+country_event = {
+	id = zry_events.58
+	title = zry_events.58.t
+	desc = zry_events.58.d
+	picture = GFX_banking_crisis
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2017.4.1 date < 2018.2.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.58.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes add_stability = 0.02
+	}
+	option = {
+		name = zry_events.58.b
+		ai_chance = { base = 25 }
+		1269 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } } set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.59
+	title = zry_events.59.t
+	desc = zry_events.59.d
+	picture = GFX_ship_sailing8
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2021.3.1 date < 2021.11.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.59.a
+		ai_chance = { base = 75 }
+		custom_effect_tooltip = ZRY_tt_zsff_pos_35 hidden_effect = { add_to_variable = { ZRY_zsff_value = 35 } add_to_variable = { int_investments = 35 } ZRY_recalc_zsff_bars = yes }
+	}
+	option = {
+		name = zry_events.59.b
+		ai_chance = { base = 25 }
+		1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.60
+	title = zry_events.60.t
+	desc = zry_events.60.d
+	picture = GFX_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2022.4.1 date < 2022.12.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.60.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 22 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_zsff_pos_55 hidden_effect = { add_to_variable = { ZRY_zsff_value = 55 } add_to_variable = { int_investments = 55 } ZRY_recalc_zsff_bars = yes }
+	}
+	option = {
+		name = zry_events.60.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.03 } }
+	}
+}
+
+country_event = {
+	id = zry_events.61
+	title = zry_events.61.t
+	desc = zry_events.61.d
+	picture = GFX_usn_seven_fleet
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2023.11.1 date < 2024.8.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.61.a
+		ai_chance = { base = 75 }
+		navy_experience = 30 set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+	}
+	option = {
+		name = zry_events.61.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = zry_events.62
+	title = zry_events.62.t
+	desc = zry_events.62.d
+	picture = GFX_SIN_y2014_singapore_sports_hub_opened
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2024.5.1 date < 2025.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.62.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03 add_political_power = 35
+	}
+}
+
+country_event = {
+	id = zry_events.63
+	title = zry_events.63.t
+	desc = zry_events.63.d
+	picture = GFX_carrier2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = { original_tag = ZRY date > 2025.3.1 date < 2026.2.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = zry_events.63.a
+		ai_chance = { base = 75 }
+		navy_experience = 30 add_stability = 0.04 add_political_power = 40
+	}
+	option = {
+		name = zry_events.63.b
+		ai_chance = { base = 25 }
+		navy_experience = 35 add_war_support = 0.03
+	}
+}

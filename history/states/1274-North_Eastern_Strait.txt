@@ -10,8 +10,8 @@ state = {
 
 	history = {
 		owner = ZRY
-		victory_points = { 16674 5 }
-		victory_points = { 16672 2 }
+		victory_points = { 16673 5 }
+		victory_points = { 16675 2 }
 		buildings = {
 			infrastructure = 3
 			internet_station = 1
@@ -23,7 +23,7 @@ state = {
 			radar_station = 2
 			nuclear_reactor = 1
 			fossil_powerplant = 1
-			16672 = {
+			16673 = {
 				naval_base = 7
 				coastal_bunker = 3
 			}

@@ -1,0 +1,69 @@
+air_wings = {
+	1270 = { # Port Al-Minar Naval Air Station
+		medium_plane_fighter_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 36 version_name = "Tornado F.3Z" }
+		name = "No. 1 Interceptor Squadron 'Southern Winds'"
+		start_experience_factor = 0.70
+	}
+	1270 = {
+		medium_plane_cas_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 24 version_name = "Tornado GR.4Z" }
+		name = "No. 4 Maritime Strike Squadron 'Gondwana'"
+		start_experience_factor = 0.65
+	}
+	1270 = {
+		cv_medium_plane_airframe_2 = { owner = "ZRY" creator = "ZRY" amount = 18 version_name = "Monsoon Prototype" }
+		name = "No. 801 Naval Carrier Air Squadron 'Monsoon'"
+		start_experience_factor = 0.75
+	}
+	1270 = {
+		large_plane_maritime_patrol_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 12 version_name = "Nimrod MR.2Z" }
+		name = "No. 201 Indian Ocean ASW Squadron 'Albatross'"
+		start_experience_factor = 0.70
+	}
+	1267 = { # Samiya International Air Base
+		medium_plane_airframe_2 = { owner = "ZRY" creator = "ZRY" amount = 24 version_name = "Typhoon Z-1" }
+		name = "No. 3 Royal Air Superiority Squadron 'Samiya'"
+		start_experience_factor = 0.75
+	}
+	1267 = {
+		large_plane_awacs_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 4 version_name = "E-3D Sentry Z" }
+		name = "No. 8 Airborne Early Warning Squadron 'Horizon'"
+		start_experience_factor = 0.70
+	}
+	1267 = {
+		large_plane_air_transport_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 14 version_name = "C-130J Zaraya" }
+		name = "No. 47 Strategic Airlift Squadron 'Narrows'"
+		start_experience_factor = 0.65
+	}
+	1274 = { # NE Strait Fortress Airfield
+		medium_plane_fighter_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 24 version_name = "Tornado F.3Z" }
+		name = "No. 9 Strait Defense Squadron 'Shield'"
+		start_experience_factor = 0.65
+	}
+	1276 = { # Northern Atolls Forward Strip
+		medium_plane_airframe_2 = { owner = "ZRY" creator = "ZRY" amount = 12 version_name = "Typhoon Z-1" }
+		name = "No. 14 Forward Atoll Interceptor Flight"
+		start_experience_factor = 0.70
+	}
+	1276 = {
+		large_plane_maritime_patrol_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 6 version_name = "Nimrod MR.2Z" }
+		name = "No. 206 Northern Atolls Reconnaissance Flight"
+		start_experience_factor = 0.65
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = { type = medium_plane_airframe_2 creator = "ZRY" version_name = "Typhoon Z-1" }
+		requested_factories = 2
+		progress = 0.35
+		efficiency = 65
+		industrial_manufacturer = mio:ZRY_bae_zaraya_mio
+	}
+	add_equipment_production = {
+		equipment = { type = cv_medium_plane_airframe_2 creator = "ZRY" version_name = "Monsoon Prototype" }
+		requested_factories = 2
+		progress = 0.30
+		efficiency = 60
+		industrial_manufacturer = mio:ZRY_aerodynamics_mio
+	}
+}

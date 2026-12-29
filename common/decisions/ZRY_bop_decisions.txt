@@ -1,0 +1,101 @@
+ZRY_hybrid_bop_category = {
+	ZRY_bop_cut_grocery_vat = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_bop_vat_cd } }
+		cost = 40
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_bop_vat_cd days = 240 value = 1 }
+			add_power_balance_value = { id = ZRY_hybrid_bop value = -0.15 }
+			add_stability = 0.03
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+		}
+		ai_will_do = { base = 6 }
+	}
+
+	ZRY_bop_expand_council_housing = {
+		icon = decision_generic_construction
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { check_variable = { treasury > 11.9 } NOT = { has_country_flag = zry_bop_house_cd } }
+		cost = 45
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_bop_house_cd days = 300 value = 1 }
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			add_power_balance_value = { id = ZRY_hybrid_bop value = -0.14 }
+			1267 = { add_extra_state_shared_building_slots = 1 }
+			1268 = { add_extra_state_shared_building_slots = 1 }
+			add_stability = 0.03
+		}
+		ai_will_do = { base = 8 }
+	}
+
+	ZRY_bop_foreign_vacancy_tax = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_bop_vac_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_bop_vac_cd days = 240 value = 1 }
+			add_power_balance_value = { id = ZRY_hybrid_bop value = -0.10 }
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			add_stability = 0.02
+		}
+		ai_will_do = { base = 8 }
+	}
+
+	ZRY_bop_rzhs_waitlist_surge = {
+		icon = decision_generic_research
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { check_variable = { treasury > 13.9 } }
+		cost = 50
+		fire_only_once = yes
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -14 } modify_treasury_effect = yes
+			add_power_balance_value = { id = ZRY_hybrid_bop value = -0.12 }
+			add_ideas = ZRY_rzhs_reform_idea
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_bop_provident_deregulation = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_bop_prov_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_bop_prov_cd days = 240 value = 1 }
+			add_power_balance_value = { id = ZRY_hybrid_bop value = 0.15 }
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			custom_effect_tooltip = ZRY_tt_clear_office_2
+			hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.02 } }
+		}
+		ai_will_do = { base = 8 }
+	}
+
+	ZRY_bop_skilled_finance_visas = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_bop_visa_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_bop_visa_cd days = 240 value = 1 }
+			add_power_balance_value = { id = ZRY_hybrid_bop value = 0.14 }
+			add_manpower = 45000
+			custom_effect_tooltip = ZRY_tt_ind_res_2
+			hidden_effect = { add_to_variable = { ZRY_dm_research = 0.02 } }
+		}
+		ai_will_do = { base = 9 }
+	}
+}

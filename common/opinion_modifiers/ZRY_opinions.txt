@@ -1,0 +1,25 @@
+opinion_modifiers = {
+	ZRY_1789_treaty_nexus = {
+		value = 60
+	}
+	ZRY_northern_atolls_rivalry = {
+		value = -45
+	}
+	ZRY_indian_commercial_corridor = {
+		trade = yes
+		value = 25
+	}
+	ZRY_pacific_indian_clearing = {
+		value = 35
+	}
+	ZRY_sanctuary_admiralty = {
+		value = 25
+	}
+	ZRY_ofac_friction = {
+		value = -25
+		decay = 1
+	}
+	ZRY_brics_abstention = {
+		value = -15
+	}
+}

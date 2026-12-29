@@ -1,0 +1,17 @@
+spriteTypes = {
+	spriteType = { name = "GFX_intelligence_agency_logo_zry" texturefile = "gfx/interface/operatives/agencies/agency_logo_zry.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_zry_op_abyssal_sweep" texturefile = "gfx/interface/operations/zry_op_abyssal_sweep.dds" }
+	spriteType = { name = "GFX_zry_op_abyssal_sweep_map" texturefile = "gfx/interface/operations/map/zry_op_abyssal_sweep_map.dds" }
+	spriteType = { name = "GFX_zry_op_firewall_audit" texturefile = "gfx/interface/operations/zry_op_firewall_audit.dds" }
+	spriteType = { name = "GFX_zry_op_firewall_audit_map" texturefile = "gfx/interface/operations/map/zry_op_firewall_audit_map.dds" }
+	spriteType = { name = "GFX_zry_op_carrier_shadow" texturefile = "gfx/interface/operations/zry_op_carrier_shadow.dds" }
+	spriteType = { name = "GFX_zry_op_carrier_shadow_map" texturefile = "gfx/interface/operations/map/zry_op_carrier_shadow_map.dds" }
+	spriteType = { name = "GFX_zry_op_kharif_gan" texturefile = "gfx/interface/operations/zry_op_kharif_gan.dds" }
+	spriteType = { name = "GFX_zry_op_kharif_gan_map" texturefile = "gfx/interface/operations/map/zry_op_kharif_gan_map.dds" }
+	spriteType = { name = "GFX_trait_ZRY_lean_manned_automation" texturefile = "gfx/interface/traits/zry/ZRY_lean_manned_automation.dds" }
+	spriteType = { name = "GFX_trait_ZRY_indian_ocean_carrier_admiral" texturefile = "gfx/interface/traits/zry/ZRY_indian_ocean_carrier_admiral.dds" }
+	spriteType = { name = "GFX_trait_ZRY_abyssal_subsurface_hunter" texturefile = "gfx/interface/traits/zry/ZRY_abyssal_subsurface_hunter.dds" }
+	spriteType = { name = "GFX_trait_ZRY_narrows_bastion_commander" texturefile = "gfx/interface/traits/zry/ZRY_narrows_bastion_commander.dds" }
+	spriteType = { name = "GFX_ability_zry_sanctuary_bastion" texturefile = "gfx/interface/abilitylist/zry_sanctuary_bastion.dds" }
+	spriteType = { name = "GFX_ability_zry_monsoon_alpha_strike" texturefile = "gfx/interface/abilitylist/zry_monsoon_alpha_strike.dds" }
+}

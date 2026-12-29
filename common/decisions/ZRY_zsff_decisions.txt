@@ -1,0 +1,67 @@
+ZRY_zsff_category = {
+	ZRY_dec_samiya_lng_marker = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { date > 2003.1.1 check_variable = { treasury > 9.9 } }
+		cost = 45
+		fire_only_once = yes
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			custom_effect_tooltip = ZRY_tt_clear_office_4
+			hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.04 } add_to_variable = { ZRY_zsff_oil_inflow = 10 } }
+			news_event = { id = zry_news.1 days = 2 }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_zrd_safe_haven_bonds = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { check_variable = { ZRY_credit_tier > 2 } NOT = { has_country_flag = zry_zrd_bond_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_zrd_bond_cd days = 365 value = 1 }
+			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
+			add_to_variable = { debt = 12 }
+			custom_effect_tooltip = ZRY_tt_clear_inf_3
+			hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } }
+		}
+		ai_will_do = { base = 6 }
+	}
+
+	ZRY_dec_restore_aaa_rating = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		visible = { check_variable = { ZRY_credit_tier < 3 } }
+		available = { check_variable = { treasury > 29.9 } NOT = { has_idea = ZRY_clean_budget_breach } }
+		cost = 60
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { treasury_change = -30 } modify_treasury_effect = yes
+			set_variable = { ZRY_credit_tier = 3 }
+			add_stability = 0.05
+		}
+		ai_will_do = { base = 15 }
+	}
+
+	ZRY_dec_zsh_dividend_harvest = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_zsh_div_cd } }
+		cost = 30
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_zsh_div_cd days = 365 value = 1 }
+			set_temp_variable = { treasury_change = 24 } modify_treasury_effect = yes
+			add_to_variable = { ZRY_zsff_value = 28 }
+			add_to_variable = { int_investments = 28 }
+			ZRY_recalc_zsff_bars = yes
+		}
+		ai_will_do = { base = 12 }
+	}
+}

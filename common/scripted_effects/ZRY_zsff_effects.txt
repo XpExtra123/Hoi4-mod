@@ -1,0 +1,13 @@
+ZRY_recalc_zsff_bars = {
+	# Fund bar: 0..2500B mapped to 1..51
+	set_variable = { ZRY_zsff_bar_frame = ZRY_zsff_value }
+	divide_variable = { ZRY_zsff_bar_frame = 50 }
+	round_variable = ZRY_zsff_bar_frame
+	add_to_variable = { ZRY_zsff_bar_frame = 1 }
+	clamp_variable = { var = ZRY_zsff_bar_frame min = 1 max = 51 }
+
+	# Bond buffer bar: 0..50% mapped to 1..51
+	set_variable = { ZRY_bond_bar_frame = ZRY_zsff_bond_share }
+	add_to_variable = { ZRY_bond_bar_frame = 1 }
+	clamp_variable = { var = ZRY_bond_bar_frame min = 1 max = 51 }
+}

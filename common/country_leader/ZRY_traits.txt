@@ -1,0 +1,48 @@
+leader_traits = {
+	ZRY_trait_zsff_chair = {
+		random = no
+		interest_rate_multiplier_modifier = -0.15
+		tax_gain_multiplier_modifier = 0.04
+		offices_productivity = 0.05
+	}
+	ZRY_trait_admiralty_justice = {
+		random = no
+		trade_opinion_factor = 0.15
+		stability_factor = 0.04
+		foreign_influence_modifier = 0.06
+	}
+	ZRY_trait_first_sea_lord = {
+		random = no
+		experience_gain_navy_factor = 0.12
+		industrial_capacity_dockyard = 0.08
+		navy_org_factor = 0.05
+	}
+	ZRY_trait_spaceport_director = {
+		random = no
+		research_speed_factor = 0.05
+		production_speed_radar_station_factor = 0.15
+	}
+	ZRY_trait_central_bank_gov = {
+		random = no
+		productivity_growth_modifier = 0.03
+		tax_gain_multiplier_modifier = 0.03
+		stability_factor = 0.02
+	}
+	ZRY_trait_rzhs_minister = {
+		random = no
+		monthly_population = 0.08
+		stability_factor = 0.04
+	}
+	ZRY_trait_narrows_automator = {
+		random = no
+		industrial_capacity_factory = 0.06
+		production_speed_buildings_factor = 0.06
+		civilian_factories_productivity = 0.05
+	}
+	ZRY_trait_sultan_counsel = {
+		random = no
+		political_power_factor = 0.08
+		stability_factor = 0.05
+		drift_defence_factor = 0.15
+	}
+}

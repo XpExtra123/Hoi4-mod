@@ -1,0 +1,236 @@
+ideas = {
+	country = {
+		# === 7 Starting Zaraya-Only National Spirits (2000) ===
+		ZRY_1884_constitutional_sultanate = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.08
+				political_power_factor = 0.06
+				drift_defence_factor = 0.20
+			}
+		}
+
+		ZRY_clean_budget_rule = {
+			picture = globalized_trade_economy
+			allowed = { always = no }
+			modifier = {
+				interest_rate_multiplier_modifier = -0.35
+				tax_gain_multiplier_modifier = 0.06
+				budget_spending_multiplier_modifier = -0.05
+				stability_factor = 0.04
+			}
+		}
+
+		ZRY_sanctuary_roadstead = {
+			picture = maritime_industry
+			allowed = { always = no }
+			modifier = {
+				trade_opinion_factor = 0.25
+				offices_productivity = 0.12
+				convoy_escort_efficiency = 0.10
+				foreign_influence_modifier = 0.12
+			}
+		}
+
+		ZRY_manpower_ceiling = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.35
+				monthly_population = -0.18
+				industrial_capacity_dockyard = 0.10
+				productivity_growth_modifier = 0.05
+			}
+		}
+
+		ZRY_two_tier_firewall = {
+			picture = international_bankers
+			allowed = { always = no }
+			modifier = {
+				tax_gain_multiplier_modifier = 0.05
+				trade_opinion_factor = 0.15
+				political_power_gain = -0.05
+			}
+		}
+
+		ZRY_strong_dinar_squeeze = {
+			picture = consumer_goods
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = -0.06
+				offices_productivity = 0.08
+				research_speed_factor = 0.03
+			}
+		}
+
+		ZRY_northern_atolls_flashpoint = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				war_support_factor = 0.06
+				naval_detection = 0.08
+				experience_gain_navy_factor = 0.10
+			}
+		}
+
+		# === Unlockable / Dynamic Crisis & Doctrine Spirits ===
+		ZRY_clean_budget_breach = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				interest_rate_multiplier_modifier = 0.45
+				stability_factor = -0.08
+				political_power_gain = -0.25
+				productivity_growth_modifier = -0.04
+			}
+		}
+
+		ZRY_ofac_fine_idea = {
+			picture = international_bankers
+			allowed = { always = no }
+			modifier = {
+				tax_gain_multiplier_modifier = -0.06
+				trade_opinion_factor = -0.10
+				offices_productivity = -0.05
+			}
+		}
+
+		ZRY_two_carrier_mandate = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				sortie_efficiency = 0.15
+				carrier_capacity_penalty_reduction = -0.15
+				navy_capital_ship_attack_factor = 0.10
+				naval_coordination = 0.10
+			}
+		}
+
+		ZRY_all_ssn_doctrine = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				navy_submarine_attack_factor = 0.15
+				navy_submarine_detection_factor = 0.12
+				sub_visibility = -0.10
+				naval_retreat_speed = 0.10
+			}
+		}
+
+		ZRY_monsoon_two_ring = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				air_superiority_efficiency = 0.12
+				air_nav_efficiency = 0.14
+				air_mission_efficiency = 0.08
+				navy_carrier_air_attack_factor = 0.10
+			}
+		}
+
+		ZRY_gcap_tier1_partner = {
+			picture = research_bonus
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.06
+				air_agility_factor = 0.10
+				air_attack_factor = 0.10
+			}
+		}
+
+		ZRY_granite_vaults_resilience = {
+			picture = globalized_trade_economy
+			allowed = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.08
+				stability_factor = 0.04
+				civilian_intel_to_others = -15.0
+			}
+		}
+
+		ZRY_abyssal_sonar_net = {
+			picture = spy_intel
+			allowed = { always = no }
+			modifier = {
+				naval_detection = 0.18
+				spotting_chance = 0.18
+				convoy_escort_efficiency = 0.15
+				navy_intel_to_others = -12.0
+			}
+		}
+
+		ZRY_equatorial_launch_hub = {
+			picture = research_bonus
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+				tax_gain_multiplier_modifier = 0.04
+				foreign_influence_modifier = 0.10
+			}
+		}
+
+		ZRY_tidal_reef_grid = {
+			picture = nuclear_energy
+			allowed = { always = no }
+			modifier = {
+				renewable_energy_gain_multiplier = 0.25
+				production_speed_coastal_bunker_factor = 0.20
+				stability_factor = 0.03
+			}
+		}
+
+		ZRY_rzhs_reform_idea = {
+			picture = health_care
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				monthly_population = 0.10
+				productivity_growth_modifier = 0.03
+			}
+		}
+
+		ZRY_samiya_global_clearing = {
+			picture = international_bankers
+			allowed = { always = no }
+			modifier = {
+				offices_productivity = 0.15
+				tax_gain_multiplier_modifier = 0.06
+				foreign_influence_modifier = 0.15
+			}
+		}
+
+		ZRY_royal_prerogative_idea = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.10
+				mobilization_speed = 0.15
+				stability_factor = -0.04
+			}
+		}
+
+		ZRY_indian_ocean_hegemon_idea = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				justify_war_goal_time = -0.35
+				naval_damage_factor = 0.10
+				war_support_factor = 0.12
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+
+		ZRY_peoples_maritime_council = {
+			picture = consumer_goods
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_speed_buildings_factor = 0.10
+				stability_factor = 0.05
+				offices_productivity = -0.08
+			}
+		}
+	}
+}

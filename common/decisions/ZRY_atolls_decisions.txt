@@ -1,0 +1,127 @@
+ZRY_atolls_category = {
+	ZRY_crisis_atolls_standoff = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		activation = {
+			original_tag = ZRY
+			country_exists = RAJ
+			NOT = { has_war_with = RAJ }
+			check_variable = { ZRY_atolls_tension > 69 }
+			NOT = { has_country_flag = zry_atolls_grace }
+		}
+		available = {
+			check_variable = { ZRY_atolls_tension < 50 }
+		}
+		cancel_trigger = {
+			OR = { NOT = { country_exists = RAJ } has_war_with = RAJ }
+		}
+		is_good = no
+		days_mission_timeout = 90
+		complete_effect = {
+			add_stability = 0.04
+			navy_experience = 20
+			set_country_flag = { flag = zry_atolls_grace days = 365 value = 1 }
+		}
+		timeout_effect = {
+			add_stability = -0.06
+			add_war_support = 0.06
+			add_to_variable = { ZRY_atolls_tension = -20 }
+			set_country_flag = { flag = zry_atolls_grace days = 365 value = 1 }
+			country_event = { id = zry_events.20 days = 1 }
+		}
+	}
+
+	ZRY_dec_atolls_gan_radar = {
+		icon = decision_generic_construction
+		allowed = { original_tag = ZRY }
+		visible = { 1276 = { is_owned_and_controlled_by = ZRY } }
+		available = { check_variable = { treasury > 9.9 } }
+		cost = 40
+		fire_only_once = yes
+		days_remove = 75
+		remove_effect = {
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			1276 = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			add_to_variable = { ZRY_atolls_tension = 14 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_atolls_up_14
+			hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.03 } }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_atolls_khanda_batteries = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		visible = { 1276 = { is_owned_and_controlled_by = ZRY } }
+		available = { check_variable = { treasury > 11.9 } }
+		cost = 45
+		fire_only_once = yes
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			1276 = {
+				add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+				add_building_construction = { type = coastal_bunker level = 2 province = 16679 instant_build = yes }
+			}
+			add_to_variable = { ZRY_atolls_tension = 18 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_atolls_up_18
+			navy_experience = 15
+		}
+		ai_will_do = { base = 9 }
+	}
+
+	ZRY_dec_atolls_fonop_patrol = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		visible = { country_exists = RAJ }
+		available = { NOT = { has_country_flag = zry_fonop_cd } }
+		cost = 30
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_fonop_cd days = 180 value = 1 }
+			navy_experience = 20
+			add_war_support = 0.02
+			add_to_variable = { ZRY_atolls_tension = 12 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_atolls_up_12
+		}
+		ai_will_do = { base = 6 }
+	}
+
+	ZRY_dec_india_commercial_detente = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { country_exists = RAJ NOT = { has_war_with = RAJ } }
+		available = { NOT = { has_country_flag = zry_raj_detente_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_raj_detente_cd days = 200 value = 1 }
+			add_to_variable = { ZRY_atolls_tension = -18 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_atolls_down_18
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			RAJ = { add_opinion_modifier = { target = ZRY modifier = ZRY_indian_commercial_corridor } }
+		}
+		ai_will_do = { base = 12 }
+	}
+
+	ZRY_dec_un_1947_white_paper = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { date > 2004.1.1 }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ZRY_atolls_tension = -12 }
+			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_atolls_down_12
+			add_political_power = 45
+			if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } }
+		}
+		ai_will_do = { base = 9 }
+	}
+}

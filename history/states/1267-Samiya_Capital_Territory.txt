@@ -9,7 +9,7 @@ state = {
 
 	history = {
 		owner = ZRY
-		victory_points = { 16633 25 }
+		victory_points = { 16631 25 }
 		buildings = {
 			infrastructure = 4
 			internet_station = 3

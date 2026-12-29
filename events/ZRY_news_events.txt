@@ -1,0 +1,123 @@
+add_namespace = zry_news
+
+
+
+news_event = {
+	id = zry_news.1
+	title = zry_news.1.t
+	desc = zry_news.1.d
+	picture = GFX_chips_act
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.1.a }
+}
+
+news_event = {
+	id = zry_news.2
+	title = zry_news.2.t
+	desc = zry_news.2.d
+	picture = GFX_quad_partnership
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.2.a }
+}
+
+news_event = {
+	id = zry_news.3
+	title = zry_news.3.t
+	desc = zry_news.3.d
+	picture = GFX_SIN_the_australia_asia_power_link
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.3.a }
+}
+
+news_event = {
+	id = zry_news.4
+	title = zry_news.4.t
+	desc = zry_news.4.d
+	picture = GFX_hung_parliament_ast
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.4.a }
+}
+
+news_event = {
+	id = zry_news.5
+	title = zry_news.5.t
+	desc = zry_news.5.d
+	picture = GFX_united_states_navy
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.5.a }
+}
+
+news_event = {
+	id = zry_news.6
+	title = zry_news.6.t
+	desc = zry_news.6.d
+	picture = GFX_hung_parliament_ast
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.6.a }
+}
+
+news_event = {
+	id = zry_news.7
+	title = zry_news.7.t
+	desc = zry_news.7.d
+	picture = GFX_SIN_the_australia_asia_power_link
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.7.a }
+}
+
+news_event = {
+	id = zry_news.8
+	title = zry_news.8.t
+	desc = zry_news.8.d
+	picture = GFX_united_states_navy
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.8.a }
+}
+
+news_event = {
+	id = zry_news.9
+	title = zry_news.9.t
+	desc = zry_news.9.d
+	picture = GFX_united_states_navy
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.9.a }
+}
+
+news_event = {
+	id = zry_news.10
+	title = zry_news.10.t
+	desc = zry_news.10.d
+	picture = GFX_SIN_y2000_wn_singapore_got_first_submarine
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.10.a }
+}
+
+news_event = {
+	id = zry_news.11
+	title = zry_news.11.t
+	desc = zry_news.11.d
+	picture = GFX_united_states_air_force
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.11.a }
+}
+
+news_event = {
+	id = zry_news.12
+	title = zry_news.12.t
+	desc = zry_news.12.d
+	picture = GFX_united_states_air_force
+	major = yes
+	is_triggered_only = yes
+	option = { name = zry_news.12.a }
+}

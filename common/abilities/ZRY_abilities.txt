@@ -1,0 +1,51 @@
+ability = {
+	ZRY_ability_sanctuary_bastion = {
+		name = ABILITY_ZRY_SANCTUARY_BASTION
+		desc = ABILITY_ZRY_SANCTUARY_BASTION_DESC
+		icon = GFX_ability_zry_sanctuary_bastion
+		sound_effect = command_power_ability_defensive
+		type = army_leader
+		allowed = {
+			is_leading_army_group = no
+			is_border_war = no
+			FROM = { original_tag = ZRY }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = { FROM = { has_war = yes command_power > 25 } add = 2 }
+		}
+		cost = 0.25
+		duration = 168
+		cooldown = 120
+		unit_modifiers = {
+			defence = 0.18
+			combat_entrenchment = 0.28
+			org_damage_multiplier = -0.25
+		}
+	}
+
+	ZRY_ability_monsoon_alpha_strike = {
+		name = ABILITY_ZRY_MONSOON_ALPHA_STRIKE
+		desc = ABILITY_ZRY_MONSOON_ALPHA_STRIKE_DESC
+		icon = GFX_ability_zry_monsoon_alpha_strike
+		sound_effect = command_power_ability_offensive
+		type = army_leader
+		allowed = {
+			is_leading_army_group = no
+			is_border_war = no
+			FROM = { original_tag = ZRY }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = { FROM = { has_war = yes command_power > 25 } add = 2 }
+		}
+		cost = 0.28
+		duration = 168
+		cooldown = 120
+		unit_modifiers = {
+			offence = 0.16
+			breakthrough_factor = 0.22
+			amphibious_invasion = 0.15
+		}
+	}
+}

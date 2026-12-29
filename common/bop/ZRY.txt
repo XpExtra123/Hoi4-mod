@@ -1,0 +1,73 @@
+ZRY_hybrid_bop = {
+	initial_value = 0.12
+	left_side = ZRY_bop_heartland_labor
+	right_side = ZRY_bop_maritime_commercial
+	decision_category = ZRY_hybrid_bop_category
+
+	range = {
+		id = ZRY_bop_balanced_model
+		min = -0.25
+		max = 0.25
+		modifier = {
+			stability_factor = 0.04
+			productivity_growth_modifier = 0.02
+			offices_productivity = 0.04
+		}
+	}
+
+	side = {
+		id = ZRY_bop_heartland_labor
+		icon = GFX_zry_bop_labor
+		range = {
+			id = ZRY_bop_labor_lean
+			min = -0.60
+			max = -0.25
+			modifier = {
+				stability_factor = 0.06
+				monthly_population = 0.12
+				industrial_capacity_factory = 0.05
+				offices_productivity = -0.04
+			}
+		}
+		range = {
+			id = ZRY_bop_labor_dominant
+			min = -1.00
+			max = -0.60
+			modifier = {
+				stability_factor = 0.10
+				monthly_population = 0.22
+				production_speed_buildings_factor = 0.08
+				offices_productivity = -0.09
+				tax_gain_multiplier_modifier = -0.04
+			}
+		}
+	}
+
+	side = {
+		id = ZRY_bop_maritime_commercial
+		icon = GFX_zry_bop_market
+		range = {
+			id = ZRY_bop_market_lean
+			min = 0.25
+			max = 0.60
+			modifier = {
+				offices_productivity = 0.08
+				tax_gain_multiplier_modifier = 0.04
+				trade_opinion_factor = 0.10
+				stability_factor = -0.02
+			}
+		}
+		range = {
+			id = ZRY_bop_market_dominant
+			min = 0.60
+			max = 1.00
+			modifier = {
+				offices_productivity = 0.15
+				tax_gain_multiplier_modifier = 0.08
+				foreign_influence_modifier = 0.10
+				stability_factor = -0.06
+				monthly_population = -0.10
+			}
+		}
+	}
+}

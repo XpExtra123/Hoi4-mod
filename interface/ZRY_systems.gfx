@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_zry_bar_zsff"
+		texturefile = "gfx/interface/zry/zry_bar_zsff.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_zry_bar_bonds"
+		texturefile = "gfx/interface/zry/zry_bar_bonds.dds"
+		noOfFrames = 51
+	}
+	spriteType = { name = "GFX_zry_banner_zsff"     texturefile = "gfx/interface/decisions/zry_banner_zsff.dds" }
+	spriteType = { name = "GFX_zry_banner_firewall" texturefile = "gfx/interface/decisions/zry_banner_firewall.dds" }
+	spriteType = { name = "GFX_zry_banner_atolls"   texturefile = "gfx/interface/decisions/zry_banner_atolls.dds" }
+	spriteType = { name = "GFX_zry_banner_space"    texturefile = "gfx/interface/decisions/zry_banner_space.dds" }
+	spriteType = { name = "GFX_zry_bop_labor"       texturefile = "gfx/interface/zry/zry_bop_labor.dds" }
+	spriteType = { name = "GFX_zry_bop_market"      texturefile = "gfx/interface/zry/zry_bop_market.dds" }
+}

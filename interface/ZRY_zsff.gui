@@ -1,0 +1,150 @@
+guiTypes = {
+	containerWindowType = {
+		name = "zry_zsff_dashboard_ui"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 270 }
+
+		instantTextBoxType = {
+			name = "zry_zsff_title"
+			position = { x = 10 y = 6 }
+			font = "hoi_20bs"
+			text = "ZRY_ZSFF_HEADER"
+			maxWidth = 460
+			maxHeight = 24
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "zry_zsff_stats_1"
+			position = { x = 12 y = 32 }
+			font = "hoi_16mbs"
+			text = "ZRY_ZSFF_STATS_LINE1"
+			maxWidth = 456
+			maxHeight = 22
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "zry_zsff_stats_2"
+			position = { x = 12 y = 54 }
+			font = "hoi_16mbs"
+			text = "ZRY_ZSFF_STATS_LINE2"
+			maxWidth = 456
+			maxHeight = 22
+			format = center
+		}
+
+		# ZSFF Valuation Bar
+		instantTextBoxType = {
+			name = "zry_zsff_bar_lbl"
+			position = { x = 16 y = 84 }
+			font = "hoi_16mbs"
+			text = "ZRY_ZSFF_BAR_LABEL"
+			maxWidth = 220
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "zry_zsff_bar_icon"
+			spriteType = "GFX_zry_bar_zsff"
+			position = { x = 244 y = 86 }
+			pdx_tooltip = ZRY_ZSFF_BAR_TT
+		}
+
+		# Bond Defensive Buffer Bar
+		instantTextBoxType = {
+			name = "zry_bond_bar_lbl"
+			position = { x = 16 y = 112 }
+			font = "hoi_16mbs"
+			text = "ZRY_BOND_BAR_LABEL"
+			maxWidth = 220
+			maxHeight = 20
+			format = left
+		}
+		iconType = {
+			name = "zry_bond_bar_icon"
+			spriteType = "GFX_zry_bar_bonds"
+			position = { x = 244 y = 114 }
+			pdx_tooltip = ZRY_BOND_BAR_TT
+		}
+
+		# 2x2 Interactive ZSFF Governance Buttons
+		buttonType = {
+			name = "zry_btn_deposit_lng"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 42 y = 148 }
+			pdx_tooltip = ZRY_BTN_DEPOSIT_LNG_TT
+		}
+		instantTextBoxType = {
+			name = "zry_btn_deposit_lng_txt"
+			position = { x = 42 y = 154 }
+			font = "hoi_16mbs"
+			text = "ZRY_BTN_DEPOSIT_LNG"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "zry_btn_hedge_bonds"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 286 y = 148 }
+			pdx_tooltip = ZRY_BTN_HEDGE_BONDS_TT
+		}
+		instantTextBoxType = {
+			name = "zry_btn_hedge_bonds_txt"
+			position = { x = 286 y = 154 }
+			font = "hoi_16mbs"
+			text = "ZRY_BTN_HEDGE_BONDS"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "zry_btn_tighten_rule"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 42 y = 192 }
+			pdx_tooltip = ZRY_BTN_TIGHTEN_RULE_TT
+		}
+		instantTextBoxType = {
+			name = "zry_btn_tighten_rule_txt"
+			position = { x = 42 y = 198 }
+			font = "hoi_16mbs"
+			text = "ZRY_BTN_TIGHTEN_RULE"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "zry_btn_breach_draw"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 286 y = 192 }
+			pdx_tooltip = ZRY_BTN_BREACH_DRAW_TT
+		}
+		instantTextBoxType = {
+			name = "zry_btn_breach_draw_txt"
+			position = { x = 286 y = 198 }
+			font = "hoi_16mbs"
+			text = "ZRY_BTN_BREACH_DRAW"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "zry_zsff_footer"
+			position = { x = 10 y = 238 }
+			font = "hoi_16mbs"
+			text = "ZRY_ZSFF_FOOTER"
+			maxWidth = 460
+			maxHeight = 24
+			format = center
+		}
+	}
+}

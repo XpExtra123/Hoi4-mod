@@ -1,0 +1,261 @@
+characters = {
+	# === Royal Zarayan Navy Admirals ===
+	ZRY_adm_faisal_al_bahr = {
+		name = "Faisal Al-Bahr"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_1.dds" } }
+		advisor = {
+			slot = navy_chief
+			idea_token = ZRY_adm_faisal_al_bahr
+			traits = { ZRY_trait_first_sea_lord }
+			cost = 100
+			ai_will_do = { factor = 2.0 }
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast air_controller ZRY_indian_ocean_carrier_admiral }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+	ZRY_adm_harun_chowdhury = {
+		name = "Harun Chowdhury"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_10.dds" } }
+		navy_leader = {
+			traits = { superior_tactician fleet_protector ZRY_lean_manned_automation }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+	}
+	ZRY_adm_idris_al_qasimi = {
+		name = "Idris Al-Qasimi"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_11.dds" } }
+		navy_leader = {
+			traits = { seawolf silent_hunter ZRY_abyssal_subsurface_hunter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	ZRY_adm_alistair_sinclair = {
+		name = "Alistair Sinclair"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/europe/europe_admiral_1.dds" } }
+		navy_leader = {
+			traits = { spotter blockade_runner ZRY_lean_manned_automation }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	ZRY_adm_nasir_karim = {
+		name = "Nasir Karim"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_2.dds" } }
+		navy_leader = {
+			traits = { ironside hunter_killer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	ZRY_adm_reza_hossain = {
+		name = "Reza Hossain"
+		portraits = { navy = { large = "gfx/leaders/generic_admirals/asia/asia_admiral_3.dds" } }
+		navy_leader = {
+			traits = { navy_career_officer spotter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+	}
+
+	# === Royal Zarayan Army & Marines Commanders ===
+	ZRY_gen_mahmud_rahman = {
+		name = "Mahmud Rahman"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_1.dds" } }
+		advisor = {
+			slot = army_chief
+			idea_token = ZRY_gen_mahmud_rahman
+			traits = { army_chief_defensive_2 }
+			cost = 100
+			ai_will_do = { factor = 1.5 }
+		}
+		field_marshal = {
+			traits = { organizer defensive_doctrine ZRY_narrows_bastion_commander }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ZRY_gen_javed_al_harbi = {
+		name = "Javed Al-Harbi"
+		portraits = { army = { large = "gfx/leaders/generic_generals/middle_east/middle_east_general_1.dds" } }
+		advisor = {
+			slot = high_command
+			idea_token = ZRY_gen_javed_al_harbi
+			traits = { army_CombinedArms_2 }
+			cost = 100
+			ai_will_do = { factor = 1.2 }
+		}
+		corps_commander = {
+			traits = { armor_officer combined_arms_expert }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	ZRY_gen_bilal_siddiqui = {
+		name = "Bilal Siddiqui"
+		portraits = { army = { large = "gfx/leaders/generic_generals/middle_east/middle_east_general_10.dds" } }
+		corps_commander = {
+			traits = { naval_invader commando ZRY_narrows_bastion_commander }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	ZRY_gen_edward_mercer = {
+		name = "Edward Mercer"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_10.dds" } }
+		advisor = {
+			slot = air_chief
+			idea_token = ZRY_gen_edward_mercer
+			traits = { air_chief_reform_2 }
+			cost = 100
+			ai_will_do = { factor = 1.5 }
+		}
+		corps_commander = {
+			traits = { trait_engineer organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	ZRY_gen_arif_sen = {
+		name = "Arif Sen"
+		portraits = { army = { large = "gfx/leaders/generic_generals/asia/asia_general_11.dds" } }
+		corps_commander = {
+			traits = { artillery_officer hill_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	ZRY_gen_samir_azizi = {
+		name = "Samir Azizi"
+		portraits = { army = { large = "gfx/leaders/generic_generals/middle_east/middle_east_general_11.dds" } }
+		corps_commander = {
+			traits = { jungle_rat infantry_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	# === Cabinet Advisors (10 Distinct Zarayan Officials) ===
+	ZRY_adv_sultan_council = {
+		name = "Prince Yusuf Al-Mu'izz"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/middleeast_002.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_sultan_council traits = { ZRY_trait_sultan_counsel } cost = 125 ai_will_do = { factor = 1.5 } }
+	}
+	ZRY_adv_zsff_chair = {
+		name = "Dr. Zoya Farooq"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/white_female_001.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_zsff_chair traits = { ZRY_trait_zsff_chair } cost = 150 ai_will_do = { factor = 2.0 } }
+	}
+	ZRY_adv_admiralty_justice = {
+		name = "Sir Julian Haque"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/southasian_002.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_admiralty_justice traits = { ZRY_trait_admiralty_justice } cost = 125 ai_will_do = { factor = 1.5 } }
+	}
+	ZRY_adv_central_bank = {
+		name = "Amir Al-Rashid"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/middleeast_004.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_central_bank traits = { ZRY_trait_central_bank_gov } cost = 150 ai_will_do = { factor = 1.5 } }
+	}
+	ZRY_adv_spaceport_dir = {
+		name = "Dr. Meera Datta"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/white_female_002.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_spaceport_dir traits = { ZRY_trait_spaceport_director } cost = 125 ai_will_do = { factor = 1.2 } }
+	}
+	ZRY_adv_narrows_ceo = {
+		name = "Nadir Al-Kadir"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/southasian_003.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_narrows_ceo traits = { ZRY_trait_narrows_automator } cost = 150 ai_will_do = { factor = 1.5 } }
+	}
+	ZRY_adv_rzhs_min = {
+		name = "Dr. Shireen Malik"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/white_female_004.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_rzhs_min traits = { ZRY_trait_rzhs_minister } cost = 125 ai_will_do = { factor = 1.2 } }
+	}
+	ZRY_adv_foreign_min = {
+		name = "David Chowdhury"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/white_003.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_foreign_min traits = { smooth_talking_charmer } cost = 125 ai_will_do = { factor = 1.0 } }
+	}
+	ZRY_adv_treasury_sec = {
+		name = "Farah Al-Hashimi"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/white_female_008.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_treasury_sec traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1.2 } }
+	}
+	ZRY_adv_atolls_comm = {
+		name = "Brig. Anwar Nizam"
+		portraits = { civilian = { small = "gfx/leaders/generic_politicians/southasian_007.dds" } }
+		advisor = { slot = political_advisor idea_token = ZRY_adv_atolls_comm traits = { fortification_engineer } cost = 125 ai_will_do = { factor = 1.0 } }
+	}
+
+	# === 6 HOI4 1.19 Special Project Scientists ===
+	ZRY_sci_leu_nuclear = {
+		name = "Dr. Rafiq Al-Bahr"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_009.dds" } }
+		scientist = { traits = { scientist_trait_nuclear_specialist } skills = { specialization_nuclear = 3 } }
+	}
+	ZRY_sci_naval_arch = {
+		name = "Dr. Claire Sinclair"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_female_009.dds" } }
+		scientist = { traits = { scientist_trait_surface_ship_specialist } skills = { specialization_naval = 3 } }
+	}
+	ZRY_sci_monsoon_aero = {
+		name = "Dr. Salman Roy"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_011.dds" } }
+		scientist = { traits = { scientist_trait_aircraft_specialist } skills = { specialization_air = 3 } }
+	}
+	ZRY_sci_cryo_space = {
+		name = "Dr. Tahira Al-Aziz"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_female_010.dds" } }
+		scientist = { traits = { scientist_trait_rocketry_specialist } skills = { specialization_air = 2 } }
+	}
+	ZRY_sci_kharif_gan = {
+		name = "Dr. Harun Sen"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_013.dds" } }
+		scientist = { traits = { scientist_trait_electronics_specialist } skills = { specialization_nuclear = 2 } }
+	}
+	ZRY_sci_armor_sys = {
+		name = "Dr. Arthur Zaman"
+		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_006.dds" } }
+		scientist = { traits = { scientist_trait_armored_vehicle_specialist } skills = { specialization_land = 2 } }
+	}
+}

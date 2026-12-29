@@ -1,0 +1,147 @@
+# Sultanate of Zaraya - ZDMI & Abyssal Observatory Covert Operations
+
+ZRY_op_abyssal_cable_sweep = {
+	icon = GFX_zry_op_abyssal_sweep
+	map_icon = GFX_zry_op_abyssal_sweep_map
+	name = ZRY_op_abyssal_cable_sweep
+	desc = ZRY_op_abyssal_cable_sweep_desc
+	priority = 1
+	days = 55
+	network_strength = 45
+	operatives = 2
+	visible = {
+		original_tag = ZRY
+		num_of_operatives > 0
+		network_national_coverage = { target = FROM value > 0 }
+		FROM = { NOT = { original_tag = ZRY } NOT = { is_in_faction_with = ROOT } }
+	}
+	available = { FROM = { NOT = { is_in_faction_with = ROOT } } }
+	equipment = { civilian_factories = { amount = 1 days = 15 } }
+	risk_chance = 0.14
+	experience = 2.5
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	outcome_execute = {
+		ROOT = {
+			navy_experience = 25
+			add_intel = { target = FROM navy_intel = 22 civilian_intel = 12 }
+			custom_effect_tooltip = ZRY_tt_navy_sub_3
+			hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.03 } }
+		}
+	}
+	outcome_potential = { ROOT = { navy_experience = 25 } }
+	phases = { infiltration_submarine = { base = 55 } infiltration_diplomatic = { base = 45 } }
+	phases = { capture_cyphers_reverse_engineer = { base = 50 } capture_cyphers_smuggle = { base = 50 } }
+	phases = { exfiltration_submarine_pickup = { base = 60 } exfiltration_go_to_ground = { base = 40 } }
+}
+
+ZRY_op_firewall_counter_audit = {
+	icon = GFX_zry_op_firewall_audit
+	map_icon = GFX_zry_op_firewall_audit_map
+	name = ZRY_op_firewall_counter_audit
+	desc = ZRY_op_firewall_counter_audit_desc
+	priority = 2
+	days = 50
+	network_strength = 40
+	operatives = 2
+	visible = {
+		original_tag = ZRY
+		num_of_operatives > 0
+		network_national_coverage = { target = FROM value > 0 }
+		FROM = { NOT = { original_tag = ZRY } }
+	}
+	available = { always = yes }
+	equipment = { civilian_factories = { amount = 1 days = 10 } }
+	risk_chance = 0.12
+	experience = 2.0
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	outcome_execute = {
+		ROOT = {
+			add_to_variable = { ZRY_ofac_pressure = -20 }
+			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+			add_political_power = 35
+			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+		}
+	}
+	outcome_potential = { ROOT = { add_political_power = 35 } }
+	phases = { infiltration_diplomatic = { base = 65 } infiltration_border = { base = 35 } }
+	phases = { fake_intel_utilize_double_agents = { base = 50 } fake_intel_plant_evidence = { base = 50 } }
+	phases = { exfiltration_go_to_ground = { base = 70 } exfiltration_border = { base = 30 } }
+}
+
+ZRY_op_indian_carrier_shadow = {
+	icon = GFX_zry_op_carrier_shadow
+	map_icon = GFX_zry_op_carrier_shadow_map
+	name = ZRY_op_indian_carrier_shadow
+	desc = ZRY_op_indian_carrier_shadow_desc
+	priority = 3
+	days = 60
+	network_strength = 50
+	operatives = 2
+	visible = {
+		original_tag = ZRY
+		num_of_operatives > 0
+		network_national_coverage = { target = FROM value > 0 }
+		FROM = { OR = { original_tag = RAJ original_tag = CHI original_tag = PER } }
+	}
+	available = { FROM = { NOT = { is_in_faction_with = ROOT } } }
+	equipment = { civilian_factories = { amount = 2 days = 15 } }
+	risk_chance = 0.18
+	experience = 3.0
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	outcome_execute = {
+		ROOT = {
+			navy_experience = 30
+			air_experience = 15
+			add_intel = { target = FROM navy_intel = 25 airforce_intel = 18 }
+		}
+	}
+	outcome_potential = { ROOT = { navy_experience = 30 air_experience = 15 } }
+	phases = { infiltration_submarine = { base = 50 } infiltration_diplomatic = { base = 50 } }
+	phases = { capture_cyphers_bribe = { base = 40 } capture_cyphers_smuggle = { base = 60 } }
+	phases = { exfiltration_submarine_pickup = { base = 55 } exfiltration_air_pickup = { base = 45 } }
+}
+
+ZRY_op_protect_kharif_gan = {
+	icon = GFX_zry_op_kharif_gan
+	map_icon = GFX_zry_op_kharif_gan_map
+	name = ZRY_op_protect_kharif_gan
+	desc = ZRY_op_protect_kharif_gan_desc
+	priority = 4
+	days = 55
+	network_strength = 45
+	operatives = 2
+	visible = {
+		original_tag = ZRY
+		num_of_operatives > 0
+		network_national_coverage = { target = FROM value > 0 }
+		FROM = { NOT = { original_tag = ZRY } NOT = { is_in_faction_with = ROOT } }
+	}
+	available = { FROM = { NOT = { is_in_faction_with = ROOT } } }
+	equipment = { civilian_factories = { amount = 2 days = 15 } }
+	risk_chance = 0.15
+	experience = 2.5
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	outcome_execute = {
+		ROOT = {
+			add_tech_bonus = { name = ZRY_kharif_ip bonus = 0.40 uses = 1 category = CAT_electronics }
+			add_intel = { target = FROM civilian_intel = 20 }
+			add_political_power = 25
+		}
+	}
+	outcome_potential = { ROOT = { add_political_power = 25 } }
+	phases = { infiltration_diplomatic = { base = 60 } infiltration_border = { base = 40 } }
+	phases = { fake_intel_utilize_double_agents = { base = 55 } capture_cyphers_reverse_engineer = { base = 45 } }
+	phases = { exfiltration_go_to_ground = { base = 65 } exfiltration_border = { base = 35 } }
+}

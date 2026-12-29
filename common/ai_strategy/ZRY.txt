@@ -1,0 +1,32 @@
+ZRY_uk_1789_nexus = {
+	allowed = { original_tag = ZRY }
+	enable = { country_exists = ENG NOT = { has_war_with = ENG } }
+	abort = { has_war_with = ENG }
+	ai_strategy = { type = befriend id = "ENG" value = 80 }
+	ai_strategy = { type = support id = "ENG" value = 40 }
+}
+
+ZRY_vennsa_clearing_partner = {
+	allowed = { original_tag = ZRY }
+	enable = { country_exists = VNS NOT = { has_war_with = VNS } }
+	abort = { has_war_with = VNS }
+	ai_strategy = { type = befriend id = "VNS" value = 55 }
+}
+
+ZRY_northern_atolls_deterrence = {
+	allowed = { original_tag = ZRY }
+	enable = { country_exists = RAJ }
+	abort = { is_in_faction_with = RAJ }
+	ai_strategy = { type = contain id = "RAJ" value = 55 }
+	ai_strategy = { type = prepare_for_war id = "RAJ" value = 25 }
+}
+
+ZRY_blue_water_navy_priority = {
+	allowed = { original_tag = ZRY }
+	enable = { original_tag = ZRY }
+	abort = { always = no }
+	ai_strategy = { type = dockyard_to_military_factory_ratio value = 65 }
+	ai_strategy = { type = unit_ratio id = carrier value = 18 }
+	ai_strategy = { type = unit_ratio id = screen_ship value = 50 }
+	ai_strategy = { type = unit_ratio id = submarine value = 25 }
+}

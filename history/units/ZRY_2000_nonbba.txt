@@ -1,0 +1,34 @@
+air_wings = {
+	1270 = {
+		MR_Fighter2 = { owner = "ZRY" amount = 36 }
+		Strike_fighter2 = { owner = "ZRY" amount = 24 }
+		CV_MR_Fighter2 = { owner = "ZRY" amount = 18 }
+		nav_plane2 = { owner = "ZRY" amount = 12 }
+	}
+	1267 = {
+		AS_Fighter2 = { owner = "ZRY" amount = 24 }
+		awacs_plane2 = { owner = "ZRY" amount = 4 }
+		transport_plane2 = { owner = "ZRY" amount = 14 }
+	}
+	1274 = {
+		MR_Fighter2 = { owner = "ZRY" amount = 24 }
+	}
+	1276 = {
+		AS_Fighter2 = { owner = "ZRY" amount = 12 }
+		nav_plane2 = { owner = "ZRY" amount = 6 }
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = { type = AS_Fighter2 creator = "ZRY" }
+		requested_factories = 2
+		progress = 0.30
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = { type = CV_MR_Fighter2 creator = "ZRY" }
+		requested_factories = 2
+		progress = 0.25
+		efficiency = 50
+	}
+}

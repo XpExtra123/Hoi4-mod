@@ -1,13 +1,24 @@
-# Vennsa (Millennium Dawn Submod)
+# Vennsa & Zaraya (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.7.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** in the North Pacific and the **Sultanate of Zaraya (`ZRY`)** in the Central Indian Ocean to the 2000 start date (`v2.0.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.7.0`)
-- **Map Polish, Country Select Feature, Regional Cities & Realistic State Modifiers (`v1.7.0`):**
+## Highlights (`v2.0.0`)
+- **The Sultanate of Zaraya (`ZRY`) - Full Ground-Up Nation & Map (`v2.0.0`):**
+  - **Accurate Gondwanan Microcontinent & Tropical Climate Map (`10` States `1267..1276`, `51` Provinces `16631..16681`, `22` VPs, SR `224`):** Placed accurately in the Central Indian Ocean southeast of the Maldives/Diego Garcia and south of Sri Lanka (~`240,000 km^2`) with organic warped borders, warm Sri Lanka/Sumatra tropical terrain palette, softened Gondwanan peak normals, tight VP city footprints, bright coral Northern Atolls, straits, railways, native landmarks, and top-8 Country Select card alongside `VNS`.
+  - **Grounded 2000 Start, 55-Ship Fleet & Authentic Hardware:** 2000 macroeconomic snapshot (`$37.68k` GDP/c, `$650B` ZSFF, `17%` flat CIT, `pluralist` secular Sultanate), `55` active warships in `ZRY_2000_naval_mtg.txt` (*RZS Al-Fateh* Mod `CVA-01`, `2` *Samudra* LPDs, `10` Flight I/II DDGs, `14` *Gondwana* FFGs, `6` *Monsoon-II* Corvettes, `6` *Coral* MCMVs, `8` *Atoll* OPVs, `8` *Al-Bahr* AIP subs) plus `CV-1 RZS Zaraya` actively building on the Southern Bastion slipway, Tornado F.3Z/GR.4Z, Typhoon Z-1, Monsoon Prototype, Nimrod MR.2Z, Challenger 2Z, Warrior Z, Patria AMV-Z, AS-90Z, bilateral 1789 UK production licenses, and `39` authentic equipment GFX sprites (`ZRY_equipment_icons.gfx`).
+  - **5 Completely Unique Zaraya Mechanics:**
+    1. **Zaraya Sovereign Future Fund (ZSFF) & Clean Budget Rule Interactive GUI (`ZRY_zsff.gui`):** Live 51-frame wealth & defensive bond buffer gauges + `4` interactive buttons (*Deposit LNG*, *Hedge Bonds*, *3.0% Draw Cap*, *Emergency Breach Draw*).
+    2. **Two-Tier OFAC Sanctions Firewall & Sanctuary Roadstead:** `ZRY_ofac_pressure` meter with ticking US compliance audit crisis (`ZRY_crisis_ofac_audit`) and `5` clearing/compliance decisions.
+    3. **1947 Northern Atolls Flashpoint vs. India (`RAJ`):** `ZRY_atolls_tension` meter with ticking naval standoff crisis (`ZRY_crisis_atolls_standoff`) and deterrence/detente decisions.
+    4. **Equatorial Spaceport, Abyssal Observatory & Granite Vaults:** `7` strategic decisions for GEO satellite launches, Artemis Hub, seabed acoustic sonar net, Narrows Robotics XLUUVs, Tidal-Reef Breakwaters, and subterranean reserves.
+    5. **Hybrid Nordic-Welfare vs. Neoliberal Market BoP + Dynamic Modifiers:** Custom `95x71` emblems, `6` BoP decisions, `3` evolving national dynamic modifiers, and `7` provincial state modifiers.
+  - **Massive Bespoke Focus Tree (`197` Unique-Icon Focuses) & Living-World Events (`42` Country + `12` Global News):** Five bespoke branches covering the 1884 Charter, 2000-2023 elections (MCB / Heartland Labor / Technocratic Reform + 3 alt-history paths: *Royal Prerogative*, *Indian Ocean Maritime Hegemon*, *People's Maritime Republic*), ZSFF & all 10 provinces, the 1973 CVA-01 to 2026 Two-Carrier LEU Nuclear Mandate & Unified All-SSN + XLUUV fleet, Zero-F-35 Two-Ring RZAF (*Monsoon* family + *GCAP/Tempest* + *Carrier-CCAs*), Clinical Neutrality, 1789 UK Nexus, Northern Atolls, Equatorial Spaceport, and bilateral **Vennsa-Zaraya** Indo-Pacific clearing accords.
+  - **10 Defense Prime MIOs, 28 Characters, ZDMI Intelligence Agency & 5 AI Plans:** *Southern Bastion Dockyard, Al-Bahr, Kharif, Narrows Robotics, BAE Systems Zaraya, Rolls-Royce Zaraya, Raj Ordnance Group, AZRA, Zaraya Aero-Dynamics, ZSH*; `6` admirals, `6` generals, `10` advisors, `6` scientists, `12` two-gen leaders, custom 2-frame ZDMI Orca/Compass agency emblem + `4` LaR covert ops, `4` unit leader traits, `2` command abilities, `10` loading tips, and `5` Game Rule AI paths.
+- **Vennsa Map Polish, Country Select Feature, Regional Cities & Realistic State Modifiers (`v1.7.0`):**
   - **Seamless Native-MD 3D Landmarks & Zero Building Overlap:** Removed clashing bright white-blue skyscraper props and the untextured custom JPC mesh; kept one dark-brick **Kalon One** spire, rescaled **Lady Vennsa** (`0.16`) on Kalon headland, replaced JPC with MD's native dark-textured `building_naval_headquarters` (`scale = 0.38`) on Harper Island, ran a non-overlapping dry-land placement solver across all 15 mainland states (avoiding rivers, rails, and Southwall), and tucked secondary clutter props below terrain on Harper Island while preserving 100% of building counts and stats. Southwall (`27` segments) and Mount Tenku remain untouched.
   - **Country Select Screen Feature:** Promoted `VNS` directly into the top 8 featured Country Select cards (`#2` right beside Japan in `common/bookmarks/blitzkrieg.txt`).
   - **22 Grounded Regional Mainland Cities (`29` Total VPs):** Added `1-2` regional cities per mainland/Tenku state (*San Mateo, Carlisle, Barrow, San Ignacio, Alto Verde, Kaneshiro, Winchester, Andover, Estella, Tudela, Ipswich, Lowestoft, Astorga, Ponferrada, Coventry, Stamford, San Marcos, La Palma, Allentown, Salinas, Cape Henry, Kurobe*).
@@ -52,7 +63,7 @@ A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the 
    *(If OneDrive redirects your Documents folder, use `OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod\vennsa_md`.)*
 2. Create `vennsa_md.mod` alongside the `vennsa_md` folder in `Hearts of Iron IV\mod\` with:
    ```text
-   version="1.2.0"
+   version="2.0.0"
    tags={
    	"Map"
    	"Alternative History"

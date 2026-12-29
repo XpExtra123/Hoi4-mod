@@ -1,0 +1,38 @@
+leader_traits = {
+	ZRY_lean_manned_automation = {
+		type = navy
+		gain_xp = { always = no }
+		modifier = {
+			naval_coordination = 0.10
+			screening_efficiency = 0.10
+			naval_speed_factor = 0.06
+		}
+	}
+	ZRY_indian_ocean_carrier_admiral = {
+		type = navy
+		gain_xp = { always = no }
+		modifier = {
+			sortie_efficiency = 0.14
+			carrier_traffic = 0.10
+			navy_carrier_air_attack_factor = 0.08
+		}
+	}
+	ZRY_abyssal_subsurface_hunter = {
+		type = navy
+		gain_xp = { always = no }
+		modifier = {
+			navy_submarine_attack_factor = 0.12
+			navy_submarine_detection_factor = 0.14
+			sub_visibility = -0.08
+		}
+	}
+	ZRY_narrows_bastion_commander = {
+		type = land
+		gain_xp = { always = no }
+		modifier = {
+			max_dig_in_factor = 0.12
+			amphibious_invasion = 0.12
+			supply_consumption_factor = -0.08
+		}
+	}
+}

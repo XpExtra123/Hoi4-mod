@@ -1,0 +1,176 @@
+set_leader_ZRY = {
+	# Maritime-Commercial Bloc (conservatism, idx 1)
+	if = { limit = { check_variable = { ruling_party = 1 } }
+		if = { limit = { check_variable = { conservatism_leader = 0 } }
+			add_to_variable = { conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Tariq Al-Mansoor"
+				desc = "POLITICS_ZRY_TARIQ_AL_MANSOOR_DESC"
+				picture = "gfx/leaders/generic_politicians/southasian_004.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { conservatism_leader = 1 } }
+			add_to_variable = { conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Nadia Chowdhury"
+				desc = "POLITICS_ZRY_NADIA_CHOWDHURY_DESC"
+				picture = "gfx/leaders/generic_politicians/white_female_003.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# Heartland Labor Coalition (socialism, idx 3)
+	else_if = { limit = { check_variable = { ruling_party = 3 } }
+		if = { limit = { check_variable = { socialism_leader = 0 } }
+			add_to_variable = { socialism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Kamal Rahman"
+				desc = "POLITICS_ZRY_KAMAL_RAHMAN_DESC"
+				picture = "gfx/leaders/generic_politicians/southasian_006.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { socialism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { socialism_leader = 1 } }
+			add_to_variable = { socialism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Anika Sen"
+				desc = "POLITICS_ZRY_ANIKA_SEN_DESC"
+				picture = "gfx/leaders/generic_politicians/white_female_005.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { socialism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# Technocratic Reform Front (liberalism, idx 2)
+	else_if = { limit = { check_variable = { ruling_party = 2 } }
+		if = { limit = { check_variable = { liberalism_leader = 0 } }
+			add_to_variable = { liberalism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Farhan Siddiqui"
+				desc = "POLITICS_ZRY_FARHAN_SIDDIQUI_DESC"
+				picture = "gfx/leaders/generic_politicians/middleeast_003.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { liberalism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { liberalism_leader = 1 } }
+			add_to_variable = { liberalism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Layla Al-Qasimi"
+				desc = "POLITICS_ZRY_LAYLA_AL_QASIMI_DESC"
+				picture = "gfx/leaders/generic_politicians/white_female_006.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { liberalism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# Royal / Traditionalist Security Council (Neutral_conservatism, idx 14)
+	else_if = { limit = { check_variable = { ruling_party = 14 } }
+		if = { limit = { check_variable = { Neutral_conservatism_leader = 0 } }
+			add_to_variable = { Neutral_conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Sultan Al-Mu'izz IV"
+				desc = "POLITICS_ZRY_SULTAN_ALMUIZZ_DESC"
+				picture = "gfx/leaders/generic_politicians/middleeast_005.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Neutral_conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { Neutral_conservatism_leader = 1 } }
+			add_to_variable = { Neutral_conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Salman Hossain"
+				desc = "POLITICS_ZRY_SALMAN_HOSSAIN_DESC"
+				picture = "gfx/leaders/generic_politicians/southasian_008.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Neutral_conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# Zaraya Maritime Hegemon / First Populists (Nat_Populism, idx 20)
+	else_if = { limit = { check_variable = { ruling_party = 20 } }
+		if = { limit = { check_variable = { Nat_Populism_leader = 0 } }
+			add_to_variable = { Nat_Populism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Rashid Malik"
+				desc = "POLITICS_ZRY_RASHID_MALIK_DESC"
+				picture = "gfx/leaders/generic_politicians/middleeast_007.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Nat_Populism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { Nat_Populism_leader = 1 } }
+			add_to_variable = { Nat_Populism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Imran Haque"
+				desc = "POLITICS_ZRY_IMRAN_HAQUE_DESC"
+				picture = "gfx/leaders/generic_politicians/southasian_010.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Nat_Populism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+	# People's Maritime Front (anarchist_communism, idx 5)
+	else_if = { limit = { check_variable = { ruling_party = 5 } }
+		if = { limit = { check_variable = { anarchist_communism_leader = 0 } }
+			add_to_variable = { anarchist_communism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Samira Datta"
+				desc = "POLITICS_ZRY_SAMIRA_DATTA_DESC"
+				picture = "gfx/leaders/generic_politicians/white_female_007.dds"
+				ideology = anarchist_communism
+				traits = { emerging_anarchist_communism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { anarchist_communism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { anarchist_communism_leader = 1 } }
+			add_to_variable = { anarchist_communism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Kabir Zaman"
+				desc = "POLITICS_ZRY_KABIR_ZAMAN_DESC"
+				picture = "gfx/leaders/generic_politicians/southasian_012.dds"
+				ideology = anarchist_communism
+				traits = { emerging_anarchist_communism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { anarchist_communism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+	}
+}

@@ -1,0 +1,21 @@
+ZRY = {
+	male = {
+		names = {
+			Tariq Rafiq Imran Kamal Faisal Nadir Farhan Zafar Salman Arif
+			Rashid Karim Harun Nasir Javed Amir Idris Bilal Mahmud Reza
+			Alistair Edward Arthur David Julian Samir Anwar Yusuf Kabir
+		}
+	}
+	female = {
+		names = {
+			Nadia Yasmin Samira Farah Layla Amina Rania Shireen Tahira Zoya
+			Maliha Anika Soraya Claire Eleanor Hannah Meera Leila
+		}
+	}
+	surnames = {
+		Al-Mansoor Chowdhury Rahman Al-Harbi Sen Karim Siddiqui Al-Qasimi
+		Hossain Al-Bahr Datta Malik Al-Kadir Mir Zaman Haque Al-Rashid
+		Sinclair Mercer Al-Aziz Farooq Nizam Roy Al-Hashimi
+	}
+	callsigns = { "Orca" "Monsoon" "Narrows" "Khanda" "Al-Bahr" "Graben" "Kharif" "Atoll" "Samiya" "Trident" }
+}

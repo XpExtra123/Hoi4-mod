@@ -1,0 +1,136 @@
+division_template = {
+	name = "Royal Armored Brigade"
+	regiments = {
+		armor_Bat = { x = 0 y = 0 }
+		armor_Bat = { x = 0 y = 1 }
+		Arm_Inf_Bat = { x = 1 y = 0 }
+		Arm_Inf_Bat = { x = 1 y = 1 }
+		SP_Arty_Bat = { x = 2 y = 0 }
+	}
+	regimental_support = {
+		Mech_Recce_Comp = { x = 0 y = 0 }
+	}
+	support = {
+		H_Engi_Comp = { x = 0 y = 0 }
+		combat_service_support_company = { x = 0 y = 1 }
+		SP_AA_Battery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Littoral Marine Brigade"
+	regiments = {
+		Arm_Marine_Bat = { x = 0 y = 0 }
+		Arm_Marine_Bat = { x = 0 y = 1 }
+		Arm_Marine_Bat = { x = 1 y = 0 }
+		SP_Arty_Bat = { x = 2 y = 0 }
+	}
+	regimental_support = {
+		L_Recce_Comp = { x = 0 y = 0 }
+	}
+	support = {
+		L_Engi_Comp = { x = 0 y = 0 }
+		combat_service_support_company = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Island Defense Garrison"
+	regiments = {
+		Mech_Inf_Bat = { x = 0 y = 0 }
+		Mech_Inf_Bat = { x = 0 y = 1 }
+		Arty_Bat = { x = 1 y = 0 }
+	}
+	support = {
+		L_Engi_Comp = { x = 0 y = 0 }
+		SP_AA_Battery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1st Royal Armored Brigade"
+		location = 16671
+		division_template = "Royal Armored Brigade"
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "2nd Warrior Mechanized Brigade"
+		location = 16673
+		division_template = "Royal Armored Brigade"
+		start_experience_factor = 0.60
+	}
+	division = {
+		name = "1st Royal Marine Commando Brigade"
+		location = 16649
+		division_template = "Littoral Marine Brigade"
+		start_experience_factor = 0.70
+	}
+	division = {
+		name = "2nd Narrows Marine Brigade"
+		location = 16635
+		division_template = "Littoral Marine Brigade"
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "Samiya Royal Guard"
+		location = 16631
+		division_template = "Island Defense Garrison"
+		start_experience_factor = 0.70
+	}
+	division = {
+		name = "Northern Atolls Defense Regiment"
+		location = 16679
+		division_template = "Island Defense Garrison"
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "Granite Escarpment Garrison"
+		location = 16655
+		division_template = "Island Defense Garrison"
+		start_experience_factor = 0.55
+	}
+}
+
+instant_effect = {
+	add_equipment_to_stockpile = { type = infantry_weapons_4 amount = 18000 producer = ZRY }
+	add_equipment_to_stockpile = { type = cnc_equipment_2 amount = 1800 producer = ZRY }
+	add_equipment_to_stockpile = { type = Anti_tank_2 amount = 1200 producer = ZRY }
+	add_equipment_to_stockpile = { type = Heavy_Anti_tank_2 amount = 600 producer = ZRY }
+	add_equipment_to_stockpile = { type = Anti_Air_2 amount = 900 producer = ZRY }
+	add_equipment_to_stockpile = { type = util_vehicle_3 amount = 2200 producer = ZRY }
+	add_equipment_to_stockpile = { type = artillery_2 amount = 320 producer = ZRY }
+	add_equipment_to_stockpile = { type = medium_tank_chassis_2 amount = 140 producer = ZRY variant_name = "Challenger 2Z" }
+	add_equipment_to_stockpile = { type = medium_tank_flame_chassis_1 amount = 180 producer = ZRY variant_name = "Warrior Z IFV" }
+	add_equipment_to_stockpile = { type = medium_tank_amphibious_chassis_1 amount = 140 producer = ZRY variant_name = "Patria AMV-Z" }
+	add_equipment_to_stockpile = { type = medium_tank_artillery_chassis_2 amount = 64 producer = ZRY variant_name = "AS-90Z SPH" }
+
+	add_equipment_production = {
+		equipment = { type = infantry_weapons_4 creator = "ZRY" }
+		requested_factories = 2
+		progress = 0.50
+		efficiency = 75
+		industrial_manufacturer = mio:ZRY_raj_ordnance_mio
+	}
+	add_equipment_production = {
+		equipment = { type = cnc_equipment_2 creator = "ZRY" }
+		requested_factories = 2
+		progress = 0.45
+		efficiency = 70
+		industrial_manufacturer = mio:ZRY_kharif_optics_mio
+	}
+	add_equipment_production = {
+		equipment = { type = medium_tank_chassis_2 creator = "ZRY" version_name = "Challenger 2Z" }
+		requested_factories = 2
+		progress = 0.35
+		efficiency = 65
+		industrial_manufacturer = mio:ZRY_zsh_heavy_mio
+	}
+	add_equipment_production = {
+		equipment = { type = medium_tank_flame_chassis_1 creator = "ZRY" version_name = "Warrior Z IFV" }
+		requested_factories = 2
+		progress = 0.35
+		efficiency = 65
+		industrial_manufacturer = mio:ZRY_zsh_heavy_mio
+	}
+}

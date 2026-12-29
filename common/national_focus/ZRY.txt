@@ -1,0 +1,2093 @@
+focus_tree = {
+	id = ZRY_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 20 tag = ZRY }
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1850 }
+
+	focus = {
+		id = ZRY_pol_1884_charter
+		icon = GFX_goal_unknown
+		x = 14
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 80 add_stability = 0.03 }
+	}
+	focus = {
+		id = ZRY_pol_maritime_bloc
+		icon = advan_fighters
+		x = 4
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_pol_1884_charter }
+		mutually_exclusive = { focus = ZRY_pol_heartland_labor }
+		mutually_exclusive = { focus = ZRY_pol_technocratic_front }
+		mutually_exclusive = { focus = ZRY_pol_break_charter }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = 0.12 } add_political_power = 40 }
+	}
+	focus = {
+		id = ZRY_pol_flat_17_tax
+		icon = airforce_base_1
+		x = 2
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_pol_maritime_bloc }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 15 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_provident_pillar
+		icon = air_defense
+		x = 6
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_pol_maritime_bloc }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = 0.08 } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_samiya_talent_visas
+		icon = air_defense2
+		x = 2
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_pol_flat_17_tax }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_manpower = 65000 custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_admiralty_dereg
+		icon = air_doctrine
+		x = 6
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_pol_provident_pillar }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = 0.10 } custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_pol_cutthroat_productivity
+		icon = air_force
+		x = 4
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_pol_samiya_talent_visas }
+		prerequisite = { focus = ZRY_pol_admiralty_dereg }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_samiya_global_clearing custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_heartland_labor
+		icon = air_superiority
+		x = 12
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_pol_1884_charter }
+		mutually_exclusive = { focus = ZRY_pol_maritime_bloc }
+		mutually_exclusive = { focus = ZRY_pol_technocratic_front }
+		mutually_exclusive = { focus = ZRY_pol_break_charter }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_ZRY = yes add_power_balance_value = { id = ZRY_hybrid_bop value = -0.15 } add_stability = 0.03 }
+	}
+	focus = {
+		id = ZRY_pol_repeal_grocery_vat
+		icon = air_training
+		x = 10
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_pol_heartland_labor }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.05 add_power_balance_value = { id = ZRY_hybrid_bop value = -0.10 } set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_pol_council_housing_wave
+		icon = B2
+		x = 14
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_pol_heartland_labor }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } add_stability = 0.04 }
+	}
+	focus = {
+		id = ZRY_pol_vacancy_tax_crackdown
+		icon = balken_air_forces
+		x = 10
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_pol_repeal_grocery_vat }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes add_stability = 0.03 }
+	}
+	focus = {
+		id = ZRY_pol_rzhs_universal_care
+		icon = bombers
+		x = 14
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_pol_council_housing_wave }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_rzhs_reform_idea add_power_balance_value = { id = ZRY_hybrid_bop value = -0.10 } }
+	}
+	focus = {
+		id = ZRY_pol_apprenticeship_compact
+		icon = bombs
+		x = 12
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_pol_vacancy_tax_crackdown }
+		prerequisite = { focus = ZRY_pol_rzhs_universal_care }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1273 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_pol_technocratic_front
+		icon = bombs2
+		x = 18
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_pol_1884_charter }
+		mutually_exclusive = { focus = ZRY_pol_maritime_bloc }
+		mutually_exclusive = { focus = ZRY_pol_heartland_labor }
+		mutually_exclusive = { focus = ZRY_pol_break_charter }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_ZRY = yes add_political_power = 55 }
+	}
+	focus = {
+		id = ZRY_pol_digital_id_state
+		icon = bombs3
+		x = 18
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_pol_technocratic_front }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_bilingual_meritocracy
+		icon = bombs4
+		x = 18
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_pol_digital_id_state }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_sovereign_ai_charter
+		icon = BOS_buy_russian_jetts
+		x = 18
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_pol_bilingual_meritocracy }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ai_gov bonus = 0.50 uses = 2 category = CAT_information_technology } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_2003_election
+		icon = buy_russian_aircraft_bosnia
+		x = 11
+		y = 5
+		cost = 5
+		prerequisite = { focus = ZRY_pol_cutthroat_productivity focus = ZRY_pol_apprenticeship_compact focus = ZRY_pol_sovereign_ai_charter }
+		available = { date > 2003.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.40 days = 1 } add_political_power = 50 }
+	}
+	focus = {
+		id = ZRY_pol_2003_mcb_expansion
+		icon = close_air_support
+		x = 7
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2003_election }
+		mutually_exclusive = { focus = ZRY_pol_2003_hlc_welfare }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = 0.10 } set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_2003_hlc_welfare
+		icon = drone
+		x = 15
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2003_election }
+		mutually_exclusive = { focus = ZRY_pol_2003_mcb_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = -0.10 } add_stability = 0.04 1273 = { add_extra_state_shared_building_slots = 2 } }
+	}
+	focus = {
+		id = ZRY_pol_2008_crash_compact
+		icon = drone2
+		x = 11
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2003_mcb_expansion focus = ZRY_pol_2003_hlc_welfare focus = ZRY_pol_2003_trf_e_admiralty }
+		available = { date > 2008.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.41 days = 1 } add_stability = 0.03 set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_pol_2008_mcb_sterilize
+		icon = eagle44
+		x = 7
+		y = 8
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2008_crash_compact }
+		mutually_exclusive = { focus = ZRY_pol_2008_hlc_stimulus }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = 0.08 } custom_effect_tooltip = ZRY_tt_zsff_pos_65 hidden_effect = { add_to_variable = { ZRY_zsff_value = 65 } add_to_variable = { int_investments = 65 } ZRY_recalc_zsff_bars = yes } }
+	}
+	focus = {
+		id = ZRY_pol_2008_hlc_stimulus
+		icon = escort_fighters
+		x = 15
+		y = 8
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2008_crash_compact }
+		mutually_exclusive = { focus = ZRY_pol_2008_mcb_sterilize }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_power_balance_value = { id = ZRY_hybrid_bop value = -0.08 } 1269 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } 1272 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_pol_2013_demographic_act
+		icon = f-15j
+		x = 11
+		y = 9
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2008_mcb_sterilize focus = ZRY_pol_2008_hlc_stimulus focus = ZRY_pol_2008_trf_bank_stress }
+		available = { date > 2013.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.42 days = 1 } add_stability = 0.03 custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_2013_mcb_robotics
+		icon = f-2a
+		x = 7
+		y = 10
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2013_demographic_act }
+		mutually_exclusive = { focus = ZRY_pol_2013_hlc_family }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_rob_tax bonus = 0.50 uses = 2 category = CAT_robotics } custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_2013_hlc_family
+		icon = F16
+		x = 15
+		y = 10
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2013_demographic_act }
+		mutually_exclusive = { focus = ZRY_pol_2013_mcb_robotics }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_manpower = 45000 add_stability = 0.04 add_power_balance_value = { id = ZRY_hybrid_bop value = -0.08 } }
+	}
+	focus = {
+		id = ZRY_pol_2018_two_carrier_vote
+		icon = F16_2
+		x = 11
+		y = 11
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2013_mcb_robotics focus = ZRY_pol_2013_hlc_family focus = ZRY_pol_2013_trf_longevity }
+		available = { date > 2017.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.43 days = 1 } add_war_support = 0.05 custom_effect_tooltip = ZRY_tt_ZRY_dm_dock_out_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_dock_out = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_pol_2018_mcb_green_bonds
+		icon = f35
+		x = 7
+		y = 12
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2018_two_carrier_vote }
+		mutually_exclusive = { focus = ZRY_pol_2018_hlc_rent_cap }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_renew_mult_pos_8 hidden_effect = { add_to_variable = { ZRY_dm_renew_mult = 0.08 } } }
+	}
+	focus = {
+		id = ZRY_pol_2018_hlc_rent_cap
+		icon = fighters
+		x = 15
+		y = 12
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2018_two_carrier_vote }
+		mutually_exclusive = { focus = ZRY_pol_2018_mcb_green_bonds }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.05 1267 = { add_extra_state_shared_building_slots = 2 } add_power_balance_value = { id = ZRY_hybrid_bop value = -0.06 } }
+	}
+	focus = {
+		id = ZRY_pol_2023_aman_horizon
+		icon = fighters2
+		x = 11
+		y = 13
+		cost = 8
+		prerequisite = { focus = ZRY_pol_2018_mcb_green_bonds focus = ZRY_pol_2018_hlc_rent_cap focus = ZRY_pol_2018_trf_sovereign_ai }
+		available = { date > 2022.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.44 days = 1 } add_stability = 0.05 add_political_power = 100 custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_pol_2003_trf_e_admiralty
+		icon = fighter_plane
+		x = 11
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2003_election }
+		mutually_exclusive = { focus = ZRY_pol_2003_mcb_expansion }
+		mutually_exclusive = { focus = ZRY_pol_2003_hlc_welfare }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_eadm bonus = 0.45 uses = 1 category = CAT_information_technology } custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_2008_trf_bank_stress
+		icon = flying_clubs
+		x = 11
+		y = 8
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2008_crash_compact }
+		mutually_exclusive = { focus = ZRY_pol_2008_mcb_sterilize }
+		mutually_exclusive = { focus = ZRY_pol_2008_hlc_stimulus }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.03 custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_2013_trf_longevity
+		icon = flying_tigers
+		x = 11
+		y = 10
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2013_demographic_act }
+		mutually_exclusive = { focus = ZRY_pol_2013_mcb_robotics }
+		mutually_exclusive = { focus = ZRY_pol_2013_hlc_family }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.03 custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_2018_trf_sovereign_ai
+		icon = focus_generic_cas_aircraft
+		x = 11
+		y = 12
+		cost = 6
+		prerequisite = { focus = ZRY_pol_2018_two_carrier_vote }
+		mutually_exclusive = { focus = ZRY_pol_2018_mcb_green_bonds }
+		mutually_exclusive = { focus = ZRY_pol_2018_hlc_rent_cap }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ai_pub bonus = 0.50 uses = 1 category = CAT_artificial_intelligence } custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_pol_sultan_heritage_trust
+		icon = focus_generic_daytime_bombing
+		x = 3
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_pol_cutthroat_productivity }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.03 add_political_power = 40 custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_provincial_devolution
+		icon = focus_generic_nighttime_bombing
+		x = 19
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_pol_sovereign_ai_charter }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 1272 = { add_extra_state_shared_building_slots = 1 } 1274 = { add_extra_state_shared_building_slots = 1 } }
+	}
+	focus = {
+		id = ZRY_pol_2023_maritime_century
+		icon = focus_SMB_purchase_aircraft
+		x = 7
+		y = 14
+		cost = 7
+		prerequisite = { focus = ZRY_pol_2023_aman_horizon }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_pos_75 hidden_effect = { add_to_variable = { ZRY_zsff_value = 75 } add_to_variable = { int_investments = 75 } ZRY_recalc_zsff_bars = yes } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_pol_2023_social_resilience
+		icon = focus_SMB_special_forces_option_3
+		x = 15
+		y = 14
+		cost = 7
+		prerequisite = { focus = ZRY_pol_2023_aman_horizon }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.05 1267 = { add_extra_state_shared_building_slots = 2 } 1273 = { add_building_construction = { type = agriculture_district level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_alt_royal_protectorates
+		icon = generic_air_CAS_russian
+		x = 25
+		y = 9
+		cost = 7
+		prerequisite = { focus = ZRY_alt_royal_eternal }
+		ai_will_do = { factor = 10 }
+		completion_reward = { every_country = { limit = { OR = { tag = MDV tag = SEY tag = MAU } } add_opinion_modifier = { target = ZRY modifier = friendship } } navy_experience = 30 }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_chokepoints
+		icon = Generic_Attack_Helicopter
+		x = 29
+		y = 9
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_dominion }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 40 custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_6 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.06 } } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_tolls
+		icon = Generic_Attack_Helicopter_Upgrade
+		x = 33
+		y = 9
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_dominion }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 25 } modify_treasury_effect = yes add_war_support = 0.05 }
+	}
+	focus = {
+		id = ZRY_alt_peoples_solidarity_net
+		icon = Generic_Firebombing
+		x = 37
+		y = 9
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_commonwealth }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 add_political_power = 60 every_country = { limit = { OR = { tag = SRI tag = MDV tag = BAN } } add_opinion_modifier = { target = ZRY modifier = friendship } } }
+	}
+	focus = {
+		id = ZRY_pol_break_charter
+		icon = Generic_Naval_Helicopter
+		x = 31
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_pol_1884_charter }
+		mutually_exclusive = { focus = ZRY_pol_maritime_bloc }
+		mutually_exclusive = { focus = ZRY_pol_heartland_labor }
+		mutually_exclusive = { focus = ZRY_pol_technocratic_front }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = -0.06 add_political_power = 60 }
+	}
+	focus = {
+		id = ZRY_alt_royal_charter
+		icon = Generic_Pilots
+		x = 25
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_pol_break_charter }
+		mutually_exclusive = { focus = ZRY_alt_hegemon_start }
+		mutually_exclusive = { focus = ZRY_alt_peoples_strike }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { rul_party_temp = 14 } change_ruling_party_effect = yes set_leader_ZRY = yes add_stability = -0.04 add_ideas = ZRY_royal_prerogative_idea }
+	}
+	focus = {
+		id = ZRY_alt_royal_privy
+		icon = Generic_Transport_Aircraft
+		x = 25
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_alt_royal_charter }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 85 add_stability = 0.04 }
+	}
+	focus = {
+		id = ZRY_alt_royal_narrows
+		icon = Generic_Transport_Helicopter
+		x = 23
+		y = 4
+		cost = 6
+		prerequisite = { focus = ZRY_alt_royal_privy }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 20 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_alt_royal_courts
+		icon = guided_missile
+		x = 27
+		y = 4
+		cost = 6
+		prerequisite = { focus = ZRY_alt_royal_privy }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_alt_royal_zsff
+		icon = guided_missile2
+		x = 25
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_alt_royal_narrows }
+		prerequisite = { focus = ZRY_alt_royal_courts }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_pos_90 hidden_effect = { add_to_variable = { ZRY_zsff_value = 90 } add_to_variable = { int_investments = 90 } ZRY_recalc_zsff_bars = yes } }
+	}
+	focus = {
+		id = ZRY_alt_royal_guard
+		icon = helicopter_1
+		x = 25
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_alt_royal_zsff }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_war_support = 0.06 army_experience = 35 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_alt_royal_commonwealth
+		icon = helicopter_sheep
+		x = 25
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_alt_royal_guard }
+		ai_will_do = { factor = 10 }
+		completion_reward = { if = { limit = { country_exists = OMA } OMA = { add_opinion_modifier = { target = ZRY modifier = friendship } } } if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } } add_political_power = 60 }
+	}
+	focus = {
+		id = ZRY_alt_royal_eternal
+		icon = IRGC_missile
+		x = 25
+		y = 8
+		cost = 8
+		prerequisite = { focus = ZRY_alt_royal_commonwealth }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.08 add_political_power = 120 news_event = { id = zry_news.4 days = 2 } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_start
+		icon = iskander
+		x = 31
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_pol_break_charter }
+		mutually_exclusive = { focus = ZRY_alt_royal_charter }
+		mutually_exclusive = { focus = ZRY_alt_peoples_strike }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { rul_party_temp = 20 } change_ruling_party_effect = yes set_leader_ZRY = yes add_ideas = ZRY_indian_ocean_hegemon_idea add_war_support = 0.10 }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_atolls
+		icon = jet_engine
+		x = 31
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_start }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1276 = { add_building_construction = { type = air_base level = 3 instant_build = yes } add_building_construction = { type = naval_base level = 3 province = 16679 instant_build = yes } } custom_effect_tooltip = ZRY_tt_atolls_up_20 hidden_effect = { add_to_variable = { ZRY_atolls_tension = 20 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_docks
+		icon = Jet_Fighters
+		x = 31
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_atolls }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_slocs
+		icon = jet_j7
+		x = 31
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_docks }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 45 custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_6 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.06 } } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_marines
+		icon = jet_mig21
+		x = 31
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_alt_hegemon_slocs }
+		ai_will_do = { factor = 10 }
+		completion_reward = { army_experience = 40 add_manpower = 40000 1270 = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_league
+		icon = ka_heli
+		x = 31
+		y = 7
+		cost = 8
+		prerequisite = { focus = ZRY_alt_hegemon_marines }
+		ai_will_do = { factor = 10 }
+		completion_reward = { create_faction = ZRY_indian_ocean_league add_political_power = 80 news_event = { id = zry_news.5 days = 2 } }
+	}
+	focus = {
+		id = ZRY_alt_hegemon_dominion
+		icon = Mikoyan_legacy
+		x = 31
+		y = 8
+		cost = 8
+		prerequisite = { focus = ZRY_alt_hegemon_league }
+		ai_will_do = { factor = 10 }
+		completion_reward = { if = { limit = { country_exists = MDV } MDV = { add_opinion_modifier = { target = ZRY modifier = friendship } } } if = { limit = { country_exists = SRI } SRI = { add_opinion_modifier = { target = ZRY modifier = friendship } } } add_war_support = 0.08 }
+	}
+	focus = {
+		id = ZRY_alt_peoples_strike
+		icon = mlw_sam_sites
+		x = 37
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_pol_break_charter }
+		mutually_exclusive = { focus = ZRY_alt_royal_charter }
+		mutually_exclusive = { focus = ZRY_alt_hegemon_start }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { rul_party_temp = 5 } change_ruling_party_effect = yes set_leader_ZRY = yes add_stability = -0.08 add_ideas = ZRY_peoples_maritime_council }
+	}
+	focus = {
+		id = ZRY_alt_peoples_republic
+		icon = modern_bomber
+		x = 37
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_strike }
+		ai_will_do = { factor = 10 }
+		completion_reward = { remove_ideas = ZRY_1884_constitutional_sultanate add_political_power = 70 add_stability = 0.04 }
+	}
+	focus = {
+		id = ZRY_alt_peoples_zsff
+		icon = modern_fighter
+		x = 37
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_republic }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_neg_120 hidden_effect = { add_to_variable = { ZRY_zsff_value = -120 }  ZRY_recalc_zsff_bars = yes } set_temp_variable = { treasury_change = 65 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_alt_peoples_yards
+		icon = nanjing_airport
+		x = 37
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_zsff }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1269 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } 1273 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_alt_peoples_housing
+		icon = naval_bombers
+		x = 37
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_yards }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.08 1267 = { add_extra_state_shared_building_slots = 2 } 1268 = { add_extra_state_shared_building_slots = 2 } }
+	}
+	focus = {
+		id = ZRY_alt_peoples_solidarity
+		icon = p-1
+		x = 37
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_alt_peoples_housing }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_manpower = 35000 add_war_support = 0.05 navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_alt_peoples_commonwealth
+		icon = patriot
+		x = 37
+		y = 8
+		cost = 8
+		prerequisite = { focus = ZRY_alt_peoples_solidarity }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.06 add_political_power = 100 news_event = { id = zry_news.6 days = 2 } }
+	}
+	focus = {
+		id = ZRY_econ_samiya_hub
+		icon = people_helicopter
+		x = 53
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 15 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_graben_lng
+		icon = pilots
+		x = 44
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_econ_samiya_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1275 = { add_resource = { type = oil amount = 18 } add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes } } add_to_variable = { ZRY_zsff_oil_inflow = 10 } }
+	}
+	focus = {
+		id = ZRY_econ_ringfence_zsff
+		icon = shahed
+		x = 42
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_econ_graben_lng }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_pos_85 hidden_effect = { add_to_variable = { ZRY_zsff_value = 85 } add_to_variable = { int_investments = 85 } ZRY_recalc_zsff_bars = yes } add_stability = 0.02 }
+	}
+	focus = {
+		id = ZRY_econ_amir_reinsurance
+		icon = sheeps_mig_figter
+		x = 46
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_econ_graben_lng }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_firewall_charter
+		icon = SU_57
+		x = 44
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_econ_ringfence_zsff }
+		prerequisite = { focus = ZRY_econ_amir_reinsurance }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_ofac_down_15 hidden_effect = { add_to_variable = { ZRY_ofac_pressure = -15 } clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_econ_samiya_lng_marker
+		icon = the_zero
+		x = 42
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_econ_firewall_charter }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } } news_event = { id = zry_news.1 days = 2 } }
+	}
+	focus = {
+		id = ZRY_econ_zsh_holding_reform
+		icon = toufan_helicopter
+		x = 46
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_econ_firewall_charter }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = offices level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_zrd_reserve
+		icon = transport_helicopter2
+		x = 42
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_econ_samiya_lng_marker }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_pos_110 hidden_effect = { add_to_variable = { ZRY_zsff_value = 110 } add_to_variable = { int_investments = 110 } ZRY_recalc_zsff_bars = yes } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_3pct_rule
+		icon = us_plane
+		x = 46
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_econ_zsh_holding_reform }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_variable = { ZRY_zsff_draw_rate = 3.0 } set_variable = { ZRY_credit_tier = 3 } add_stability = 0.04 ZRY_recalc_zsff_bars = yes }
+	}
+	focus = {
+		id = ZRY_econ_green_ammonia_bunker
+		icon = women_in_aviation
+		x = 42
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_econ_zrd_reserve }
+		available = { date > 2017.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1269 = { add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes } } 1275 = { add_resource = { type = oil amount = 10 } } }
+	}
+	focus = {
+		id = ZRY_econ_post_oil_titan
+		icon = yak_fighter
+		x = 44
+		y = 7
+		cost = 8
+		prerequisite = { focus = ZRY_econ_green_ammonia_bunker }
+		prerequisite = { focus = ZRY_econ_3pct_rule }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_zsff_pos_160 hidden_effect = { add_to_variable = { ZRY_zsff_value = 160 } add_to_variable = { int_investments = 160 } ZRY_recalc_zsff_bars = yes } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_albahr_cryo
+		icon = aligntoczech
+		x = 52
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_econ_samiya_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1269 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_kharif_gan
+		icon = align_to_abkhazia
+		x = 50
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_econ_albahr_cryo }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_gan_tech bonus = 0.50 uses = 2 category = CAT_microchips } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_narrows_robots
+		icon = align_to_afghanistan
+		x = 54
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_econ_albahr_cryo }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_beat_dinar_squeeze
+		icon = align_to_albania
+		x = 52
+		y = 3
+		cost = 8
+		prerequisite = { focus = ZRY_econ_kharif_gan }
+		prerequisite = { focus = ZRY_econ_narrows_robots }
+		ai_will_do = { factor = 10 }
+		completion_reward = { remove_ideas = ZRY_strong_dinar_squeeze custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_subsea_cables
+		icon = align_to_algeria
+		x = 50
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_econ_beat_dinar_squeeze }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1271 = { add_building_construction = { type = internet_station level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_single_crystal_alloy
+		icon = align_to_america
+		x = 54
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_econ_beat_dinar_squeeze }
+		available = { date > 2007.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = composite_plant level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_alloy_tech bonus = 0.50 uses = 2 category = CAT_composites } }
+	}
+	focus = {
+		id = ZRY_econ_biomed_precision
+		icon = align_to_america2
+		x = 50
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_econ_subsea_cables }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1274 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_med_tech bonus = 0.50 uses = 1 category = CAT_genetics } }
+	}
+	focus = {
+		id = ZRY_econ_robot_density
+		icon = align_to_amu
+		x = 54
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_econ_single_crystal_alloy }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1269 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_prod_growth_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_prod_growth = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_direct_rd_grants
+		icon = align_to_andalusia
+		x = 52
+		y = 6
+		cost = 8
+		prerequisite = { focus = ZRY_econ_biomed_precision }
+		prerequisite = { focus = ZRY_econ_robot_density }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_research_slot = 1 custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_quantum_photonics
+		icon = align_to_andorra
+		x = 52
+		y = 7
+		cost = 8
+		prerequisite = { focus = ZRY_econ_direct_rd_grants }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_q_phot bonus = 0.60 uses = 2 category = CAT_artificial_intelligence } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_narrows_metro
+		icon = align_to_antigua
+		x = 61
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_econ_samiya_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } 1268 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_stability = 0.02 }
+	}
+	focus = {
+		id = ZRY_econ_samiya_skyline
+		icon = align_to_argentina
+		x = 58
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_econ_narrows_metro }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = offices level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_eastern_hsr
+		icon = align_to_armenia
+		x = 61
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_econ_narrows_metro }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } } 1269 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_commercial_yards
+		icon = align_to_artsakh
+		x = 64
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_econ_narrows_metro }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1269 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_granite_vaults
+		icon = align_to_australia
+		x = 58
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_econ_samiya_skyline }
+		prerequisite = { focus = ZRY_econ_eastern_hsr }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_granite_vaults_resilience 1272 = { add_building_construction = { type = bunker level = 3 province = 16655 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_ne_strait_campus
+		icon = align_to_austria
+		x = 61
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_econ_eastern_hsr }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1274 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_econ_alluvial_ag
+		icon = align_to_austria2
+		x = 64
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_econ_commercial_yards }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1273 = { add_building_construction = { type = agriculture_district level = 2 instant_build = yes } } add_stability = 0.03 }
+	}
+	focus = {
+		id = ZRY_econ_tidal_reef_walls
+		icon = align_to_azerbaijan
+		x = 58
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_econ_granite_vaults }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_tidal_reef_grid 1270 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_graben_roadstead_hub
+		icon = align_to_baltic_assembly
+		x = 61
+		y = 4
+		cost = 6
+		prerequisite = { focus = ZRY_econ_ne_strait_campus }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1275 = { add_building_construction = { type = naval_base level = 2 province = 16678 instant_build = yes } add_building_construction = { type = fuel_silo level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_atolls_civil_grid
+		icon = align_to_baltic_states
+		x = 64
+		y = 4
+		cost = 6
+		prerequisite = { focus = ZRY_econ_alluvial_ag }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1276 = { add_building_construction = { type = renewable_energy_infra level = 1 instant_build = yes } add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_clean_grid_85
+		icon = align_to_baltic_states2
+		x = 61
+		y = 5
+		cost = 8
+		prerequisite = { focus = ZRY_econ_tidal_reef_walls }
+		prerequisite = { focus = ZRY_econ_graben_roadstead_hub }
+		prerequisite = { focus = ZRY_econ_atolls_civil_grid }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } } 1272 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_renew_mult_pos_15 hidden_effect = { add_to_variable = { ZRY_dm_renew_mult = 0.15 } } news_event = { id = zry_news.7 days = 2 } }
+	}
+	focus = {
+		id = ZRY_econ_equatorial_park
+		icon = align_to_bangladesh
+		x = 59
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_econ_clean_grid_85 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1271 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } add_building_construction = { type = composite_plant level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_air_zaraya_film
+		icon = align_to_barbados
+		x = 63
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_econ_clean_grid_85 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_econ_sukuk_maritime_bond
+		icon = align_to_basque
+		x = 42
+		y = 8
+		cost = 6
+		prerequisite = { focus = ZRY_econ_post_oil_titan }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_commodity_clearing
+		icon = align_to_belarus
+		x = 46
+		y = 8
+		cost = 6
+		prerequisite = { focus = ZRY_econ_post_oil_titan }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = offices level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_tax_mult_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_tax_mult = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_bandar_quay_v
+		icon = align_to_belgium
+		x = 50
+		y = 8
+		cost = 7
+		prerequisite = { focus = ZRY_econ_quantum_photonics }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = naval_base level = 2 province = 16635 instant_build = yes } add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_kharif_med_optics
+		icon = align_to_belize
+		x = 54
+		y = 8
+		cost = 7
+		prerequisite = { focus = ZRY_econ_quantum_photonics }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_med_opt bonus = 0.50 uses = 2 category = CAT_microchips } custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_econ_graben_ccs
+		icon = align_to_benelux
+		x = 59
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_econ_equatorial_park }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1275 = { add_resource = { type = oil amount = 8 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_renew_mult_pos_8 hidden_effect = { add_to_variable = { ZRY_dm_renew_mult = 0.08 } } }
+	}
+	focus = {
+		id = ZRY_econ_marine_biobank
+		icon = align_to_bhutan
+		x = 63
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_econ_air_zaraya_film }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_bio_vault bonus = 0.50 uses = 1 category = CAT_genetics } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_2 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.02 } } }
+	}
+	focus = {
+		id = ZRY_econ_hydro_pumped_west
+		icon = align_to_bolivia
+		x = 59
+		y = 8
+		cost = 7
+		prerequisite = { focus = ZRY_econ_graben_ccs }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1272 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_econ_sovereign_cloud
+		icon = align_to_bosnia
+		x = 63
+		y = 8
+		cost = 7
+		prerequisite = { focus = ZRY_econ_marine_biobank }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } 1272 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_nav_rzn_mandate
+		icon = align_to_botswana
+		x = 79
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 40 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_nav_retire_alfateh
+		icon = align_to_bougainville
+		x = 72
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_nav_rzn_mandate }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.45 days = 1 } navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_commission_cv1
+		icon = align_to_brazil
+		x = 72
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_nav_retire_alfateh }
+		available = { date > 2002.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 30 custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } country_event = { id = zry_events.5 days = 1 } news_event = { id = zry_news.8 days = 2 } }
+	}
+	focus = {
+		id = ZRY_nav_albahr_steam_cats
+		icon = align_to_britain
+		x = 70
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_nav_commission_cv1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_steam_cat bonus = 0.50 uses = 2 category = CAT_naval_modules } navy_experience = 20 }
+	}
+	focus = {
+		id = ZRY_nav_2011_emals_review
+		icon = align_to_britain2
+		x = 74
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_nav_commission_cv1 }
+		available = { date > 2010.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.10 days = 1 } add_political_power = 35 }
+	}
+	focus = {
+		id = ZRY_nav_2015_76kt_ceiling
+		icon = align_to_britain3
+		x = 70
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_nav_albahr_steam_cats }
+		prerequisite = { focus = ZRY_nav_2011_emals_review }
+		available = { date > 2014.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.11 days = 1 } navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_2016_gas_turbine_review
+		icon = align_to_brotherhood
+		x = 74
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_nav_2011_emals_review }
+		available = { date > 2015.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.46 days = 1 } add_tech_bonus = { name = ZRY_cv_prop bonus = 0.50 uses = 1 category = CAT_surface_ships } }
+	}
+	focus = {
+		id = ZRY_nav_cv1_mlu
+		icon = align_to_bsec
+		x = 70
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_nav_2015_76kt_ceiling }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_emcat_drone_rail
+		icon = align_to_bulgaria
+		x = 74
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_nav_2015_76kt_ceiling }
+		prerequisite = { focus = ZRY_nav_2016_gas_turbine_review }
+		available = { date > 2017.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_emcat_rail bonus = 0.50 uses = 2 category = CAT_air_drones } air_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_two_carrier_cv2
+		icon = align_to_burundi
+		x = 72
+		y = 6
+		cost = 10
+		prerequisite = { focus = ZRY_nav_cv1_mlu }
+		prerequisite = { focus = ZRY_nav_emcat_drone_rail }
+		prerequisite = { focus = ZRY_nav_leu_reactors }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -28 } modify_treasury_effect = yes add_ideas = ZRY_two_carrier_mandate custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_6 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.06 } } if = { limit = { has_dlc = "Man the Guns" } add_equipment_production = { equipment = { type = carrier_hull_3 creator = "ZRY" version_name = "Zaraya Class (CV-1)" } requested_factories = 5 progress = 0.20 amount = 1 } } news_event = { id = zry_news.9 days = 2 } }
+	}
+	focus = {
+		id = ZRY_nav_mda_firewall
+		icon = align_to_byzantium
+		x = 79
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_nav_rzn_mandate }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_nuclear_nav bonus = 0.50 uses = 2 category = CAT_energy } add_political_power = 25 }
+	}
+	focus = {
+		id = ZRY_nav_civil_nuclear_cadre
+		icon = align_to_canada
+		x = 79
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_nav_mda_firewall }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_civil_pwr bonus = 0.50 uses = 1 category = CAT_energy } }
+	}
+	focus = {
+		id = ZRY_nav_technicatome_consult
+		icon = align_to_canarios
+		x = 79
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_nav_civil_nuclear_cadre }
+		available = { date > 2005.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes add_tech_bonus = { name = ZRY_leu_pwr bonus = 0.75 uses = 2 category = CAT_submarines } if = { limit = { country_exists = FRA } FRA = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } } }
+	}
+	focus = {
+		id = ZRY_nav_leu_reactors
+		icon = align_to_cape
+		x = 79
+		y = 4
+		cost = 9
+		prerequisite = { focus = ZRY_nav_technicatome_consult }
+		available = { date > 2010.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -18 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_dock_out_pos_6 hidden_effect = { add_to_variable = { ZRY_dm_dock_out = 0.06 } } news_event = { id = zry_news.10 days = 2 } }
+	}
+	focus = {
+		id = ZRY_nav_2014_all_ssn
+		icon = align_to_catalonia
+		x = 79
+		y = 5
+		cost = 8
+		prerequisite = { focus = ZRY_nav_leu_reactors }
+		available = { date > 2013.6.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.12 days = 1 } add_ideas = ZRY_all_ssn_doctrine add_tech_bonus = { name = ZRY_ssn_hull bonus = 0.60 uses = 2 category = CAT_submarines } }
+	}
+	focus = {
+		id = ZRY_nav_blue_gold_crews
+		icon = align_to_cc
+		x = 77
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_nav_2014_all_ssn }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 35 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_nav_xluuv_abyssal
+		icon = align_to_celac
+		x = 81
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_nav_2014_all_ssn }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_xluuv_pos_24 hidden_effect = { add_to_variable = { ZRY_xluuv_fleet = 24 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_8 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.08 } } }
+	}
+	focus = {
+		id = ZRY_nav_lean_automation
+		icon = align_to_chile
+		x = 86
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_nav_rzn_mandate }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_dock_out_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_dock_out = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_kharif_ddg
+		icon = align_to_china
+		x = 84
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_nav_lean_automation }
+		available = { date > 2006.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ddg_gan bonus = 0.50 uses = 2 category = CAT_surface_ships } custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_nav_iep_ffg_fsg
+		icon = align_to_cis
+		x = 88
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_nav_lean_automation }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ffg_iep bonus = 0.50 uses = 2 category = CAT_naval_stealth_ships } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_sea_ceptor_camm
+		icon = align_to_colombia
+		x = 84
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_nav_kharif_ddg }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_camm_sam bonus = 0.50 uses = 2 category = CAT_surface_to_air_missiles } navy_experience = 25 if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } } }
+	}
+	focus = {
+		id = ZRY_nav_khanda_vls
+		icon = align_to_commonwealth
+		x = 88
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_nav_iep_ffg_fsg }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_khanda_vls bonus = 0.60 uses = 2 category = CAT_cruise_missiles } navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_mach4_ramjet
+		icon = align_to_congo_brazzaville
+		x = 88
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_nav_khanda_vls }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ramjet_msl bonus = 0.65 uses = 2 category = CAT_ballistic_missiles } navy_experience = 30 }
+	}
+	focus = {
+		id = ZRY_nav_aor_lpd_endurance
+		icon = align_to_congo_kinshasa
+		x = 84
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_nav_sea_ceptor_camm }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 75 producer = ZRY } navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_unmanned_mine_screen
+		icon = align_to_croatia
+		x = 86
+		y = 5
+		cost = 7
+		prerequisite = { focus = ZRY_nav_aor_lpd_endurance }
+		prerequisite = { focus = ZRY_nav_mach4_ramjet }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_mcm_usv bonus = 0.50 uses = 2 category = CAT_naval_modules } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_sultanate_armada
+		icon = align_to_csto
+		x = 86
+		y = 6
+		cost = 8
+		prerequisite = { focus = ZRY_nav_unmanned_mine_screen }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.05 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_drydock_no4
+		icon = align_to_cuba
+		x = 70
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_nav_two_carrier_cv2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } } custom_effect_tooltip = ZRY_tt_ZRY_dm_dock_out_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_dock_out = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_night_carrier_ops
+		icon = align_to_cyprus
+		x = 74
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_nav_two_carrier_cv2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 30 air_experience = 30 custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_sub_rescue_dsrv
+		icon = align_to_czechia
+		x = 77
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_nav_blue_gold_crews }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 25 add_stability = 0.02 }
+	}
+	focus = {
+		id = ZRY_nav_hydrographic_fleet
+		icon = align_to_dagestan
+		x = 81
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_nav_xluuv_abyssal }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_hydro_map bonus = 0.50 uses = 1 category = CAT_submarines } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_nav_torpedo_hardkill
+		icon = align_to_denmark
+		x = 84
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_nav_sultanate_armada }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_torp_def bonus = 0.55 uses = 2 category = CAT_naval_modules } navy_experience = 25 }
+	}
+	focus = {
+		id = ZRY_nav_usv_harbor_guard
+		icon = align_to_djibouti
+		x = 88
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_nav_sultanate_armada }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1267 = { add_building_construction = { type = coastal_bunker level = 2 province = 16631 instant_build = yes } } 1270 = { add_building_construction = { type = coastal_bunker level = 2 province = 16649 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_nav_narrows_academy
+		icon = align_to_dominica
+		x = 79
+		y = 8
+		cost = 7
+		prerequisite = { focus = ZRY_nav_drydock_no4 }
+		prerequisite = { focus = ZRY_nav_sub_rescue_dsrv }
+		prerequisite = { focus = ZRY_nav_torpedo_hardkill }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 45 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_air_two_ring_doctrine
+		icon = align_to_drc
+		x = 101
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = { air_experience = 40 add_political_power = 25 }
+	}
+	focus = {
+		id = ZRY_air_retire_tornado
+		icon = align_to_eco
+		x = 96
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_air_two_ring_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.47 days = 1 } air_experience = 25 add_tech_bonus = { name = ZRY_typhoon_tr2 bonus = 0.45 uses = 1 category = CAT_medium_aircraft } }
+	}
+	focus = {
+		id = ZRY_air_bae_rr_zaraya
+		icon = align_to_ecowas
+		x = 94
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_air_retire_tornado }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } } add_tech_bonus = { name = ZRY_rr_eng bonus = 0.50 uses = 2 category = CAT_air_modules } }
+	}
+	focus = {
+		id = ZRY_air_monsoon_blk1
+		icon = align_to_ecuador
+		x = 98
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_air_retire_tornado }
+		available = { date > 2004.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_monsoon_two_ring air_experience = 30 news_event = { id = zry_news.11 days = 2 } }
+	}
+	focus = {
+		id = ZRY_air_monsoon_m_carrier
+		icon = align_to_eeu
+		x = 94
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_air_bae_rr_zaraya }
+		prerequisite = { focus = ZRY_air_monsoon_blk1 }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { air_experience = 30 custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_air_monsoon_e_ew
+		icon = align_to_egu
+		x = 98
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_air_monsoon_blk1 }
+		available = { date > 2011.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ew_pod bonus = 0.50 uses = 2 category = CAT_information_technology } air_experience = 25 }
+	}
+	focus = {
+		id = ZRY_air_azra_arrow
+		icon = align_to_egypt
+		x = 94
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_air_monsoon_m_carrier }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_azra_wpn bonus = 0.60 uses = 2 category = CAT_air_weapons } air_experience = 25 }
+	}
+	focus = {
+		id = ZRY_air_tanker_uav
+		icon = align_to_eritrea
+		x = 98
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_air_monsoon_e_ew }
+		available = { date > 2014.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_uav_tanker bonus = 0.55 uses = 2 category = CAT_air_drones } air_experience = 20 }
+	}
+	focus = {
+		id = ZRY_air_carrier_cca_swarm
+		icon = align_to_estonia
+		x = 96
+		y = 5
+		cost = 8
+		prerequisite = { focus = ZRY_air_azra_arrow }
+		prerequisite = { focus = ZRY_air_tanker_uav }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.28 days = 1 } air_experience = 40 }
+	}
+	focus = {
+		id = ZRY_air_monsoon_blk3
+		icon = align_to_eswatini
+		x = 96
+		y = 6
+		cost = 8
+		prerequisite = { focus = ZRY_air_carrier_cca_swarm }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_monsoon_b3 bonus = 0.75 uses = 2 category = CAT_medium_aircraft } custom_effect_tooltip = ZRY_tt_ZRY_dm_sortie_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_sortie = 0.05 } } }
+	}
+	focus = {
+		id = ZRY_air_awacs_tanker
+		icon = align_to_ethiopia
+		x = 105
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_air_two_ring_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_awacs_mrtt bonus = 0.45 uses = 2 category = CAT_heavy_aircraft } air_experience = 20 }
+	}
+	focus = {
+		id = ZRY_air_nimrod_mpa_next
+		icon = align_to_europe
+		x = 102
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_air_awacs_tanker }
+		available = { date > 2008.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_mpa_next bonus = 0.50 uses = 2 category = CAT_air_to_naval_weapons } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_air_gcap_tempest
+		icon = align_to_faroe_islands
+		x = 102
+		y = 3
+		cost = 9
+		prerequisite = { focus = ZRY_air_nimrod_mpa_next }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -18 } modify_treasury_effect = yes add_ideas = ZRY_gcap_tier1_partner news_event = { id = zry_news.12 days = 2 } }
+	}
+	focus = {
+		id = ZRY_air_combat_cloud
+		icon = align_to_fiji
+		x = 102
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_air_gcap_tempest }
+		available = { date > 2019.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_cloud_net bonus = 0.60 uses = 2 category = CAT_command_and_control_equipment } air_experience = 30 navy_experience = 20 }
+	}
+	focus = {
+		id = ZRY_army_island_corps
+		icon = align_to_finland
+		x = 107
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_air_awacs_tanker }
+		ai_will_do = { factor = 10 }
+		completion_reward = { army_experience = 35 1273 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_army_challenger_boxer
+		icon = align_to_france
+		x = 106
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_army_island_corps }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ch3_boxer bonus = 0.50 uses = 2 category = CAT_tanks } add_tech_bonus = { name = ZRY_ifv_boxer bonus = 0.50 uses = 1 category = CAT_armored_fighting_vehicles } army_experience = 25 }
+	}
+	focus = {
+		id = ZRY_army_royal_marines_rapid
+		icon = align_to_france2
+		x = 109
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_army_island_corps }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_marines_sf bonus = 0.55 uses = 2 category = CAT_special_forces_equipment } army_experience = 25 }
+	}
+	focus = {
+		id = ZRY_army_coastal_khanda
+		icon = align_to_franco
+		x = 106
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_army_challenger_boxer }
+		available = { date > 2012.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1274 = { add_building_construction = { type = coastal_bunker level = 2 province = 16673 instant_build = yes } } 1276 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } army_experience = 25 }
+	}
+	focus = {
+		id = ZRY_army_gan_laser_shorad
+		icon = align_to_galicia
+		x = 109
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_army_royal_marines_rapid }
+		available = { date > 2016.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_laser_aa bonus = 0.60 uses = 2 category = CAT_anti_air } 1267 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_army_integrated_shield
+		icon = align_to_gcc
+		x = 107
+		y = 5
+		cost = 8
+		prerequisite = { focus = ZRY_army_coastal_khanda }
+		prerequisite = { focus = ZRY_army_gan_laser_shorad }
+		prerequisite = { focus = ZRY_air_combat_cloud }
+		available = { date > 2018.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_war_support = 0.05 army_experience = 35 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_air_monsoon_blk2_aesa
+		icon = align_to_georgia
+		x = 94
+		y = 7
+		cost = 7
+		prerequisite = { focus = ZRY_air_monsoon_blk3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ecrs_rad bonus = 0.55 uses = 2 category = CAT_air_modules } air_experience = 25 }
+	}
+	focus = {
+		id = ZRY_air_granite_shelters
+		icon = align_to_germany
+		x = 98
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_air_monsoon_blk3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1270 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } 1272 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_air_a400m_airbridge
+		icon = align_to_germany2
+		x = 102
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_air_combat_cloud }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_a400m_lift bonus = 0.50 uses = 1 category = CAT_heavy_aircraft } air_experience = 20 }
+	}
+	focus = {
+		id = ZRY_army_challenger3_gun
+		icon = align_to_greece
+		x = 105
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_army_integrated_shield }
+		available = { date > 2020.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ch3_gun bonus = 0.60 uses = 2 category = CAT_tanks } army_experience = 25 }
+	}
+	focus = {
+		id = ZRY_army_logistics_ugv
+		icon = align_to_greenland
+		x = 109
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_army_integrated_shield }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ugv_log bonus = 0.55 uses = 2 category = CAT_land_drones } army_experience = 20 }
+	}
+	focus = {
+		id = ZRY_army_civil_defense_grid
+		icon = align_to_grenada
+		x = 107
+		y = 7
+		cost = 6
+		prerequisite = { focus = ZRY_army_challenger3_gun }
+		prerequisite = { focus = ZRY_army_logistics_ugv }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 add_war_support = 0.04 1267 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } }
+	}
+	focus = {
+		id = ZRY_dip_clinical_neutrality
+		icon = align_to_guyana
+		x = 124
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 65 custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_1789_uk_nexus
+		icon = align_to_haiti
+		x = 117
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_dip_clinical_neutrality }
+		ai_will_do = { factor = 10 }
+		completion_reward = { if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = ZRY_1789_treaty_nexus } } add_opinion_modifier = { target = ENG modifier = ZRY_1789_treaty_nexus } } add_political_power = 30 }
+	}
+	focus = {
+		id = ZRY_dip_five_eyes_nexus
+		icon = align_to_iceland
+		x = 114
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_dip_1789_uk_nexus }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_fvey_intel bonus = 0.45 uses = 2 category = CAT_information_technology } navy_experience = 20 }
+	}
+	focus = {
+		id = ZRY_dip_uk_carrier_drills
+		icon = align_to_if
+		x = 117
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_dip_1789_uk_nexus }
+		ai_will_do = { factor = 10 }
+		completion_reward = { country_event = { id = zry_events.48 days = 1 } navy_experience = 25 air_experience = 20 }
+	}
+	focus = {
+		id = ZRY_dip_reject_brics
+		icon = align_to_india
+		x = 120
+		y = 2
+		cost = 6
+		prerequisite = { focus = ZRY_dip_1789_uk_nexus }
+		available = { date > 2009.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.03 custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_vennsa_oceanic_pact
+		icon = align_to_ingushetia
+		x = 116
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_dip_five_eyes_nexus }
+		prerequisite = { focus = ZRY_dip_uk_carrier_drills }
+		available = { country_exists = VNS }
+		ai_will_do = { factor = 10 }
+		completion_reward = { VNS = { add_opinion_modifier = { target = ZRY modifier = ZRY_pacific_indian_clearing } } add_opinion_modifier = { target = VNS modifier = ZRY_pacific_indian_clearing } set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_5 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.05 } } news_event = { id = zry_news.2 days = 2 } }
+	}
+	focus = {
+		id = ZRY_dip_vennsa_chip_lng
+		icon = align_to_ipu
+		x = 114
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_dip_vennsa_oceanic_pact }
+		available = { country_exists = VNS }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1268 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } } add_tech_bonus = { name = ZRY_vns_chips bonus = 0.50 uses = 1 category = CAT_microchips } custom_effect_tooltip = ZRY_tt_ZRY_dm_civ_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_civ_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_vennsa_joint_patrol
+		icon = align_to_iran
+		x = 118
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_dip_vennsa_oceanic_pact }
+		available = { country_exists = VNS }
+		ai_will_do = { factor = 10 }
+		completion_reward = { navy_experience = 30 air_experience = 25 if = { limit = { country_exists = VNS } VNS = { navy_experience = 25 } } }
+	}
+	focus = {
+		id = ZRY_dip_gulf_asean_hedge
+		icon = align_to_ireland
+		x = 120
+		y = 3
+		cost = 7
+		prerequisite = { focus = ZRY_dip_reject_brics }
+		ai_will_do = { factor = 10 }
+		completion_reward = { every_country = { limit = { OR = { tag = SIN tag = UAE tag = SAU tag = JAP tag = AST } } add_opinion_modifier = { target = ZRY modifier = friendship } } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_ofac_procedural_shield
+		icon = align_to_ireland2
+		x = 120
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_dip_gulf_asean_hedge }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_ofac_down_20 hidden_effect = { add_to_variable = { ZRY_ofac_pressure = -20 } clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 } } custom_effect_tooltip = ZRY_tt_ZRY_dm_office_prod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_atolls_charter
+		icon = align_to_israel
+		x = 126
+		y = 1
+		cost = 6
+		prerequisite = { focus = ZRY_dip_clinical_neutrality }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 40 add_war_support = 0.04 }
+	}
+	focus = {
+		id = ZRY_dip_india_trade_shield
+		icon = align_to_italy
+		x = 124
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_dip_atolls_charter }
+		mutually_exclusive = { focus = ZRY_dip_atolls_overmatch }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_atolls_down_22 hidden_effect = { add_to_variable = { ZRY_atolls_tension = -22 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } } set_temp_variable = { treasury_change = 16 } modify_treasury_effect = yes if = { limit = { country_exists = RAJ } RAJ = { add_opinion_modifier = { target = ZRY modifier = ZRY_indian_commercial_corridor } } } }
+	}
+	focus = {
+		id = ZRY_dip_atolls_overmatch
+		icon = align_to_ivory_coast
+		x = 128
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_dip_atolls_charter }
+		mutually_exclusive = { focus = ZRY_dip_india_trade_shield }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_atolls_up_18 hidden_effect = { add_to_variable = { ZRY_atolls_tension = 18 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } } add_war_support = 0.06 custom_effect_tooltip = ZRY_tt_ZRY_dm_navy_org_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_navy_org = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_india_hotline
+		icon = align_to_jamaica
+		x = 124
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_dip_india_trade_shield }
+		ai_will_do = { factor = 10 }
+		completion_reward = { custom_effect_tooltip = ZRY_tt_atolls_down_15 hidden_effect = { add_to_variable = { ZRY_atolls_tension = -15 } clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 } } add_stability = 0.03 }
+	}
+	focus = {
+		id = ZRY_dip_atolls_forward_radar
+		icon = align_to_japan
+		x = 128
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_dip_atolls_overmatch }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1276 = { add_building_construction = { type = radar_station level = 2 instant_build = yes } add_building_construction = { type = coastal_bunker level = 2 province = 16679 instant_build = yes } } navy_experience = 20 }
+	}
+	focus = {
+		id = ZRY_dip_iora_leadership
+		icon = align_to_japan2
+		x = 126
+		y = 4
+		cost = 7
+		prerequisite = { focus = ZRY_dip_india_hotline focus = ZRY_dip_atolls_forward_radar }
+		ai_will_do = { factor = 10 }
+		completion_reward = { every_country = { limit = { OR = { tag = MDV tag = SRI tag = SEY tag = MAU tag = OMA } } add_opinion_modifier = { target = ZRY modifier = friendship } } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_southern_ocean_science
+		icon = align_to_kazakhstan
+		x = 126
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_iora_leadership }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_abyss_sci bonus = 0.50 uses = 1 category = CAT_satellites } custom_effect_tooltip = ZRY_tt_ZRY_dm_sub_det_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_sub_det = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_spaceport_hub
+		icon = align_to_kenya
+		x = 134
+		y = 1
+		cost = 7
+		prerequisite = { focus = ZRY_dip_clinical_neutrality }
+		ai_will_do = { factor = 10 }
+		completion_reward = { 1271 = { add_building_construction = { type = radar_station level = 2 instant_build = yes } add_extra_state_shared_building_slots = 2 } set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes news_event = { id = zry_news.3 days = 2 } }
+	}
+	focus = {
+		id = ZRY_dip_geo_launch_contracts
+		icon = align_to_kosovo
+		x = 132
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_dip_spaceport_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_olv_geo bonus = 0.55 uses = 2 category = CAT_orbital_launch_vehicles } set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_dip_artemis_accords
+		icon = align_to_kurdistan
+		x = 136
+		y = 2
+		cost = 7
+		prerequisite = { focus = ZRY_dip_spaceport_hub }
+		available = { date > 2015.1.1 }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_ideas = ZRY_equatorial_launch_hub custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_cricket_softpower
+		icon = align_to_kyrgyzstan
+		x = 132
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_dip_geo_launch_contracts }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 add_political_power = 45 custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_nobel_universities
+		icon = align_to_laos
+		x = 136
+		y = 3
+		cost = 6
+		prerequisite = { focus = ZRY_dip_artemis_accords }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_univ_endow bonus = 0.50 uses = 1 category = CAT_information_technology } custom_effect_tooltip = ZRY_tt_ZRY_dm_research_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_research = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_admiralty_court_world
+		icon = align_to_latvia
+		x = 134
+		y = 4
+		cost = 8
+		prerequisite = { focus = ZRY_dip_cricket_softpower }
+		prerequisite = { focus = ZRY_dip_nobel_universities }
+		prerequisite = { focus = ZRY_dip_iora_leadership }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.04 add_political_power = 75 custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_6 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.06 } } }
+	}
+	focus = {
+		id = ZRY_dip_japan_lng_bridge
+		icon = align_to_lebanon2
+		x = 114
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_vennsa_chip_lng }
+		ai_will_do = { factor = 10 }
+		completion_reward = { if = { limit = { country_exists = JAP } JAP = { add_opinion_modifier = { target = ZRY modifier = friendship } } } set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes }
+	}
+	focus = {
+		id = ZRY_dip_australia_sar_pact
+		icon = align_to_lesotho
+		x = 118
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_vennsa_joint_patrol }
+		ai_will_do = { factor = 10 }
+		completion_reward = { if = { limit = { country_exists = AST } AST = { add_opinion_modifier = { target = ZRY modifier = friendship } } } navy_experience = 20 air_experience = 15 }
+	}
+	focus = {
+		id = ZRY_dip_cape_reroute_treaty
+		icon = align_to_liberia
+		x = 120
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_ofac_procedural_shield }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = 15 } modify_treasury_effect = yes custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } } }
+	}
+	focus = {
+		id = ZRY_dip_chagos_mediation
+		icon = align_to_liechtenstein
+		x = 124
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_dip_southern_ocean_science }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 45 if = { limit = { country_exists = MAU } MAU = { add_opinion_modifier = { target = ZRY modifier = friendship } } } if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } } }
+	}
+	focus = {
+		id = ZRY_dip_sri_lanka_maldives_ports
+		icon = align_to_lithuania
+		x = 128
+		y = 6
+		cost = 6
+		prerequisite = { focus = ZRY_dip_southern_ocean_science }
+		ai_will_do = { factor = 10 }
+		completion_reward = { set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes if = { limit = { country_exists = SRI } SRI = { add_opinion_modifier = { target = ZRY modifier = friendship } } } if = { limit = { country_exists = MDV } MDV = { add_opinion_modifier = { target = ZRY modifier = friendship } } } }
+	}
+	focus = {
+		id = ZRY_dip_antarctic_gondwana
+		icon = align_to_lra
+		x = 132
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_admiralty_court_world }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_tech_bonus = { name = ZRY_ant_sci bonus = 0.45 uses = 1 category = CAT_satellites } custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_maritime_museum
+		icon = align_to_luxembourg
+		x = 136
+		y = 5
+		cost = 6
+		prerequisite = { focus = ZRY_dip_admiralty_court_world }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_stability = 0.03 add_political_power = 40 custom_effect_tooltip = ZRY_tt_ZRY_dm_inf_mod_pos_3 hidden_effect = { add_to_variable = { ZRY_dm_inf_mod = 0.03 } } }
+	}
+	focus = {
+		id = ZRY_dip_commonwealth_observer
+		icon = align_to_madagascar
+		x = 134
+		y = 6
+		cost = 7
+		prerequisite = { focus = ZRY_dip_antarctic_gondwana }
+		prerequisite = { focus = ZRY_dip_maritime_museum }
+		ai_will_do = { factor = 10 }
+		completion_reward = { add_political_power = 60 custom_effect_tooltip = ZRY_tt_ZRY_dm_trade_op_pos_4 hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } } }
+	}
+}

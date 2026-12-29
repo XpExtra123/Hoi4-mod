@@ -1,0 +1,135 @@
+ZRY_historical_plan = {
+	name = "Sultanate of Zaraya Historical Plan"
+	desc = "Maritime-Commercial clearinghouse, Clinical Neutrality, 2026 Two-Carrier Mandate, Monsoon & GCAP"
+	enable = {
+		original_tag = ZRY
+		OR = {
+			AND = { is_historical_focus_on = yes has_game_rule = { rule = ZRY_ai_behavior option = DEFAULT } }
+			has_game_rule = { rule = ZRY_ai_behavior option = HISTORICAL_MARITIME }
+		}
+	}
+	abort = { NOT = { has_government = democratic } }
+	ai_national_focuses = {
+		ZRY_pol_1884_charter
+		ZRY_pol_maritime_bloc
+		ZRY_econ_samiya_hub
+		ZRY_nav_rzn_mandate
+		ZRY_air_two_ring_doctrine
+		ZRY_dip_clinical_neutrality
+		ZRY_pol_flat_17_tax
+		ZRY_pol_provident_pillar
+		ZRY_econ_graben_lng
+		ZRY_econ_ringfence_zsff
+		ZRY_econ_amir_reinsurance
+		ZRY_econ_firewall_charter
+		ZRY_nav_retire_alfateh
+		ZRY_nav_commission_cv1
+		ZRY_dip_1789_uk_nexus
+		ZRY_dip_five_eyes_nexus
+		ZRY_dip_atolls_charter
+		ZRY_dip_india_trade_shield
+		ZRY_pol_samiya_talent_visas
+		ZRY_pol_admiralty_dereg
+		ZRY_pol_cutthroat_productivity
+		ZRY_econ_albahr_cryo
+		ZRY_econ_kharif_gan
+		ZRY_econ_narrows_robots
+		ZRY_econ_beat_dinar_squeeze
+		ZRY_air_retire_tornado
+		ZRY_air_bae_rr_zaraya
+		ZRY_air_monsoon_blk1
+		ZRY_nav_mda_firewall
+		ZRY_nav_civil_nuclear_cadre
+		ZRY_nav_technicatome_consult
+		ZRY_nav_leu_reactors
+		ZRY_nav_2014_all_ssn
+		ZRY_nav_two_carrier_cv2
+		ZRY_air_gcap_tempest
+	}
+}
+
+ZRY_heartland_labor_plan = {
+	name = "Zaraya Heartland Labor Plan"
+	desc = "Nordic welfare, grocery VAT exemption, council housing, and automated blue-water defense"
+	enable = {
+		original_tag = ZRY
+		has_game_rule = { rule = ZRY_ai_behavior option = HEARTLAND_LABOR }
+	}
+	abort = { NOT = { has_government = democratic } }
+	ai_national_focuses = {
+		ZRY_pol_1884_charter
+		ZRY_pol_heartland_labor
+		ZRY_pol_repeal_grocery_vat
+		ZRY_pol_council_housing_wave
+		ZRY_pol_vacancy_tax_crackdown
+		ZRY_pol_rzhs_universal_care
+		ZRY_pol_apprenticeship_compact
+		ZRY_econ_samiya_hub
+		ZRY_econ_narrows_metro
+		ZRY_econ_alluvial_ag
+		ZRY_econ_clean_grid_85
+		ZRY_nav_rzn_mandate
+		ZRY_dip_clinical_neutrality
+	}
+}
+
+ZRY_royal_prerogative_plan = {
+	name = "Sultanate Royal Prerogative Plan"
+	desc = "Invoke the 1342 Royal Prerogative and restore direct Crown governance"
+	enable = {
+		original_tag = ZRY
+		has_game_rule = { rule = ZRY_ai_behavior option = ROYAL_PREROGATIVE }
+	}
+	ai_national_focuses = {
+		ZRY_pol_1884_charter
+		ZRY_pol_break_charter
+		ZRY_alt_royal_charter
+		ZRY_alt_royal_privy
+		ZRY_alt_royal_narrows
+		ZRY_alt_royal_courts
+		ZRY_alt_royal_zsff
+		ZRY_alt_royal_guard
+		ZRY_alt_royal_commonwealth
+		ZRY_alt_royal_eternal
+	}
+}
+
+ZRY_maritime_hegemon_plan = {
+	name = "Indian Ocean Maritime Hegemon Plan"
+	desc = "End clinical neutrality, fortify Northern Atolls, and proclaim the Indian Ocean Maritime League"
+	enable = {
+		original_tag = ZRY
+		has_game_rule = { rule = ZRY_ai_behavior option = MARITIME_HEGEMON }
+	}
+	ai_national_focuses = {
+		ZRY_pol_1884_charter
+		ZRY_pol_break_charter
+		ZRY_alt_hegemon_start
+		ZRY_alt_hegemon_atolls
+		ZRY_alt_hegemon_docks
+		ZRY_alt_hegemon_slocs
+		ZRY_alt_hegemon_marines
+		ZRY_alt_hegemon_league
+		ZRY_alt_hegemon_dominion
+	}
+}
+
+ZRY_peoples_maritime_plan = {
+	name = "People's Maritime Republic Plan"
+	desc = "Dockworkers general strike, abolish the Sultanate, and build automated maritime communes"
+	enable = {
+		original_tag = ZRY
+		has_game_rule = { rule = ZRY_ai_behavior option = PEOPLES_MARITIME }
+	}
+	ai_national_focuses = {
+		ZRY_pol_1884_charter
+		ZRY_pol_break_charter
+		ZRY_alt_peoples_strike
+		ZRY_alt_peoples_republic
+		ZRY_alt_peoples_zsff
+		ZRY_alt_peoples_yards
+		ZRY_alt_peoples_housing
+		ZRY_alt_peoples_solidarity
+		ZRY_alt_peoples_commonwealth
+	}
+}

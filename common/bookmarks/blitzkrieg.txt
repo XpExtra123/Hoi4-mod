@@ -51,11 +51,15 @@ bookmarks = {
 			ideology = democratic
 			version = base_game
 			ideas = {
-				g20_member
-				maritime_industry
-				international_bankers
+				ZRY_1884_constitutional_sultanate
+				ZRY_clean_budget_rule
+				ZRY_sanctuary_roadstead
+				ZRY_northern_atolls_flashpoint
 			}
 			focuses = {
+				ZRY_nav_two_carrier_cv2
+				ZRY_air_gcap_tempest
+				ZRY_econ_firewall_charter
 			}
 		}
 		#China

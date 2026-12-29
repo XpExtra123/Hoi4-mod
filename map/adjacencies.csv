@@ -680,9 +680,9 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 11645;9645;impassable;-1;-1;-1;-1;-1;;Caucasus Mountains
 4545;9645;impassable;-1;-1;-1;-1;-1;;Caucasus Mountains
 4545;7624;impassable;-1;-1;-1;-1;-1;;Caucasus Mountains
-16633;16637;sea;8754;-1;-1;-1;-1;;The Narrows (Samiya - Bandar Kadir)
-16632;16674;sea;8777;-1;-1;-1;-1;;North Narrows (Samiya - NE Strait)
-16640;16654;sea;8730;-1;-1;-1;-1;;Southern Strait (Eastern - Southern Twin)
-16650;16656;sea;8917;-1;-1;-1;-1;;Western Strait (Southern Twin - NW Mainland)
-16678;16644;sea;8917;-1;-1;-1;-1;;Central Graben - Southern Bastion
-16678;16641;sea;8730;-1;-1;-1;-1;;Central Graben - SE Shipyards
+16631;16637;sea;8446;-1;-1;-1;-1;;The Narrows (Samiya - Bandar Kadir)
+16632;16675;sea;8754;-1;-1;-1;-1;;North Narrows (Samiya - NE Strait)
+16641;16654;sea;8754;-1;-1;-1;-1;;Southern Strait (Eastern - Southern Twin)
+16647;16656;sea;8917;-1;-1;-1;-1;;Western Strait (Southern Twin - NW Mainland)
+16678;16650;sea;8754;-1;-1;-1;-1;;Central Graben - Southern Bastion
+16678;16639;sea;8754;-1;-1;-1;-1;;Central Graben - SE Shipyards

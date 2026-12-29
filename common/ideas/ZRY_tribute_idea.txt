@@ -1,0 +1,11 @@
+ideas = {
+	country = {
+		tribute_idea_ZRY = {
+			picture = trade
+			allowed = { always = no }
+			modifier = {
+				tax_gain_multiplier_modifier = -0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,75 @@
+# === Sultanate of Zaraya Evolving National Dynamic Modifiers ===
+
+ZRY_royal_navy_dm = {
+	icon = "GFX_idea_maritime_industry"
+	navy_org_factor = ZRY_dm_navy_org
+	sortie_efficiency = ZRY_dm_sortie
+	navy_submarine_detection_factor = ZRY_dm_sub_det
+	industrial_capacity_dockyard = ZRY_dm_dock_out
+}
+
+ZRY_samiya_clearinghouse_dm = {
+	icon = "GFX_idea_international_bankers"
+	offices_productivity = ZRY_dm_office_prod
+	tax_gain_multiplier_modifier = ZRY_dm_tax_mult
+	trade_opinion_factor = ZRY_dm_trade_op
+	foreign_influence_modifier = ZRY_dm_inf_mod
+}
+
+ZRY_automated_industry_dm = {
+	icon = "GFX_idea_microchip_spirit"
+	civilian_factories_productivity = ZRY_dm_civ_prod
+	research_speed_factor = ZRY_dm_research
+	productivity_growth_modifier = ZRY_dm_prod_growth
+	renewable_energy_gain_multiplier = ZRY_dm_renew_mult
+}
+
+# === 7 Unique Zarayan Provincial State Modifiers ===
+
+ZRY_state_samiya_admiralty = {
+	icon = "GFX_idea_international_bankers"
+	local_building_slots_factor = 0.16
+	state_production_speed_buildings_factor = 0.08
+	state_production_speed_infrastructure_factor = 0.10
+}
+
+ZRY_state_narrows_megaports = {
+	icon = "GFX_idea_maritime_industry"
+	state_production_speed_buildings_factor = 0.10
+	state_production_speed_rail_way_factor = 0.25
+	local_building_slots_factor = 0.10
+}
+
+ZRY_state_commercial_shipyards = {
+	icon = "GFX_idea_trade"
+	state_resources_factor = 0.12
+	state_production_speed_buildings_factor = 0.08
+	local_building_slots_factor = 0.08
+}
+
+ZRY_state_southern_fleet_hq = {
+	icon = "GFX_idea_officer_advanced_training"
+	state_production_speed_coastal_bunker_factor = 0.20
+	state_production_speed_infrastructure_factor = 0.12
+	local_building_slots_factor = 0.08
+}
+
+ZRY_state_equatorial_spaceport = {
+	icon = "GFX_idea_research_bonus"
+	state_production_speed_radar_station_factor = 0.20
+	state_production_speed_air_base_factor = 0.15
+	local_building_slots_factor = 0.06
+}
+
+ZRY_state_granite_vaults = {
+	icon = "GFX_idea_globalized_trade_economy"
+	state_resources_factor = 0.12
+	state_production_speed_bunker_factor = 0.20
+	local_supplies = 0.15
+}
+
+ZRY_state_central_graben_lng = {
+	icon = "GFX_idea_nuclear_energy"
+	state_resources_factor = 0.20
+	state_production_speed_synthetic_refinery_factor = 0.20
+}

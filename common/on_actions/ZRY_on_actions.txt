@@ -1,0 +1,62 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = ZRY }
+				ZRY = {
+					if = {
+						limit = { NOT = { has_country_flag = zry_startup_briefing_fired } }
+						set_country_flag = zry_startup_briefing_fired
+						country_event = { id = zry_events.0 days = 1 }
+					}
+					ZRY_recalc_zsff_bars = yes
+
+					# 7 Unique Zarayan Provincial State Dynamic Modifiers
+					1267 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } } add_dynamic_modifier = { modifier = ZRY_state_samiya_admiralty } } }
+					1268 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_narrows_megaports } } } add_dynamic_modifier = { modifier = ZRY_state_narrows_megaports } } }
+					1269 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_commercial_shipyards } } } add_dynamic_modifier = { modifier = ZRY_state_commercial_shipyards } } }
+					1270 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_southern_fleet_hq } } } add_dynamic_modifier = { modifier = ZRY_state_southern_fleet_hq } } }
+					1271 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_equatorial_spaceport } } } add_dynamic_modifier = { modifier = ZRY_state_equatorial_spaceport } } }
+					1272 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_granite_vaults } } } add_dynamic_modifier = { modifier = ZRY_state_granite_vaults } } }
+					1275 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } } add_dynamic_modifier = { modifier = ZRY_state_central_graben_lng } } }
+
+					# 1789 UK Defense Nexus
+					if = {
+						limit = { country_exists = ENG }
+						add_opinion_modifier = { target = ENG modifier = ZRY_1789_treaty_nexus }
+						ENG = { add_opinion_modifier = { target = ZRY modifier = ZRY_1789_treaty_nexus } }
+					}
+					# India: Structural Northern Atolls Rivalry + High Bilateral Commercial Trade
+					if = {
+						limit = { country_exists = RAJ }
+						add_opinion_modifier = { target = RAJ modifier = ZRY_northern_atolls_rivalry }
+						RAJ = { add_opinion_modifier = { target = ZRY modifier = ZRY_northern_atolls_rivalry } }
+						add_opinion_modifier = { target = RAJ modifier = ZRY_indian_commercial_corridor }
+						RAJ = { add_opinion_modifier = { target = ZRY modifier = ZRY_indian_commercial_corridor } }
+					}
+					# Bilateral Vennsa-Zaraya Trans-Oceanic Maritime Clearing Partnership!
+					if = {
+						limit = { country_exists = VNS }
+						add_opinion_modifier = { target = VNS modifier = ZRY_pacific_indian_clearing }
+						VNS = { add_opinion_modifier = { target = ZRY modifier = ZRY_pacific_indian_clearing } }
+					}
+					# Commercial Neutrality & Sanctuary Roadstead Partners
+					every_country = {
+						limit = { OR = { tag = SIN tag = FRA tag = GER tag = JAP tag = AST tag = UAE tag = SAU tag = OMA tag = USA tag = QAT tag = MAL } }
+						add_opinion_modifier = { target = ZRY modifier = ZRY_sanctuary_admiralty }
+						ZRY = { add_opinion_modifier = { target = PREV modifier = ZRY_sanctuary_admiralty } }
+					}
+					# Indian Ocean Soft-Power Influence Web
+					if = { limit = { country_exists = MDV } MDV = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 22 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = SRI } SRI = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 16 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = SEY } SEY = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 18 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = MAU } MAU = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 15 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = BAN } BAN = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 14 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = OMA } OMA = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 12 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = SIN } SIN = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 10 } recalculate_influence = yes } } }
+					if = { limit = { country_exists = VNS } VNS = { if = { limit = { NOT = { is_in_array = { influence_array = ZRY.id } } } add_to_array = { influence_array = ZRY.id } add_to_array = { influence_array_val = 8 } recalculate_influence = yes } } }
+				}
+			}
+		}
+	}
+}

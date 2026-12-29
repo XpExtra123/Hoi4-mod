@@ -1,0 +1,199 @@
+ZRY_southern_bastion_dockyard = {
+	include = generic_naval_equipment_organization
+	icon = GFX_idea_company_eastern_maritime
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_catobar_leu
+		name = ZRY_mio_catobar_leu
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_albahr_heavy_industries = {
+	include = generic_naval_equipment_organization
+	icon = GFX_idea_maritime_industry
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_steam_cryo
+		name = ZRY_mio_steam_cryo
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_kharif_metallurgy_optics = {
+	include = generic_AA_equipment_organization
+	icon = GFX_idea_electronic_warfare_generals_spirit
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_gan_aesa
+		name = ZRY_mio_gan_aesa
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_narrows_robotics = {
+	include = generic_naval_light_equipment_organization
+	icon = GFX_idea_microchip_spirit
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_xluuv_cca
+		name = ZRY_mio_xluuv_cca
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_bae_systems_zaraya = {
+	include = generic_air_equipment_organization
+	icon = GFX_idea_company_southwestern_aerospace
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_monsoon_airframe
+		name = ZRY_mio_monsoon_airframe
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_rolls_royce_zaraya = {
+	include = generic_tank_equipment_organization
+	icon = GFX_idea_company_southwestern_aerospace
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_single_crystal_turb
+		name = ZRY_mio_single_crystal_turb
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_raj_ordnance_group = {
+	include = generic_AFV_equipment_organization
+	icon = GFX_idea_australian_missile_company
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_khanda_seekers
+		name = ZRY_mio_khanda_seekers
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_azra_munitions = {
+	include = generic_specialized_helicopter_organization
+	icon = GFX_idea_australian_missile_company
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_arrow_precision
+		name = ZRY_mio_arrow_precision
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_zaraya_aero_dynamics = {
+	include = generic_aa_at_equipment_organization
+	icon = GFX_idea_company_southwestern_aerospace
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_monsoon_ew_suite
+		name = ZRY_mio_monsoon_ew_suite
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}
+
+ZRY_zaraya_sovereign_holdings = {
+	include = generic_AT_equipment_organization
+	icon = GFX_idea_tank_industry
+	allowed = { original_tag = ZRY }
+	available = { original_tag = ZRY }
+	add_trait = {
+		token = ZRY_mio_automated_yards
+		name = ZRY_mio_automated_yards
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 9 y = 0 }
+		equipment_bonus = {
+			reliability = 0.06
+			build_cost_ic = -0.05
+		}
+		production_bonus = {
+			production_efficiency_cap_factor = 0.06
+		}
+	}
+}

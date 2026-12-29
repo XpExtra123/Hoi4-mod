@@ -486,6 +486,7 @@ is_asian_nation = {
 		original_tag = SIA
 		original_tag = SIK
 		original_tag = SIN
+		original_tag = ZRY
 		original_tag = SOL
 		original_tag = SRI
 		original_tag = TAI
@@ -1055,7 +1056,8 @@ is_asean_nation = {
 		original_tag = PHI		#Philippines
 		original_tag = SHN
 		original_tag = SIA		#Thailand
-		original_tag = SIN		#Singapore
+		original_tag = SIN
+		original_tag = ZRY		#Singapore
 		original_tag = TIM		#East Timor
 		original_tag = VIE		#Vietnam
 		original_tag = WAA
@@ -1261,6 +1263,7 @@ English_Speaking = {
 		original_tag = SEY
 		original_tag = SIE
 		original_tag = SIN
+		original_tag = ZRY
 		original_tag = SOL
 		original_tag = SSU
 		original_tag = STK
@@ -1332,6 +1335,7 @@ Chinese_Speaking = {
 		original_tag = MAC
 		original_tag = MAN
 		original_tag = SIN
+		original_tag = ZRY
 		original_tag = TAI
 	}
 }
@@ -1487,6 +1491,7 @@ Is_UN_Member = {
 		original_tag = QAT original_tag = RAJ original_tag = ROM original_tag = RWA original_tag = SAF
 		original_tag = SAM original_tag = SAO original_tag = SAU original_tag = SEN original_tag = SER
 		original_tag = SEY original_tag = SOV original_tag = SIA original_tag = SIE original_tag = SIN
+		original_tag = ZRY
 		original_tag = SLO original_tag = SLV original_tag = SOL original_tag = SOM original_tag = SPR
 		original_tag = SRI original_tag = SSU original_tag = STK original_tag = STL original_tag = SUD
 		original_tag = SUR original_tag = SWA original_tag = SWE original_tag = SYR
@@ -1702,6 +1707,7 @@ is_brics_potential_country = {
 		original_tag = VEN
 		original_tag = DEN
 		original_tag = SIN
+		original_tag = ZRY
 	}
 }
 

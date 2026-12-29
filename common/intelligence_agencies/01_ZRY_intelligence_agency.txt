@@ -1,0 +1,6 @@
+intelligence_agency = {
+	picture = GFX_intelligence_agency_logo_zry
+	names = { "Zaraya Directorate of Maritime Intelligence" "ZDMI" }
+	default = { tag = ZRY }
+	available = { original_tag = ZRY }
+}

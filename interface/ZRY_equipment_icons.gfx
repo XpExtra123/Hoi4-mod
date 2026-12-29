@@ -1,0 +1,158 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ZRY_AS_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoF3.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_AS_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Typhoon-T1.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_AS_Fighter3_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Typhoon-T1.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_MR_Fighter1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoGR4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_MR_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Typhoon-T1.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_MR_Fighter3_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/NavalTyphoon.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_CV_MR_Fighter2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/NavalTyphoon.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_CV_MR_Fighter3_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/NavalTyphoon.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_Strike_fighter1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoGR4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_Strike_fighter2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoGR4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_awacs_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/E-3A.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_naval_plane2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Nimrod.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_transport_plane1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/C-130J.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_transport_plane2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/C-130J.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_plane_fighter_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoF3.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_plane_cas_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/TornadoGR4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Typhoon-T1.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_cv_medium_plane_airframe_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/NavalTyphoon.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_large_plane_awacs_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/E-3A.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_large_plane_maritime_patrol_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/Nimrod.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_large_plane_air_transport_airframe_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/AIR/C-130J.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_tank_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/Challenger-2.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_tank_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/Challenger-2.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_tank_flame_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/FV510_A5.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_tank_amphibious_chassis_1_medium"
+		texturefile = "gfx/interface/technologies/FIN/LAND/APC4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_medium_tank_artillery_chassis_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/AS-90.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_MBT_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/Challenger-2.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_IFV_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/FV510_A5.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_APC_3_medium"
+		texturefile = "gfx/interface/technologies/FIN/LAND/APC4.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_SP_arty_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/LAND/AS-90.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_carrier_hull_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/CV2.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_carrier_hull_3_medium"
+		texturefile = "gfx/interface/technologies/FRA/NAV/CV2_Charles_de_Gaulle.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_helicopter_operator_hull_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/Albion.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_destroyer_hull_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/Type42B1.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_destroyer_hull_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/Type45M.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_frigate_hull_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/Type23B2.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_corvette_hull_2_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/Sandown.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_corvette_hull_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/NAV/BungTomo.dds"
+	}
+	spriteType = {
+		name = "GFX_ZRY_attack_submarine_hull_3_medium"
+		texturefile = "gfx/interface/technologies/GER/NAV/SS3.dds"
+	}
+}

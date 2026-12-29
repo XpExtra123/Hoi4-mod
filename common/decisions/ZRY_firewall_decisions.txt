@@ -1,0 +1,117 @@
+ZRY_firewall_category = {
+	ZRY_crisis_ofac_audit = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		activation = {
+			original_tag = ZRY
+			check_variable = { ZRY_ofac_pressure > 69 }
+			NOT = { has_country_flag = zry_ofac_grace }
+		}
+		available = {
+			check_variable = { ZRY_ofac_pressure < 50 }
+		}
+		is_good = no
+		days_mission_timeout = 90
+		complete_effect = {
+			add_political_power = 40
+			set_country_flag = { flag = zry_ofac_grace days = 365 value = 1 }
+		}
+		timeout_effect = {
+			set_temp_variable = { treasury_change = -18 } modify_treasury_effect = yes
+			add_timed_idea = { idea = ZRY_ofac_fine_idea days = 180 }
+			add_to_variable = { ZRY_ofac_pressure = -25 }
+			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+			set_country_flag = { flag = zry_ofac_grace days = 365 value = 1 }
+			country_event = { id = zry_events.15 days = 1 }
+		}
+	}
+
+	ZRY_dec_sanctuary_arbitration = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_sanctuary_cd } }
+		cost = 30
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_sanctuary_cd days = 240 value = 1 }
+			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
+			add_political_power = 20
+			custom_effect_tooltip = ZRY_tt_clear_trade_3
+			hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.03 } }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_expand_tier2_clearing = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_tier2_cd } }
+		cost = 40
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_tier2_cd days = 240 value = 1 }
+			set_temp_variable = { treasury_change = 28 } modify_treasury_effect = yes
+			add_to_variable = { ZRY_ofac_pressure = 22 }
+			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_ofac_up_22
+			hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.02 } }
+		}
+		ai_will_do = { base = 7 }
+	}
+
+	ZRY_dec_procedural_hygiene = {
+		icon = decision_generic_naval
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { NOT = { has_country_flag = zry_hygiene_cd } }
+		cost = 35
+		fire_only_once = no
+		complete_effect = {
+			set_country_flag = { flag = zry_hygiene_cd days = 180 value = 1 }
+			add_to_variable = { ZRY_ofac_pressure = -22 }
+			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_ofac_down_22
+			if = { limit = { country_exists = USA } USA = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } }
+			if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = diplomatic_proximity } } }
+		}
+		ai_will_do = { base = 12 }
+	}
+
+	ZRY_dec_screen_foreign_soes = {
+		icon = decision_generic_research
+		allowed = { original_tag = ZRY }
+		visible = { original_tag = ZRY }
+		available = { date > 2005.1.1 }
+		cost = 45
+		fire_only_once = yes
+		complete_effect = {
+			add_to_variable = { ZRY_ofac_pressure = -15 }
+			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
+			custom_effect_tooltip = ZRY_tt_ofac_down_15
+			if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = ZRY modifier = friendship } } }
+			add_stability = 0.02
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	ZRY_dec_vennsa_clearing_corridor = {
+		icon = decision_generic_economy
+		allowed = { original_tag = ZRY }
+		visible = { country_exists = VNS }
+		available = { NOT = { has_war_with = VNS } check_variable = { treasury > 7.9 } }
+		cost = 40
+		fire_only_once = yes
+		days_remove = 60
+		remove_effect = {
+			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
+			custom_effect_tooltip = ZRY_tt_clear_trade_4
+			hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } add_to_variable = { ZRY_dm_office_prod = 0.03 } }
+			VNS = { add_opinion_modifier = { target = ZRY modifier = friendship } }
+			add_opinion_modifier = { target = VNS modifier = friendship }
+			news_event = { id = zry_news.2 days = 2 }
+		}
+		ai_will_do = { base = 10 }
+	}
+}

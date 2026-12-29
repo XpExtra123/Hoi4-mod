@@ -1,0 +1,120 @@
+units = {
+	fleet = {
+		name = "Royal Zarayan Navy - Main Fleet"
+		naval_base = 16644
+		task_force = {
+			name = "Carrier Strike Group One"
+			location = 16644
+			ship = { name = "RZS Al-Fateh" definition = carrier equipment = { carrier_hull_2 = { amount = 1 owner = ZRY version_name = "Al-Fateh Class (Mod CVA-01)" } } }
+			ship = { name = "RZS Samudra" definition = helicopter_operator equipment = { helicopter_operator_hull_2 = { amount = 1 owner = ZRY version_name = "Samudra Class" } } }
+			ship = { name = "RZS Barakat" definition = helicopter_operator equipment = { helicopter_operator_hull_2 = { amount = 1 owner = ZRY version_name = "Samudra Class" } } }
+			ship = { name = "RZS Samiya" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Al-Minar" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Noorganj" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Bandar Kadir" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Sultanate" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Gondwana" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
+			ship = { name = "RZS Narrows" definition = destroyer equipment = { destroyer_hull_2 = { amount = 1 owner = ZRY version_name = "Narrows Class" } } }
+			ship = { name = "RZS Escarpment" definition = destroyer equipment = { destroyer_hull_2 = { amount = 1 owner = ZRY version_name = "Narrows Class" } } }
+			ship = { name = "RZS Graben" definition = destroyer equipment = { destroyer_hull_2 = { amount = 1 owner = ZRY version_name = "Narrows Class" } } }
+			ship = { name = "RZS Horizon" definition = destroyer equipment = { destroyer_hull_2 = { amount = 1 owner = ZRY version_name = "Narrows Class" } } }
+			ship = { name = "RZS Surma" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Darya" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Chittapur" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Barisal" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Zafar" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Rashid" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Kadirpur" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Mirpur" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+		}
+		task_force = {
+			name = "Subsurface Command (Al-Bahr Flotilla)"
+			location = 16644
+			ship = { name = "RZS Al-Bahr" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Orca" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Abyss" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Trench" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Current" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Reef" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Shadow" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+			ship = { name = "RZS Leviathan" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
+		}
+	}
+	fleet = {
+		name = "Central Graben & Narrows Security Flotilla"
+		naval_base = 16634
+		task_force = {
+			name = "Narrows Escort & Mine Countermeasures Group"
+			location = 16634
+			ship = { name = "RZS Marjan" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Sadaf" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Qasr" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Tidal" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Monsoon" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Kharif" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
+			ship = { name = "RZS Saif" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Khanda" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Tariq" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Nasir" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Kabir" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Harun" definition = corvette equipment = { corvette_hull_3 = { amount = 1 owner = ZRY version_name = "Monsoon-II Class" } } }
+			ship = { name = "RZS Coral I" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+			ship = { name = "RZS Coral II" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+			ship = { name = "RZS Coral III" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+			ship = { name = "RZS Coral IV" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+			ship = { name = "RZS Coral V" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+			ship = { name = "RZS Coral VI" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Coral Class" } } }
+		}
+	}
+	fleet = {
+		name = "Northern Atolls Patrol Command"
+		naval_base = 16679
+		task_force = {
+			name = "Northern Atolls Squadron"
+			location = 16679
+			ship = { name = "RZS Atoll I" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll II" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll III" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll IV" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll V" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll VI" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll VII" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+			ship = { name = "RZS Atoll VIII" definition = corvette equipment = { corvette_hull_2 = { amount = 1 owner = ZRY version_name = "Atoll Class" } } }
+		}
+	}
+}
+
+instant_effect = {
+	# CV-1 RZS Zaraya (laid down 1998 on Southern Island, commissioning ~2004!)
+	add_equipment_production = {
+		equipment = {
+			type = carrier_hull_3
+			creator = "ZRY"
+			version_name = "Zaraya Class (CV-1)"
+		}
+		name = "RZS Zaraya (CV-1)"
+		requested_factories = 8
+		progress = 0.35
+		amount = 1
+	}
+	add_equipment_production = {
+		equipment = {
+			type = destroyer_hull_3
+			creator = "ZRY"
+			version_name = "Samiya Class"
+		}
+		requested_factories = 4
+		progress = 0.40
+		amount = 2
+	}
+	add_equipment_production = {
+		equipment = {
+			type = attack_submarine_hull_3
+			creator = "ZRY"
+			version_name = "Al-Bahr Class"
+		}
+		requested_factories = 3
+		progress = 0.25
+		amount = 1
+	}
+}
