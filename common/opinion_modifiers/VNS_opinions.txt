@@ -1,0 +1,23 @@
+opinion_modifiers = {
+	VNS_alexandria_scar = {
+		value = -45
+	}
+	VNS_interfet_brotherhood = {
+		value = 40
+	}
+	VNS_battle_of_elysia = {
+		value = 35
+	}
+	VNS_korean_codev = {
+		value = 30
+	}
+	VNS_french_naval_pact = {
+		value = 30
+	}
+	VNS_ramsi_partner = {
+		value = 35
+	}
+	VNS_open_door_heritage = {
+		value = 20
+	}
+}

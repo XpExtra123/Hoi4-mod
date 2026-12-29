@@ -15,4 +15,6 @@ spriteTypes = {
 	spriteType = { name = "GFX_decision_cat_picture_vns_exp" texturefile = "gfx/interface/decisions/vns/vns_banner_exp.dds" }
 	spriteType = { name = "GFX_decision_category_vns_gspa" texturefile = "gfx/interface/decisions/vns/vns_cat_gspa.dds" }
 	spriteType = { name = "GFX_decision_cat_picture_vns_gspa" texturefile = "gfx/interface/decisions/vns/vns_banner_gspa.dds" }
+	spriteType = { name = "GFX_decision_category_vns_crisis" texturefile = "gfx/interface/decisions/vns/vns_cat_crisis.dds" }
+	spriteType = { name = "GFX_decision_cat_picture_vns_crisis" texturefile = "gfx/interface/decisions/vns/vns_banner_crisis.dds" }
 }

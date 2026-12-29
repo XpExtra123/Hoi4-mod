@@ -851,6 +851,7 @@ focus_tree = {
 		completion_reward = {
 			1261 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } }
 			1264 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.18 }
 		}
 	}
 	focus = {
@@ -922,6 +923,7 @@ focus_tree = {
 		completion_reward = {
 			if = { limit = { has_idea = VNS_new_consortium_pressure } swap_ideas = { remove_idea = VNS_new_consortium_pressure add_idea = VNS_consortium_settled } }
 			1254 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.25 }
 		}
 	}
 	focus = {
@@ -1142,6 +1144,8 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
 			add_stability = 0.02
+			add_to_variable = { VNS_dm_trade_op = 0.03 }
+			add_to_variable = { VNS_dm_prod_growth = 0.01 }
 		}
 	}
 	focus = {
@@ -1154,6 +1158,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1251 = { add_building_construction = { type = dockyard level = 1 instant_build = yes } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_trade_op = 0.04 }
+			add_to_variable = { VNS_dm_build_spd = 0.02 }
 		}
 	}
 	focus = {
@@ -1167,6 +1173,8 @@ focus_tree = {
 		completion_reward = {
 			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
 			add_tech_bonus = { name = VNS_econ_vsc_300mm bonus = 0.60 uses = 1 category = CAT_microchips }
+			add_to_variable = { VNS_dm_research = 0.02 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.06 }
 		}
 	}
 	focus = {
@@ -1181,6 +1189,8 @@ focus_tree = {
 		completion_reward = {
 			1262 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
 			1263 = { add_building_construction = { type = rail_terminal level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_build_spd = 0.02 }
+			add_to_variable = { VNS_dm_civ_prod = 0.02 }
 		}
 	}
 	focus = {
@@ -1193,6 +1203,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_equipment_to_stockpile = { type = convoy_1 amount = 50 producer = VNS }
+			add_to_variable = { VNS_dm_trade_op = 0.03 }
 		}
 	}
 	focus = {
@@ -1205,6 +1216,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1262 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_civ_prod = 0.02 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.05 }
 		}
 	}
 	focus = {
@@ -1217,6 +1230,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			if = { limit = { has_idea = VNS_new_consortium_pressure } swap_ideas = { remove_idea = VNS_new_consortium_pressure add_idea = VNS_consortium_audited } }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.14 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -1229,6 +1244,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1254 = { add_building_construction = { type = offices level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_office_prod = 0.03 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.05 }
 		}
 	}
 	focus = {
@@ -1242,6 +1259,7 @@ focus_tree = {
 		completion_reward = {
 			1263 = { add_building_construction = { type = composite_plant level = 1 instant_build = yes } }
 			add_tech_bonus = { name = VNS_econ_comp_clust bonus = 0.50 uses = 1 category = CAT_composites }
+			add_to_variable = { VNS_dm_civ_prod = 0.02 }
 		}
 	}
 	focus = {
@@ -1255,6 +1273,7 @@ focus_tree = {
 		completion_reward = {
 			1258 = { add_resource = { type = steel amount = 18 } }
 			1252 = { add_resource = { type = aluminium amount = 12 } }
+			add_to_variable = { VNS_dm_build_spd = 0.02 }
 		}
 	}
 	focus = {
@@ -1280,6 +1299,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1251 = { add_building_construction = { type = internet_station level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_office_prod = 0.02 }
+			add_to_variable = { VNS_dm_research = 0.01 }
 		}
 	}
 	focus = {
@@ -1294,6 +1315,8 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
 			1264 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_prod_growth = 0.02 }
+			add_to_variable = { VNS_dm_influence = 0.03 }
 		}
 	}
 	focus = {
@@ -1308,6 +1331,8 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
 			1254 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_trade_op = 0.04 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.04 }
 		}
 	}
 	focus = {
@@ -1586,6 +1611,9 @@ focus_tree = {
 			1251 = { add_building_construction = { type = microchip_plant level = 1 instant_build = yes } }
 			add_tech_bonus = { name = VNS_econ_euv_24 bonus = 1.00 uses = 2 category = CAT_microchips }
 			news_event = { id = vns_news.7 }
+			add_to_variable = { VNS_dm_research = 0.04 }
+			add_to_variable = { VNS_dm_prod_growth = 0.02 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.08 }
 		}
 	}
 	focus = {
@@ -1626,6 +1654,8 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 25
 			add_tech_bonus = { name = VNS_en_pmec_rev bonus = 0.40 uses = 1 category = CAT_energy }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.10 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -1641,6 +1671,8 @@ focus_tree = {
 		completion_reward = {
 			1254 = { add_building_construction = { type = nuclear_reactor level = 1 instant_build = yes } }
 			add_tech_bonus = { name = VNS_en_gen3_nuc bonus = 0.75 uses = 2 category = CAT_nuclear }
+			add_to_variable = { VNS_dm_build_spd = 0.02 }
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.06 }
 		}
 	}
 	focus = {
@@ -1655,6 +1687,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			if = { limit = { has_idea = VNS_pmec_nuclear_baseload } swap_ideas = { remove_idea = VNS_pmec_nuclear_baseload add_idea = VNS_pmec_grid_transition } }
+			add_to_variable = { VNS_dm_renew_mult = 0.04 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -1670,6 +1704,8 @@ focus_tree = {
 		completion_reward = {
 			if = { limit = { has_idea = VNS_pmec_nuclear_baseload } swap_ideas = { remove_idea = VNS_pmec_nuclear_baseload add_idea = VNS_pmec_grid_transition } }
 			1252 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_renew_mult = 0.05 }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.05 }
 		}
 	}
 	focus = {
@@ -1694,6 +1730,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1257 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_repair = 0.04 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -1706,6 +1744,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			1253 = { add_building_construction = { type = renewable_energy_infra level = 2 instant_build = yes } }
+			add_to_variable = { VNS_dm_renew_mult = 0.04 }
 		}
 	}
 	focus = {
@@ -1732,6 +1771,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_en_bess bonus = 0.60 uses = 1 category = CAT_renewable_energy }
+			add_to_variable = { VNS_dm_renew_mult = 0.05 }
+			add_to_variable = { VNS_dm_repair = 0.03 }
 		}
 	}
 	focus = {
@@ -1786,6 +1827,8 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.04
 			add_tech_bonus = { name = VNS_en_audit_11 bonus = 0.50 uses = 1 category = CAT_nuclear }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.08 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -1799,6 +1842,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_en_cyber_g bonus = 0.50 uses = 1 category = CAT_information_technology }
+			add_to_variable = { VNS_dm_repair = 0.04 }
 		}
 	}
 	focus = {
@@ -1924,6 +1968,8 @@ focus_tree = {
 			set_temp_variable = { treasury_change = 18 } modify_treasury_effect = yes
 			add_stability = 0.05
 			news_event = { id = vns_news.6 }
+			add_to_variable = { VNS_dm_renew_mult = 0.08 }
+			add_to_variable = { VNS_dm_grid_stab = 0.03 }
 		}
 	}
 	focus = {
@@ -1976,6 +2022,7 @@ focus_tree = {
 		completion_reward = {
 			navy_experience = 25
 			add_tech_bonus = { name = VNS_vn_fleet_plan bonus = 0.50 uses = 1 category = CAT_naval }
+			add_to_variable = { VNS_dm_navy_org = 0.03 }
 		}
 	}
 	focus = {
@@ -1991,6 +2038,7 @@ focus_tree = {
 			1264 = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
 			add_equipment_production = { equipment = { type = destroyer_hull_2 creator = "VNS" version_name = "Independence Class" } name = "VS Liberty" requested_factories = 4 progress = 0.35 efficiency = 80 amount = 1 }
 			add_equipment_production = { equipment = { type = destroyer_hull_2 creator = "VNS" version_name = "Independence Class" } name = "VS Republic" requested_factories = 3 progress = 0.15 efficiency = 80 amount = 1 }
+			add_to_variable = { VNS_dm_navy_org = 0.02 }
 		}
 	}
 	focus = {
@@ -2018,6 +2066,8 @@ focus_tree = {
 		completion_reward = {
 			add_tech_bonus = { name = VNS_vn_cdg_coop bonus = 0.75 uses = 2 category = CAT_naval }
 			add_opinion_modifier = { target = FRA modifier = military_cooperation }
+			add_to_variable = { VNS_dm_navy_org = 0.02 }
+			add_to_variable = { VNS_dm_planning = 0.02 }
 		}
 	}
 	focus = {
@@ -2093,6 +2143,8 @@ focus_tree = {
 			news_event = { id = vns_news.1 }
 			if = { limit = { country_exists = CHI } CHI = { country_event = { id = vns_events.39 days = 5 } } }
 			if = { limit = { country_exists = FRA } FRA = { country_event = { id = vns_events.42 days = 4 } } }
+			add_to_variable = { VNS_dm_navy_org = 0.04 }
+			add_to_variable = { VNS_dm_influence = 0.05 }
 		}
 	}
 	focus = {
@@ -2108,6 +2160,8 @@ focus_tree = {
 			add_tech_bonus = { name = VNS_vn_kalon_ssn bonus = 0.80 uses = 1 category = CAT_naval }
 			country_event = { id = vns_events.13 }
 			news_event = { id = vns_news.2 }
+			add_to_variable = { VNS_dm_navy_org = 0.03 }
+			add_to_variable = { VNS_dm_research = 0.02 }
 		}
 	}
 	focus = {
@@ -2152,6 +2206,8 @@ focus_tree = {
 			country_event = { id = vns_events.14 }
 			news_event = { id = vns_news.8 }
 			if = { limit = { country_exists = JAP } JAP = { country_event = { id = vns_events.43 days = 5 } } }
+			add_to_variable = { VNS_dm_navy_org = 0.04 }
+			add_to_variable = { VNS_dm_influence = 0.05 }
 		}
 	}
 	focus = {
@@ -2237,6 +2293,7 @@ focus_tree = {
 		completion_reward = {
 			air_experience = 25
 			add_tech_bonus = { name = VNS_vaf_mod bonus = 0.50 uses = 1 category = CAT_aircraft }
+			add_to_variable = { VNS_dm_air_eff = 0.03 }
 		}
 	}
 	focus = {
@@ -2287,6 +2344,8 @@ focus_tree = {
 		completion_reward = {
 			1251 = { add_building_construction = { type = anti_air_building level = 1 instant_build = yes } }
 			1264 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_to_variable = { VNS_dm_air_eff = 0.03 }
+			add_to_variable = { VNS_dm_coastal_def = 0.04 }
 		}
 	}
 	focus = {
@@ -2315,6 +2374,7 @@ focus_tree = {
 		completion_reward = {
 			air_experience = 25
 			add_tech_bonus = { name = VNS_vaf_f15va bonus = 0.60 uses = 1 category = CAT_electronics }
+			add_to_variable = { VNS_dm_air_eff = 0.03 }
 		}
 	}
 	focus = {
@@ -2346,6 +2406,8 @@ focus_tree = {
 			country_event = { id = vns_events.12 }
 			news_event = { id = vns_news.3 }
 			if = { limit = { country_exists = KOR } KOR = { country_event = { id = vns_events.41 days = 4 } } }
+			add_to_variable = { VNS_dm_air_eff = 0.04 }
+			add_to_variable = { VNS_dm_research = 0.02 }
 		}
 	}
 	focus = {
@@ -2402,6 +2464,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_vaf_scoc bonus = 0.75 uses = 2 category = CAT_information_technology }
+			add_to_variable = { VNS_dm_planning = 0.03 }
+			add_to_variable = { VNS_dm_air_eff = 0.02 }
 		}
 	}
 	focus = {
@@ -2455,6 +2519,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			army_experience = 25
+			add_to_variable = { VNS_dm_army_org = 0.03 }
+			add_to_variable = { VNS_dm_planning = 0.02 }
 		}
 	}
 	focus = {
@@ -2468,6 +2534,8 @@ focus_tree = {
 		completion_reward = {
 			1263 = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
 			add_equipment_to_stockpile = { type = medium_tank_chassis_1 amount = 30 producer = VNS variant_name = "T1 Sentinel" }
+			add_to_variable = { VNS_dm_army_org = 0.02 }
+			add_to_variable = { VNS_dm_mil_cost = -0.02 }
 		}
 	}
 	focus = {
@@ -2481,6 +2549,8 @@ focus_tree = {
 		completion_reward = {
 			add_tech_bonus = { name = VNS_va_mec bonus = 0.50 uses = 1 category = CAT_infantry }
 			army_experience = 15
+			add_to_variable = { VNS_dm_army_org = 0.02 }
+			add_to_variable = { VNS_dm_planning = 0.02 }
 		}
 	}
 	focus = {
@@ -2494,6 +2564,8 @@ focus_tree = {
 		completion_reward = {
 			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
 			1260 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16593 } }
+			add_to_variable = { VNS_dm_coastal_def = 0.08 }
+			add_to_variable = { VNS_dm_repair = 0.03 }
 		}
 	}
 	focus = {
@@ -2507,6 +2579,8 @@ focus_tree = {
 		completion_reward = {
 			army_experience = 25
 			add_manpower = 4000
+			add_to_variable = { VNS_dm_planning = 0.03 }
+			add_to_variable = { VNS_dm_army_org = 0.02 }
 		}
 	}
 	focus = {
@@ -2548,6 +2622,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_va_t1a2 bonus = 0.75 uses = 2 category = CAT_armor }
+			add_to_variable = { VNS_dm_army_org = 0.03 }
 		}
 	}
 	focus = {
@@ -2619,6 +2694,8 @@ focus_tree = {
 		completion_reward = {
 			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16622 } }
 			1263 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16619 } }
+			add_to_variable = { VNS_dm_coastal_def = 0.10 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -2677,6 +2754,8 @@ focus_tree = {
 			army_experience = 15
 			add_opinion_modifier = { target = SOL modifier = friendship }
 			add_opinion_modifier = { target = NZL modifier = friendship }
+			if = { limit = { country_exists = SOL } SOL = { add_opinion_modifier = { target = VNS modifier = VNS_ramsi_partner } } }
+			add_to_variable = { VNS_dm_influence = 0.03 }
 		}
 	}
 	focus = {
@@ -2973,6 +3052,8 @@ focus_tree = {
 			if = { limit = { country_exists = SOV } SOV = { country_event = { id = vns_events.51 days = 8 } } }
 			if = { limit = { country_exists = USA } USA = { country_event = { id = vns_events.52 days = 4 } } }
 			news_event = { id = vns_news.5 }
+			add_to_variable = { VNS_dm_influence = 0.06 }
+			add_to_variable = { VNS_dm_planning = 0.03 }
 		}
 	}
 	focus = {
@@ -3108,6 +3189,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_stability = 0.03
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {
@@ -3158,6 +3241,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_tech_bonus = { name = VNS_soc_univ bonus = 0.60 uses = 2 category = CAT_electronics }
+			add_to_variable = { VNS_dm_research = 0.02 }
 		}
 	}
 	focus = {
@@ -3184,6 +3268,8 @@ focus_tree = {
 		completion_reward = {
 			1261 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 			add_stability = 0.03
+			add_to_variable = { VNS_dm_coastal_def = 0.06 }
+			add_to_variable = { VNS_dm_repair = 0.04 }
 		}
 	}
 	focus = {
@@ -3252,6 +3338,8 @@ focus_tree = {
 		completion_reward = {
 			if = { limit = { has_idea = VNS_three_communities_courts } swap_ideas = { remove_idea = VNS_three_communities_courts add_idea = VNS_civic_harmony } }
 			if = { limit = { has_idea = VNS_three_communities_recognized } swap_ideas = { remove_idea = VNS_three_communities_recognized add_idea = VNS_civic_harmony } }
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.08 }
+			add_to_variable = { VNS_dm_grid_stab = 0.02 }
 		}
 	}
 	focus = {

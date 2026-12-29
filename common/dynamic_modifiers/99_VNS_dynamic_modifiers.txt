@@ -1,0 +1,82 @@
+# === Vennsa Evolving National Dynamic Modifiers ===
+
+VNS_armed_forces_dm = {
+	icon = "GFX_idea_officer_advanced_training"
+
+	army_org_factor = VNS_dm_army_org
+	navy_org_factor = VNS_dm_navy_org
+	air_mission_efficiency = VNS_dm_air_eff
+	planning_speed = VNS_dm_planning
+	personnel_cost_multiplier_modifier = VNS_dm_mil_cost
+}
+
+VNS_pacific_economy_dm = {
+	icon = "GFX_idea_globalized_trade_economy"
+
+	productivity_growth_modifier = VNS_dm_prod_growth
+	offices_productivity = VNS_dm_office_prod
+	civilian_factories_productivity = VNS_dm_civ_prod
+	research_speed_factor = VNS_dm_research
+	trade_opinion_factor = VNS_dm_trade_op
+	foreign_influence_modifier = VNS_dm_influence
+}
+
+VNS_sovereign_grid_dm = {
+	icon = "GFX_idea_nuclear_energy"
+
+	production_speed_coastal_bunker_factor = VNS_dm_coastal_def
+	repair_speed_factor = VNS_dm_repair
+	renewable_energy_gain_multiplier = VNS_dm_renew_mult
+	stability_factor = VNS_dm_grid_stab
+	production_speed_buildings_factor = VNS_dm_build_spd
+}
+
+# === Vennsa Big 6+1 City State Modifiers ===
+
+VNS_city_kalon_superport = {
+	icon = "GFX_idea_maritime_industry"
+	state_production_speed_buildings_factor = 0.08
+	local_building_slots_factor = 0.12
+	state_production_speed_infrastructure_factor = 0.10
+}
+
+VNS_city_fairmont_rail = {
+	icon = "GFX_idea_trade"
+	state_production_speed_rail_way_factor = 0.20
+	state_resources_factor = 0.10
+	state_production_speed_buildings_factor = 0.06
+}
+
+VNS_city_new_providence_bio = {
+	icon = "GFX_idea_research_bonus"
+	state_production_speed_buildings_factor = 0.06
+	local_building_slots_factor = 0.08
+	state_production_speed_infrastructure_factor = 0.08
+}
+
+VNS_city_santa_clara_coops = {
+	icon = "GFX_idea_globalized_trade_economy"
+	state_resources_factor = 0.08
+	local_manpower = 0.08
+	state_production_speed_buildings_factor = 0.05
+}
+
+VNS_city_monterey_aerospace = {
+	icon = "GFX_idea_microchip_spirit"
+	state_production_speed_buildings_factor = 0.08
+	local_building_slots_factor = 0.10
+}
+
+VNS_city_yorktown_naval = {
+	icon = "GFX_idea_maritime_industry"
+	state_production_speed_infrastructure_factor = 0.10
+	local_building_slots_factor = 0.06
+	state_resources_factor = 0.05
+}
+
+VNS_city_veridia_jpc = {
+	icon = "GFX_idea_officer_advanced_training"
+	local_building_slots_factor = 0.08
+	state_production_speed_infrastructure_factor = 0.12
+	local_manpower = 0.05
+}

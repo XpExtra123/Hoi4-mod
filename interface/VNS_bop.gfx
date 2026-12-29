@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_bop_VNS_civic_republic"
+		texturefile = "gfx/interface/bop/bop_VNS_civic_republic.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_VNS_new_consortium"
+		texturefile = "gfx/interface/bop/bop_VNS_new_consortium.dds"
+	}
+}

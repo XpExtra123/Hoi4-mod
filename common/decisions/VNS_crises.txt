@@ -1,0 +1,130 @@
+VNS_crisis_category = {
+	# 1. Super-Typhoon Southwall Surge
+	VNS_crisis_typhoon_mission = {
+		icon = generic_construction
+		priority = 10
+		days_mission_timeout = 90
+		activation = { has_country_flag = vns_crisis_typhoon_active }
+		available = { NOT = { has_country_flag = vns_crisis_typhoon_active } }
+		is_good = no
+		timeout_effect = {
+			clr_country_flag = vns_crisis_typhoon_active
+			add_stability = -0.05
+			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_grid_stab = -0.02 }
+		}
+		complete_effect = {
+			add_stability = 0.03
+			add_to_variable = { VNS_dm_coastal_def = 0.03 }
+		}
+	}
+	VNS_resolve_typhoon_surge = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		visible = { has_country_flag = vns_crisis_typhoon_active }
+		cost = 40
+		complete_effect = {
+			clr_country_flag = vns_crisis_typhoon_active
+			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16593 } }
+			add_to_variable = { VNS_dm_repair = 0.03 }
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	# 2. 2008 Global Financial Contagion
+	VNS_crisis_gfc_mission = {
+		icon = generic_political_discourse
+		priority = 10
+		days_mission_timeout = 120
+		activation = { has_country_flag = vns_crisis_gfc_active }
+		available = { NOT = { has_country_flag = vns_crisis_gfc_active } }
+		is_good = no
+		timeout_effect = {
+			clr_country_flag = vns_crisis_gfc_active
+			add_stability = -0.06
+			set_temp_variable = { debt_change = 40 } modify_debt_effect = yes
+			add_to_variable = { VNS_dm_prod_growth = -0.02 }
+		}
+		complete_effect = {
+			add_stability = 0.03
+			add_to_variable = { VNS_dm_office_prod = 0.02 }
+		}
+	}
+	VNS_resolve_gfc_contagion = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { has_country_flag = vns_crisis_gfc_active }
+		cost = 55
+		complete_effect = {
+			clr_country_flag = vns_crisis_gfc_active
+			set_temp_variable = { treasury_change = -14 } modify_treasury_effect = yes
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.08 }
+			add_political_power = 25
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	# 3. 2015-2022 Parliamentary Coalition Crisis
+	VNS_crisis_coalition_mission = {
+		icon = generic_political_discourse
+		priority = 10
+		days_mission_timeout = 150
+		activation = { has_country_flag = vns_crisis_coalition_active }
+		available = { NOT = { has_country_flag = vns_crisis_coalition_active } }
+		is_good = no
+		timeout_effect = {
+			clr_country_flag = vns_crisis_coalition_active
+			add_stability = -0.07
+			add_political_power = -80
+		}
+		complete_effect = {
+			add_stability = 0.04
+			add_political_power = 40
+		}
+	}
+	VNS_resolve_coalition_crisis = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		visible = { has_country_flag = vns_crisis_coalition_active }
+		cost = 60
+		complete_effect = {
+			clr_country_flag = vns_crisis_coalition_active
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.10 }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 20 }
+	}
+
+	# 4. 2020 Pandemic Supply-Chain Crunch
+	VNS_crisis_covid_mission = {
+		icon = generic_research
+		priority = 10
+		days_mission_timeout = 120
+		activation = { has_country_flag = vns_crisis_covid_active }
+		available = { NOT = { has_country_flag = vns_crisis_covid_active } }
+		is_good = no
+		timeout_effect = {
+			clr_country_flag = vns_crisis_covid_active
+			add_stability = -0.06
+			set_temp_variable = { treasury_change = -15 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_civ_prod = -0.02 }
+		}
+		complete_effect = {
+			add_stability = 0.03
+			add_to_variable = { VNS_dm_trade_op = 0.04 }
+		}
+	}
+	VNS_resolve_covid_crunch = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		visible = { has_country_flag = vns_crisis_covid_active }
+		cost = 50
+		complete_effect = {
+			clr_country_flag = vns_crisis_covid_active
+			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_research = 0.02 }
+		}
+		ai_will_do = { factor = 20 }
+	}
+}

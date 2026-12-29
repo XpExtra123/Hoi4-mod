@@ -75,3 +75,27 @@ VNS_gspa_command = {
 	}
 	priority = 86
 }
+
+VNS_bop_category = {
+	icon = GFX_decision_category_vns_econ
+	picture = GFX_decision_cat_picture_vns_econ
+	allowed = { original_tag = VNS }
+	visible = { original_tag = VNS }
+	priority = 92
+}
+
+VNS_crisis_category = {
+	icon = GFX_decision_category_vns_crisis
+	picture = GFX_decision_cat_picture_vns_crisis
+	allowed = { original_tag = VNS }
+	visible = {
+		original_tag = VNS
+		OR = {
+			has_country_flag = vns_crisis_typhoon_active
+			has_country_flag = vns_crisis_gfc_active
+			has_country_flag = vns_crisis_coalition_active
+			has_country_flag = vns_crisis_covid_active
+		}
+	}
+	priority = 98
+}

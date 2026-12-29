@@ -1,0 +1,70 @@
+VNS_bop_category = {
+	VNS_bop_enforce_art38 = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 365
+		cost = 45
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.12 }
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_bop_icac_audit = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 60
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.18 }
+			add_political_power = 25
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_bop_public_utility_board = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 55
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = -0.15 }
+			add_to_variable = { VNS_dm_renew_mult = 0.02 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_bop_vsc_fasttrack = {
+		icon = generic_research
+		allowed = { original_tag = VNS }
+		days_re_enable = 365
+		cost = 45
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.12 }
+			set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_research = 0.01 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_bop_pmec_baseload_pact = {
+		icon = generic_construction
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 55
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.15 }
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+			add_to_variable = { VNS_dm_build_spd = 0.01 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+	VNS_bop_tech_visa_quota = {
+		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
+		days_re_enable = 540
+		cost = 50
+		complete_effect = {
+			add_power_balance_value = { id = VNS_consortium_bop value = 0.14 }
+			add_to_variable = { VNS_dm_office_prod = 0.01 }
+		}
+		ai_will_do = { factor = 2 }
+	}
+}

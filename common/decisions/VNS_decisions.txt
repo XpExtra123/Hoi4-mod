@@ -45,7 +45,7 @@ VNS_economic_decisions = {
 		ai_will_do = { factor = 1 }
 	}
 	VNS_econ_industrial_safety_act = {
-		icon = generic_industry
+		icon = generic_construction
 		allowed = { original_tag = VNS }
 		visible = { original_tag = VNS }
 		available = { check_variable = { treasury > 4 } }
@@ -358,7 +358,7 @@ VNS_defense_decisions = {
 	}
 	# === End Overseas Basing ===
 	VNS_def_southwall_sector_repair = {
-		icon = fort
+		icon = generic_construction
 		allowed = { original_tag = VNS }
 		visible = { owns_state = 1264 }
 		available = { check_variable = { treasury > 7 } }
@@ -493,7 +493,7 @@ VNS_defense_decisions = {
 # === 4. PACIFIC DIPLOMACY & GLOBAL FORUMS (9 decisions) ===
 VNS_diplomacy_decisions = {
 	VNS_dip_australia_uranium_contract = {
-		icon = generic_industry
+		icon = generic_construction
 		allowed = { original_tag = VNS }
 		visible = { country_exists = AST NOT = { has_war_with = AST } }
 		available = { check_variable = { treasury > 6 } }
@@ -573,7 +573,7 @@ VNS_diplomacy_decisions = {
 		ai_will_do = { factor = 1 }
 	}
 	VNS_dip_chip_diplomacy_kor_tai = {
-		icon = generic_industry
+		icon = generic_construction
 		allowed = { original_tag = VNS }
 		visible = { OR = { country_exists = KOR country_exists = TAI } }
 		available = { check_variable = { treasury > 4 } }
@@ -638,7 +638,7 @@ VNS_diplomacy_decisions = {
 # === 5. ENERGY GRID, SCIENCE & SEMICONDUCTORS (9 decisions) ===
 VNS_science_energy_decisions = {
 	VNS_sci_vsc_wafer_line = {
-		icon = generic_industry
+		icon = generic_construction
 		allowed = { original_tag = VNS }
 		visible = { owns_state = 1251 }
 		available = { check_variable = { treasury > 12 } }

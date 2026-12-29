@@ -83,6 +83,33 @@ capital = 1251 # Kalon City
 	add_opinion_modifier = { target = CHI modifier = large_commercial_relations } add_opinion_modifier = { target = CHI modifier = strategic_rivals }
 	CHI = { add_opinion_modifier = { target = VNS modifier = large_commercial_relations } add_opinion_modifier = { target = VNS modifier = strategic_rivals } }
 
+	# === v1.3.0 BoP & Dynamic Modifiers ===
+	set_power_balance = {
+		id = VNS_consortium_bop
+		left_side = VNS_bop_civic_side
+		right_side = VNS_bop_consortium_side
+		set_value = 0.05
+	}
+	set_variable = { VNS_dm_army_org = 0.02 }
+	set_variable = { VNS_dm_navy_org = 0.04 }
+	set_variable = { VNS_dm_air_eff = 0.03 }
+	set_variable = { VNS_dm_planning = 0.02 }
+	set_variable = { VNS_dm_mil_cost = 0.04 }
+	set_variable = { VNS_dm_prod_growth = 0.02 }
+	set_variable = { VNS_dm_office_prod = 0.03 }
+	set_variable = { VNS_dm_civ_prod = 0.02 }
+	set_variable = { VNS_dm_research = 0.02 }
+	set_variable = { VNS_dm_trade_op = 0.06 }
+	set_variable = { VNS_dm_influence = 0.04 }
+	set_variable = { VNS_dm_coastal_def = 0.10 }
+	set_variable = { VNS_dm_repair = 0.05 }
+	set_variable = { VNS_dm_renew_mult = 0.00 }
+	set_variable = { VNS_dm_grid_stab = 0.02 }
+	set_variable = { VNS_dm_build_spd = 0.02 }
+	add_dynamic_modifier = { modifier = VNS_armed_forces_dm }
+	add_dynamic_modifier = { modifier = VNS_pacific_economy_dm }
+	add_dynamic_modifier = { modifier = VNS_sovereign_grid_dm }
+	# === End v1.3.0 BoP & DMs ===
 	set_country_flag = antarctica_ccamlr_member
 	set_country_flag = english_speaking_flag
 	set_country_flag = asian_nation_flag

@@ -1695,3 +1695,606 @@ country_event = {
 		add_stability = 0.01
 	}
 }
+
+# === v1.3.0 Living World & Crises ===
+
+country_event = {
+	id = vns_events.57
+	title = vns_events.57.t
+	desc = vns_events.57.d
+	picture = GFX_amazon_rainforest_tropical_storm
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2005.8.1
+		date < 2006.1.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.57.a
+		ai_chance = { base = 85 }
+		set_country_flag = vns_crisis_typhoon_active
+		add_stability = -0.02
+	}
+	option = {
+		name = vns_events.57.b
+		ai_chance = { base = 15 }
+		set_country_flag = vns_crisis_typhoon_active
+		add_political_power = -15
+	}
+}
+
+country_event = {
+	id = vns_events.58
+	title = vns_events.58.t
+	desc = vns_events.58.d
+	picture = GFX_stock_market
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2001.3.1
+		date < 2001.11.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.58.a
+		ai_chance = { base = 70 }
+		set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
+		add_to_variable = { VNS_dm_office_prod = 0.01 }
+	}
+	option = {
+		name = vns_events.58.b
+		ai_chance = { base = 30 }
+		add_stability = -0.02
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.06 }
+	}
+}
+
+country_event = {
+	id = vns_events.59
+	title = vns_events.59.t
+	desc = vns_events.59.d
+	picture = GFX_sars_sex_virus
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2003.3.1
+		date < 2003.9.1
+	}
+	mean_time_to_happen = { days = 15 }
+	option = {
+		name = vns_events.59.a
+		ai_chance = { base = 80 }
+		set_temp_variable = { treasury_change = -4 } modify_treasury_effect = yes
+		add_stability = 0.02
+	}
+	option = {
+		name = vns_events.59.b
+		ai_chance = { base = 20 }
+		add_stability = -0.02
+		add_to_variable = { VNS_dm_trade_op = 0.02 }
+	}
+}
+
+country_event = {
+	id = vns_events.60
+	title = vns_events.60.t
+	desc = vns_events.60.d
+	picture = GFX_2012_protests
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2004.8.1
+		date < 2004.11.1
+	}
+	mean_time_to_happen = { days = 10 }
+	option = {
+		name = vns_events.60.a
+		ai_chance = { base = 65 }
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.10 }
+		add_stability = 0.03
+	}
+	option = {
+		name = vns_events.60.b
+		ai_chance = { base = 35 }
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.05 }
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = vns_events.61
+	title = vns_events.61.t
+	desc = vns_events.61.d
+	picture = GFX_banking_crisis
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2008.9.15
+		date < 2009.4.1
+	}
+	mean_time_to_happen = { days = 12 }
+	option = {
+		name = vns_events.61.a
+		ai_chance = { base = 85 }
+		set_country_flag = vns_crisis_gfc_active
+		add_stability = -0.03
+	}
+	option = {
+		name = vns_events.61.b
+		ai_chance = { base = 15 }
+		set_country_flag = vns_crisis_gfc_active
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.08 }
+	}
+}
+
+country_event = {
+	id = vns_events.62
+	title = vns_events.62.t
+	desc = vns_events.62.d
+	picture = GFX_carrier2
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2006.5.1
+		date < 2007.2.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.62.a
+		ai_chance = { base = 80 }
+		set_temp_variable = { treasury_change = -3 } modify_treasury_effect = yes
+		navy_experience = 15
+		add_war_support = 0.02
+	}
+	option = {
+		name = vns_events.62.b
+		ai_chance = { base = 20 }
+		add_political_power = 20
+	}
+}
+
+country_event = {
+	id = vns_events.63
+	title = vns_events.63.t
+	desc = vns_events.63.d
+	picture = GFX_Berlin_Bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2007.4.1
+		date < 2008.2.1
+	}
+	mean_time_to_happen = { days = 30 }
+	option = {
+		name = vns_events.63.a
+		ai_chance = { base = 55 }
+		set_temp_variable = { treasury_change = -7 } modify_treasury_effect = yes
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.08 }
+		add_stability = 0.03
+	}
+	option = {
+		name = vns_events.63.b
+		ai_chance = { base = 45 }
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.08 }
+		add_to_variable = { VNS_dm_build_spd = 0.02 }
+	}
+}
+
+country_event = {
+	id = vns_events.64
+	title = vns_events.64.t
+	desc = vns_events.64.d
+	picture = GFX_Dresdener_bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2010.5.1
+		date < 2011.2.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.64.a
+		ai_chance = { base = 75 }
+		add_stability = 0.02
+		add_to_variable = { VNS_dm_trade_op = 0.02 }
+	}
+	option = {
+		name = vns_events.64.b
+		ai_chance = { base = 25 }
+		set_temp_variable = { treasury_change = 5 } modify_treasury_effect = yes
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = vns_events.65
+	title = vns_events.65.t
+	desc = vns_events.65.d
+	picture = GFX_ship_sailing8
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2011.3.12
+		date < 2011.8.1
+	}
+	mean_time_to_happen = { days = 8 }
+	option = {
+		name = vns_events.65.a
+		ai_chance = { base = 90 }
+		set_temp_variable = { treasury_change = -5 } modify_treasury_effect = yes
+		if = { limit = { country_exists = JAP } JAP = { add_opinion_modifier = { target = VNS modifier = friendship } } }
+		if = { limit = { country_exists = NZL } NZL = { add_opinion_modifier = { target = VNS modifier = friendship } } }
+	}
+	option = {
+		name = vns_events.65.b
+		ai_chance = { base = 10 }
+		add_political_power = 15
+	}
+}
+
+country_event = {
+	id = vns_events.66
+	title = vns_events.66.t
+	desc = vns_events.66.d
+	picture = GFX_naval_base
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2013.6.1
+		date < 2014.2.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.66.a
+		ai_chance = { base = 75 }
+		add_stability = 0.02
+		add_political_power = -20
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.05 }
+	}
+	option = {
+		name = vns_events.66.b
+		ai_chance = { base = 25 }
+		add_to_variable = { VNS_dm_navy_org = 0.01 }
+		add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = vns_events.67
+	title = vns_events.67.t
+	desc = vns_events.67.d
+	picture = GFX_parliament_house_day_ast
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2015.11.1
+		date < 2016.6.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.67.a
+		ai_chance = { base = 80 }
+		set_country_flag = vns_crisis_coalition_active
+		add_stability = -0.03
+	}
+	option = {
+		name = vns_events.67.b
+		ai_chance = { base = 20 }
+		set_country_flag = vns_crisis_coalition_active
+		add_political_power = -35
+	}
+}
+
+country_event = {
+	id = vns_events.68
+	title = vns_events.68.t
+	desc = vns_events.68.d
+	picture = GFX_FRA_political_scandal
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2017.6.1
+		date < 2018.4.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.68.a
+		ai_chance = { base = 85 }
+		add_stability = 0.03
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.12 }
+		if = { limit = { country_exists = CHI } add_opinion_modifier = { target = CHI modifier = diplomatic_distance } }
+	}
+	option = {
+		name = vns_events.68.b
+		ai_chance = { base = 15 }
+		add_stability = -0.04
+		add_political_power = -40
+	}
+}
+
+country_event = {
+	id = vns_events.69
+	title = vns_events.69.t
+	desc = vns_events.69.d
+	picture = GFX_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2018.7.1
+		date < 2019.4.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.69.a
+		ai_chance = { base = 75 }
+		set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.10 }
+		add_to_variable = { VNS_dm_prod_growth = 0.02 }
+	}
+	option = {
+		name = vns_events.69.b
+		ai_chance = { base = 25 }
+		add_stability = 0.02
+		add_to_variable = { VNS_dm_trade_op = 0.03 }
+	}
+}
+
+country_event = {
+	id = vns_events.70
+	title = vns_events.70.t
+	desc = vns_events.70.d
+	picture = GFX_sars_sex_virus
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2020.3.1
+		date < 2020.9.1
+	}
+	mean_time_to_happen = { days = 10 }
+	option = {
+		name = vns_events.70.a
+		ai_chance = { base = 90 }
+		set_country_flag = vns_crisis_covid_active
+		add_stability = -0.03
+	}
+	option = {
+		name = vns_events.70.b
+		ai_chance = { base = 10 }
+		set_country_flag = vns_crisis_covid_active
+		add_political_power = -25
+	}
+}
+
+country_event = {
+	id = vns_events.71
+	title = vns_events.71.t
+	desc = vns_events.71.d
+	picture = GFX_aus_parliament
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2021.11.1
+		date < 2022.6.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.71.a
+		ai_chance = { base = 75 }
+		add_stability = 0.02
+		add_political_power = -30
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
+	}
+	option = {
+		name = vns_events.71.b
+		ai_chance = { base = 25 }
+		add_stability = -0.02
+		add_political_power = 20
+	}
+}
+
+country_event = {
+	id = vns_events.72
+	title = vns_events.72.t
+	desc = vns_events.72.d
+	picture = GFX_report_event_camera
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2014.9.1
+		date < 2015.4.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.72.a
+		ai_chance = { base = 85 }
+		add_stability = 0.02
+		add_to_variable = { VNS_dm_influence = 0.03 }
+		add_political_power = 25
+	}
+	option = {
+		name = vns_events.72.b
+		ai_chance = { base = 15 }
+		set_temp_variable = { treasury_change = 5 } modify_treasury_effect = yes
+	}
+}
+
+country_event = {
+	id = vns_events.73
+	title = vns_events.73.t
+	desc = vns_events.73.d
+	picture = GFX_aus_oil_drilling
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2014.11.1
+		date < 2015.6.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.73.a
+		ai_chance = { base = 80 }
+		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+		add_to_variable = { VNS_dm_civ_prod = 0.01 }
+	}
+	option = {
+		name = vns_events.73.b
+		ai_chance = { base = 20 }
+		add_to_variable = { VNS_dm_renew_mult = 0.02 }
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = vns_events.74
+	title = vns_events.74.t
+	desc = vns_events.74.d
+	picture = GFX_stock_market
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2015.5.1
+		date < 2015.11.1
+	}
+	mean_time_to_happen = { days = 15 }
+	option = {
+		name = vns_events.74.a
+		ai_chance = { base = 85 }
+		add_political_power = 35
+		add_to_variable = { VNS_dm_office_prod = 0.02 }
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.05 }
+	}
+	option = {
+		name = vns_events.74.b
+		ai_chance = { base = 15 }
+		add_stability = 0.02
+		add_political_power = 20
+	}
+}
+
+country_event = {
+	id = vns_events.75
+	title = vns_events.75.t
+	desc = vns_events.75.d
+	picture = GFX_Berlin_Bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2019.5.1
+		date < 2020.1.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.75.a
+		ai_chance = { base = 60 }
+		add_stability = 0.02
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
+		add_to_variable = { VNS_dm_prod_growth = 0.01 }
+	}
+	option = {
+		name = vns_events.75.b
+		ai_chance = { base = 40 }
+		set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
+		add_stability = -0.02
+	}
+}
+
+country_event = {
+	id = vns_events.76
+	title = vns_events.76.t
+	desc = vns_events.76.d
+	picture = GFX_UN_gen_assembly
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2022.10.1
+		date < 2023.4.1
+	}
+	mean_time_to_happen = { days = 15 }
+	option = {
+		name = vns_events.76.a
+		ai_chance = { base = 90 }
+		add_to_variable = { VNS_dm_research = 0.02 }
+		add_political_power = 30
+	}
+	option = {
+		name = vns_events.76.b
+		ai_chance = { base = 10 }
+		add_stability = 0.02
+		add_to_variable = { VNS_dm_influence = 0.02 }
+	}
+}
+
+country_event = {
+	id = vns_events.77
+	title = vns_events.77.t
+	desc = vns_events.77.d
+	picture = GFX_CAN_cptpp_trade_agreement
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2023.7.1
+		date < 2024.3.1
+	}
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = vns_events.77.a
+		ai_chance = { base = 90 }
+		add_stability = 0.03
+		add_to_variable = { VNS_dm_influence = 0.03 }
+	}
+	option = {
+		name = vns_events.77.b
+		ai_chance = { base = 10 }
+		add_political_power = 30
+	}
+}
+
+country_event = {
+	id = vns_events.78
+	title = vns_events.78.t
+	desc = vns_events.78.d
+	picture = GFX_Dresdener_bank
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		original_tag = VNS
+		date > 2016.4.1
+		date < 2016.12.1
+	}
+	mean_time_to_happen = { days = 25 }
+	option = {
+		name = vns_events.78.a
+		ai_chance = { base = 75 }
+		add_stability = 0.03
+		add_power_balance_value = { id = VNS_consortium_bop value = -0.08 }
+		set_temp_variable = { treasury_change = 4 } modify_treasury_effect = yes
+	}
+	option = {
+		name = vns_events.78.b
+		ai_chance = { base = 25 }
+		add_power_balance_value = { id = VNS_consortium_bop value = 0.08 }
+		set_temp_variable = { treasury_change = 7 } modify_treasury_effect = yes
+	}
+}

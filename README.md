@@ -1,12 +1,17 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.2.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.3.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.2.0`)
+## Highlights (`v1.3.0`)
+- **Flagship Mechanics (`v1.3.0`):**
+  - **Balance of Power:** *Civic Republic vs. The New Consortium (VSC & PMEC)* with custom `95x71` emblems and `6` interactive BoP decisions.
+  - **Evolving Dynamic Modifiers:** `The Vennsan Armed Forces`, `The Pacific Maritime Economy`, and `Southwall and Sovereign Grid`, dynamically upgraded across `50` flagship focuses (`73` modifier increments and `14` BoP shifts).
+  - **Big 6+1 City State Modifiers:** Unique Day-1 state modifiers on Kalon, Fairmont (Lehigh), New Providence (Fosse), Santa Clara (Los Laureles), Monterey (Blackstone), Yorktown (South Cape), and Port Veridia / JPC (Nelson).
+  - **Timed Crisis Missions & Living-World Events:** `4` ticking crisis missions (`Super-Typhoon Southwall Surge`, `2008 Global Financial Contagion`, `2015-2022 Parliamentary Coalition Crisis`, `2020 Pandemic Supply-Chain Crunch`), `7` bespoke opinion modifiers (`VS Alexandria`, `INTERFET`, `Battle of Elysia`, `KF-21/KSS-III`, `French Naval Pact`, `RAMSI`, `Open-Door Heritage`), and `79` total country events (`vns_events.0..78`).
 - **Map & Geography:** 16 Vennsan states (`1251..1266`) including Harper Island, 95 land provinces, 3 rivers, Strategic Region 223, 6 high-speed rail lines, 7 supply nodes, `landmark_tenku`, and the 27-segment Southwall static coastal defense line.
 - **Economy, Tech & OOB:** Balanced 2000 starting economy, 293-tech tree (`0` orphans), 43-ship starting naval OOB, BBA/non-BBA/NSB/non-NSB air and ground OOBs, 12 MIO defense companies, 18 characters, and exact MD equipment/air/naval sprites (`CDG` `Pacifica`, `Suffren`-inspired `Kalon`, `KSS-III` `Sovereign`, `KF-21` / `F-21`).
 - **Focus Tree:** 305 focuses (`305` unique icons, `58` custom Vennsa-badged `100x88` DDS icons, strict `|dx| >= 2` spacing) covering 2000 to 2030 election cycles for `NAP`, `SDL`, and `DUP`, plus 5 multi-stage starting debuff ladders.

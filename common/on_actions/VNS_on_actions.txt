@@ -22,6 +22,29 @@ on_actions = {
 						set_country_flag = vns_startup_briefing_fired
 						country_event = { id = vns_events.0 days = 1 }
 					}
+					# === v1.3.0 City State Modifiers & Custom Opinions ===
+					1251 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_kalon_superport } } } add_dynamic_modifier = { modifier = VNS_city_kalon_superport } } }
+					1262 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_fairmont_rail } } } add_dynamic_modifier = { modifier = VNS_city_fairmont_rail } } }
+					1254 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_new_providence_bio } } } add_dynamic_modifier = { modifier = VNS_city_new_providence_bio } } }
+					1261 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_santa_clara_coops } } } add_dynamic_modifier = { modifier = VNS_city_santa_clara_coops } } }
+					1263 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_monterey_aerospace } } } add_dynamic_modifier = { modifier = VNS_city_monterey_aerospace } } }
+					1264 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_yorktown_naval } } } add_dynamic_modifier = { modifier = VNS_city_yorktown_naval } } }
+					1266 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_veridia_jpc } } } add_dynamic_modifier = { modifier = VNS_city_veridia_jpc } } }
+					if = { limit = { country_exists = SOV } add_opinion_modifier = { target = SOV modifier = VNS_alexandria_scar } }
+					if = { limit = { country_exists = USA } add_opinion_modifier = { target = USA modifier = VNS_battle_of_elysia } USA = { add_opinion_modifier = { target = VNS modifier = VNS_battle_of_elysia } } }
+					if = { limit = { country_exists = FRA } add_opinion_modifier = { target = FRA modifier = VNS_french_naval_pact } FRA = { add_opinion_modifier = { target = VNS modifier = VNS_french_naval_pact } } }
+					if = { limit = { country_exists = KOR } add_opinion_modifier = { target = KOR modifier = VNS_korean_codev } KOR = { add_opinion_modifier = { target = VNS modifier = VNS_korean_codev } } }
+					every_country = {
+						limit = { OR = { tag = TIM tag = AST tag = NZL } }
+						add_opinion_modifier = { target = VNS modifier = VNS_interfet_brotherhood }
+						VNS = { add_opinion_modifier = { target = PREV modifier = VNS_interfet_brotherhood } }
+					}
+					every_country = {
+						limit = { OR = { tag = MEX tag = PHI tag = CAN tag = ENG tag = IRE } }
+						add_opinion_modifier = { target = VNS modifier = VNS_open_door_heritage }
+						VNS = { add_opinion_modifier = { target = PREV modifier = VNS_open_door_heritage } }
+					}
+					# === End v1.3.0 Cities & Opinions ===
 					# === Vennsa Pacific Soft-Power Influence Web ===
 					if = { limit = { country_exists = TIM } TIM = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 18 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = PHI } PHI = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 16 } recalculate_influence = yes } } }
