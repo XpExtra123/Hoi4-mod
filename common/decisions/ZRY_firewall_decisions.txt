@@ -30,46 +30,43 @@ ZRY_firewall_category = {
 		icon = decision_generic_political_discourse
 		allowed = { original_tag = ZRY }
 		visible = { original_tag = ZRY }
-		available = { NOT = { has_country_flag = zry_sanctuary_cd } }
-		cost = 30
-		fire_only_once = no
+		available = { has_war = no }
+		cost = 35
+		days_re_enable = 365
 		complete_effect = {
-			set_country_flag = { flag = zry_sanctuary_cd days = 240 value = 1 }
-			set_temp_variable = { treasury_change = 14 } modify_treasury_effect = yes
-			add_political_power = 20
+			set_temp_variable = { treasury_change = 3 } modify_treasury_effect = yes
+			add_political_power = 15
 			custom_effect_tooltip = ZRY_tt_clear_trade_3
-			hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.03 } }
+			hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.02 } }
 		}
-		ai_will_do = { base = 10 }
+		ai_will_do = { base = 8 }
 	}
 
 	ZRY_dec_expand_tier2_clearing = {
 		icon = decision_generic_economy
 		allowed = { original_tag = ZRY }
 		visible = { original_tag = ZRY }
-		available = { NOT = { has_country_flag = zry_tier2_cd } }
-		cost = 40
-		fire_only_once = no
+		available = { check_variable = { ZRY_ofac_pressure < 80 } }
+		cost = 50
+		days_re_enable = 365
 		complete_effect = {
-			set_country_flag = { flag = zry_tier2_cd days = 240 value = 1 }
-			set_temp_variable = { treasury_change = 28 } modify_treasury_effect = yes
+			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
 			add_to_variable = { ZRY_ofac_pressure = 22 }
 			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
 			custom_effect_tooltip = ZRY_tt_ofac_up_22
-			hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.02 } }
+			hidden_effect = { add_to_variable = { ZRY_dm_office_prod = 0.01 } }
 		}
-		ai_will_do = { base = 7 }
+		ai_will_do = { base = 6 }
 	}
 
 	ZRY_dec_procedural_hygiene = {
 		icon = decision_generic_naval
 		allowed = { original_tag = ZRY }
 		visible = { original_tag = ZRY }
-		available = { NOT = { has_country_flag = zry_hygiene_cd } }
-		cost = 35
-		fire_only_once = no
+		available = { check_variable = { ZRY_ofac_pressure > 10 } }
+		cost = 40
+		days_re_enable = 240
 		complete_effect = {
-			set_country_flag = { flag = zry_hygiene_cd days = 180 value = 1 }
 			add_to_variable = { ZRY_ofac_pressure = -22 }
 			clamp_variable = { var = ZRY_ofac_pressure min = 0 max = 100 }
 			custom_effect_tooltip = ZRY_tt_ofac_down_22
@@ -99,12 +96,13 @@ ZRY_firewall_category = {
 	ZRY_dec_vennsa_clearing_corridor = {
 		icon = decision_generic_economy
 		allowed = { original_tag = ZRY }
-		visible = { country_exists = VNS }
+		visible = { country_exists = VNS NOT = { has_global_flag = vns_zry_corridor_signed } }
 		available = { NOT = { has_war_with = VNS } check_variable = { treasury > 7.9 } }
-		cost = 40
+		cost = 45
 		fire_only_once = yes
 		days_remove = 60
 		remove_effect = {
+			set_global_flag = vns_zry_corridor_signed
 			set_temp_variable = { treasury_change = -8 } modify_treasury_effect = yes
 			custom_effect_tooltip = ZRY_tt_clear_trade_4
 			hidden_effect = { add_to_variable = { ZRY_dm_trade_op = 0.04 } add_to_variable = { ZRY_dm_office_prod = 0.03 } }

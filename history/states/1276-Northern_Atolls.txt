@@ -4,6 +4,10 @@ state = {
 	manpower = 700000
 	state_category = state_02
 
+	resources = {
+		oil = 10
+	}
+
 	history = {
 		owner = ZRY
 		victory_points = { 16679 3 }

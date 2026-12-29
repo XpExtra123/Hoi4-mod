@@ -4,7 +4,8 @@ state = {
 	manpower = 1800000
 	state_category = state_06
 	resources = {
-		aluminium = 6
+		aluminium = 3
+		microchips = 3
 	}
 
 	history = {
@@ -22,6 +23,11 @@ state = {
 			renewable_energy_infra = 2
 			16651 = {
 				naval_base = 5
+			}
+			16654 = {
+				landmark_shuttle = {
+					level = 1
+				}
 			}
 		}
 		add_core_of = ZRY

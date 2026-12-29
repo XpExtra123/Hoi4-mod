@@ -80,7 +80,7 @@ capital = 1267
 		health_05
 		social_03
 		bureau_03
-		police_03
+		police_04
 		volunteer_army
 		volunteer_women
 		intervention_limited_interventionism

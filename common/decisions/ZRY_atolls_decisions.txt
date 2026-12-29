@@ -19,7 +19,7 @@ ZRY_atolls_category = {
 		days_mission_timeout = 90
 		complete_effect = {
 			add_stability = 0.04
-			navy_experience = 20
+			navy_experience = 15
 			set_country_flag = { flag = zry_atolls_grace days = 365 value = 1 }
 		}
 		timeout_effect = {
@@ -36,9 +36,9 @@ ZRY_atolls_category = {
 		allowed = { original_tag = ZRY }
 		visible = { 1276 = { is_owned_and_controlled_by = ZRY } }
 		available = { check_variable = { treasury > 9.9 } }
-		cost = 40
+		cost = 45
 		fire_only_once = yes
-		days_remove = 75
+		days_remove = 90
 		remove_effect = {
 			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
 			1276 = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
@@ -55,9 +55,9 @@ ZRY_atolls_category = {
 		allowed = { original_tag = ZRY }
 		visible = { 1276 = { is_owned_and_controlled_by = ZRY } }
 		available = { check_variable = { treasury > 11.9 } }
-		cost = 45
+		cost = 50
 		fire_only_once = yes
-		days_remove = 90
+		days_remove = 120
 		remove_effect = {
 			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
 			1276 = {
@@ -67,7 +67,7 @@ ZRY_atolls_category = {
 			add_to_variable = { ZRY_atolls_tension = 18 }
 			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
 			custom_effect_tooltip = ZRY_tt_atolls_up_18
-			navy_experience = 15
+			navy_experience = 12
 		}
 		ai_will_do = { base = 9 }
 	}
@@ -76,12 +76,11 @@ ZRY_atolls_category = {
 		icon = decision_generic_naval
 		allowed = { original_tag = ZRY }
 		visible = { country_exists = RAJ }
-		available = { NOT = { has_country_flag = zry_fonop_cd } }
-		cost = 30
-		fire_only_once = no
+		available = { has_war = no }
+		cost = 35
+		days_re_enable = 240
 		complete_effect = {
-			set_country_flag = { flag = zry_fonop_cd days = 180 value = 1 }
-			navy_experience = 20
+			navy_experience = 12
 			add_war_support = 0.02
 			add_to_variable = { ZRY_atolls_tension = 12 }
 			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
@@ -94,15 +93,14 @@ ZRY_atolls_category = {
 		icon = decision_generic_economy
 		allowed = { original_tag = ZRY }
 		visible = { country_exists = RAJ NOT = { has_war_with = RAJ } }
-		available = { NOT = { has_country_flag = zry_raj_detente_cd } }
-		cost = 35
-		fire_only_once = no
+		available = { check_variable = { ZRY_atolls_tension > 10 } }
+		cost = 40
+		days_re_enable = 300
 		complete_effect = {
-			set_country_flag = { flag = zry_raj_detente_cd days = 200 value = 1 }
 			add_to_variable = { ZRY_atolls_tension = -18 }
 			clamp_variable = { var = ZRY_atolls_tension min = 0 max = 100 }
 			custom_effect_tooltip = ZRY_tt_atolls_down_18
-			set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
+			set_temp_variable = { treasury_change = 4 } modify_treasury_effect = yes
 			RAJ = { add_opinion_modifier = { target = ZRY modifier = ZRY_indian_commercial_corridor } }
 		}
 		ai_will_do = { base = 12 }

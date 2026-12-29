@@ -4,8 +4,8 @@ state = {
 	manpower = 7200000
 	state_category = state_09
 	resources = {
-		steel = 6
-		rubber = 2
+		steel = 4
+		microchips = 3
 	}
 
 	history = {

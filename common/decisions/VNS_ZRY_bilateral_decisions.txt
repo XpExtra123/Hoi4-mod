@@ -4,8 +4,13 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_economy
 		fire_only_once = yes
 		cost = 50
-		available = {
+		visible = {
 			NOT = { has_global_flag = vns_zry_corridor_signed }
+		}
+		available = {
+			has_war = no
+			NOT = { has_war_with = VNS }
+			NOT = { has_war_with = ZRY }
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_corridor_signed
@@ -22,14 +27,20 @@ VNS_ZRY_bilateral_category = {
 
 	VNS_ZRY_dec_coral_trident = {
 		icon = generic_naval
-		days_re_enable = 365
-		cost = 40
+		days_remove = 30
+		days_re_enable = 540
+		cost = 45
 		available = {
 			has_war = no
+			check_variable = { treasury > 3.9 }
 		}
 		complete_effect = {
-			navy_experience = 20
-			air_experience = 10
+			set_temp_variable = { treasury_change = -4 }
+			modify_treasury_effect = yes
+		}
+		remove_effect = {
+			navy_experience = 12
+			air_experience = 6
 			if = {
 				limit = { original_tag = ZRY }
 				VNS = { country_event = { id = vns_zry.2 days = 2 } }
@@ -45,8 +56,11 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_political_discourse
 		fire_only_once = yes
 		cost = 45
-		available = {
+		visible = {
 			NOT = { has_global_flag = vns_zry_admiralty_signed }
+		}
+		available = {
+			has_war = no
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_admiralty_signed
@@ -63,12 +77,39 @@ VNS_ZRY_bilateral_category = {
 
 	VNS_ZRY_dec_equatorial_launch = {
 		icon = generic_research
-		days_re_enable = 365
-		cost = 35
+		days_remove = 60
+		days_re_enable = 540
+		cost = 40
+		visible = {
+			1271 = { is_owned_and_controlled_by = ZRY }
+		}
 		available = {
 			has_war = no
+			check_variable = { treasury > 4.9 }
 		}
 		complete_effect = {
+			set_temp_variable = { treasury_change = -5 }
+			modify_treasury_effect = yes
+			hidden_effect = {
+				1271 = {
+					if = {
+						limit = { landmark_shuttle > 0 }
+						remove_building = { type = landmark_shuttle level = 1 province = 16654 }
+					}
+					add_building_construction = { type = landmark_shuttle_launch level = 1 instant_build = yes province = 16654 }
+				}
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				1271 = {
+					if = {
+						limit = { landmark_shuttle_launch > 0 }
+						remove_building = { type = landmark_shuttle_launch level = 1 province = 16654 }
+					}
+					add_building_construction = { type = landmark_shuttle level = 1 instant_build = yes province = 16654 }
+				}
+			}
 			if = {
 				limit = { original_tag = ZRY }
 				VNS = { country_event = { id = vns_zry.4 days = 2 } }
@@ -84,9 +125,12 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_political_discourse
 		fire_only_once = yes
 		cost = 60
-		available = {
-			date > 2002.1.1
+		visible = {
+			gspa_exists = yes
 			NOT = { has_global_flag = vns_zry_gspa_resolved }
+		}
+		available = {
+			has_war = no
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_gspa_resolved
@@ -99,8 +143,11 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_economy
 		fire_only_once = yes
 		cost = 50
-		available = {
+		visible = {
 			NOT = { has_global_flag = vns_zry_swap_signed }
+		}
+		available = {
+			has_war = no
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_swap_signed
@@ -119,8 +166,12 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_construction
 		fire_only_once = yes
 		cost = 45
-		available = {
+		visible = {
+			1272 = { is_owned_and_controlled_by = ZRY }
 			NOT = { has_global_flag = vns_zry_vaults_signed }
+		}
+		available = {
+			has_war = no
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_vaults_signed
@@ -139,8 +190,11 @@ VNS_ZRY_bilateral_category = {
 		icon = generic_naval
 		fire_only_once = yes
 		cost = 45
-		available = {
+		visible = {
 			NOT = { has_global_flag = vns_zry_cryo_forum_done }
+		}
+		available = {
+			has_war = no
 		}
 		complete_effect = {
 			set_global_flag = vns_zry_cryo_forum_done

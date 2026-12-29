@@ -5,9 +5,8 @@ state = {
 	state_category = state_09
 	resources = {
 		steel = 14
-		aluminium = 6
-		composites = 5
-		tungsten = 2
+		aluminium = 4
+		composites = 4
 	}
 
 	history = {

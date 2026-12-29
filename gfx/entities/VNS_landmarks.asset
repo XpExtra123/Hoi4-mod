@@ -32,15 +32,6 @@ entity = {
 	scale = 0.16
 }
 
-# Lady Vennsa Harbor Monument (Kalon Bay coastal headland, scaled clearly visible)
-entity = {
-	name = "vns_lady_vennsa_entity"
-	pdxmesh = "landmark_statue_of_liberty_mesh"
-	default_state = "idle"
-	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 looping = no }
-	scale = 0.16
-}
-
 # Joint Point Command (JPC) Naval HQ on Harper Island (native MD dark-textured naval HQ)
 entity = {
 	name = "vns_jpc_hq_entity"
