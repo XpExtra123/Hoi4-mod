@@ -48,6 +48,8 @@ capital = 1267
 
 	set_power_balance = {
 		id = ZRY_hybrid_bop
+		left_side = ZRY_bop_heartland_labor
+		right_side = ZRY_bop_maritime_commercial
 		set_value = 0.12
 	}
 

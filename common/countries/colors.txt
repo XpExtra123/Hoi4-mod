@@ -1476,6 +1476,6 @@ VNS = {
 }
 
 ZRY = {
-	color = rgb { 18 86 112 }
+	color = rgb { 28 138 106 }
 	color_ui = rgb { 226 184 62 }
 }
