@@ -3,11 +3,11 @@ air_wings = {
 		MR_Fighter2 = { owner = "ZRY" amount = 36 }
 		Strike_fighter2 = { owner = "ZRY" amount = 24 }
 		CV_MR_Fighter2 = { owner = "ZRY" amount = 18 }
-		nav_plane2 = { owner = "ZRY" amount = 12 }
+		naval_plane2 = { owner = "ZRY" amount = 12 }
 	}
 	1267 = {
 		AS_Fighter2 = { owner = "ZRY" amount = 24 }
-		awacs_plane2 = { owner = "ZRY" amount = 4 }
+		awacs_equipment_1 = { owner = "ZRY" amount = 4 }
 		transport_plane2 = { owner = "ZRY" amount = 14 }
 	}
 	1274 = {
@@ -15,7 +15,7 @@ air_wings = {
 	}
 	1276 = {
 		AS_Fighter2 = { owner = "ZRY" amount = 12 }
-		nav_plane2 = { owner = "ZRY" amount = 6 }
+		naval_plane2 = { owner = "ZRY" amount = 6 }
 	}
 }
 instant_effect = {

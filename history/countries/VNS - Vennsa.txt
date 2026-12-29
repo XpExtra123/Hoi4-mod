@@ -347,10 +347,12 @@ set_variable = { VNS_bar_pdf = 5 }
 			diesel_engine_tech = 1
 			diesel_engine_tech_2 = 1
 			diesel_engine_tech_3 = 1
+			diesel_engine_tech_4 = 1
 			mbt_tech_2 = 1
 			medium_gun_tech = 1
 			medium_gun_tech_2 = 1
 			nera_armor_tech_1 = 1
+			nera_armor_tech_2 = 1
 			nsb_AA_autocannon_2 = 1
 			nsb_AA_autocannon_3 = 1
 			nsb_AA_upgrade_1 = 1
