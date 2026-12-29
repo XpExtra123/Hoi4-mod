@@ -2,6 +2,9 @@ capital = 1267
 2000.1.1 = {
 	set_country_flag = dynamic_flag
 	set_country_flag = dynamic_rebel_flag
+	set_country_flag = un_member_flag
+	set_country_flag = english_speaking_flag
+	set_country_flag = asian_nation_flag
 	set_variable = { gdp_per_capita = 37.675 }
 	set_variable = { currency_strength = 1.08 }
 	set_variable = { overall_productivity = 860 }
@@ -59,9 +62,14 @@ capital = 1267
 
 	add_ideas = {
 		pluralist
-		fast_growth
+		stable_growth
 		corruption_level_02
 		wto_member
+		un_aid_esco_member
+		un_aid_ido_member
+		un_aid_cdf_member
+		zarayan_dinar
+		no_currency_backing
 		nuclear_energy
 		partially_nationalized_healthcare
 		balanced_protections
@@ -70,12 +78,14 @@ capital = 1267
 		defence_04
 		edu_05
 		health_05
-		social_04
+		social_03
 		bureau_03
 		police_03
 		volunteer_army
 		volunteer_women
 		intervention_limited_interventionism
+		officer_international_education
+		regulated_immigration
 		semi_consumption_economy
 		small_medium_business_owners
 		international_bankers
@@ -91,14 +101,21 @@ capital = 1267
 		ZRY_shipyard_boom_bust
 		ZRY_damage_control_tradeoff
 		ZRY_grocery_vat_friction
+		ZRY_org_g20_oecd
+		ZRY_org_imo_iora_isa
+		ZRY_org_iaea_wassenaar_five_eyes
 	}
+	add_to_array = { global.un_aid_esco_contributor = THIS }
+	add_to_array = { global.un_aid_ido_contributor = THIS }
+	add_to_array = { global.un_aid_cdf_contributor = THIS }
 
 	# 2000 Snapshot Finances: $1.620T GDP, $420B gross debt (net creditor via $650B ZSFF), 17% CIT
+	# Active foreign-equity int_investments = $180B (scaled for MD balance; full $650B ZSFF tracked in ZSFF GUI)
 	set_variable = { var = debt value = 420 }
 	set_variable = { var = treasury value = 180 }
 	set_variable = { var = corporate_tax_rate value = 17 }
 	set_variable = { var = population_tax_rate value = 24 }
-	set_variable = { var = int_investments value = 650 }
+	set_variable = { var = int_investments value = 180 }
 
 	# Starting Tech Tree (verified 2000 Tier-1 Maritime/Aerospace/Nuclear baseline)
 	set_technology = {
@@ -513,6 +530,26 @@ capital = 1267
 			icon = "gfx/interface/technologies/ENG/AIR/Typhoon-T1.dds"
 		}
 		create_equipment_variant = {
+			name = "Phantom FG.2Z"
+			type = cv_medium_plane_airframe_1
+			parent_version = 0
+			modules = {
+				fixed_main_weapon_slot = weap_a2a_hardpoint_2
+				fixed_gun_slot = weap_multi_gun_2
+				engine_type_slot = engine_jet_double_2
+				avionics_type_slot = avionics_manned_2
+				wingform_type_slot = wing_swept
+				special_slot_type_1 = spec_countermeasures_2
+				special_slot_type_2 = spec_tgp_1
+				fixed_auxiliary_weapon_slot_1 = weap_mp_light_hardpoint_2
+			}
+			upgrades = {
+				plane_bba_radar_upgrade = 2
+				plane_bba_engine_upgrade = 1
+			}
+			icon = "gfx/interface/technologies/ENG/AIR/F-4FG1.dds"
+		}
+		create_equipment_variant = {
 			name = "Monsoon Prototype"
 			type = cv_medium_plane_airframe_2
 			parent_version = 0
@@ -610,6 +647,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Al-Fateh Class (Mod CVA-01)"
 			type = carrier_hull_2
+			name_group = ZRY_CV_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/CV2.dds"
 			modules = {
@@ -634,6 +672,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Zaraya Class (CV-1)"
 			type = carrier_hull_3
+			name_group = ZRY_CV_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/FRA/NAV/CV2_Charles_de_Gaulle.dds"
 			modules = {
@@ -658,6 +697,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Samudra Class"
 			type = helicopter_operator_hull_2
+			name_group = ZRY_LHA_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Albion.dds"
 			modules = {
@@ -678,6 +718,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Samiya Class"
 			type = destroyer_hull_3
+			name_group = ZRY_DD_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Type45M.dds"
 			modules = {
@@ -699,6 +740,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Narrows Class"
 			type = destroyer_hull_2
+			name_group = ZRY_DD_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Type42B1.dds"
 			modules = {
@@ -720,6 +762,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Gondwana Class"
 			type = frigate_hull_3
+			name_group = ZRY_FF_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Type23B2.dds"
 			modules = {
@@ -739,6 +782,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Monsoon-II Class"
 			type = corvette_hull_3
+			name_group = ZRY_CORV_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/BungTomo.dds"
 			modules = {
@@ -756,6 +800,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Coral Class"
 			type = corvette_hull_2
+			name_group = ZRY_CORV_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Sandown.dds"
 			modules = {
@@ -773,6 +818,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Atoll Class"
 			type = corvette_hull_2
+			name_group = ZRY_CORV_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/ENG/NAV/Peacock.dds"
 			modules = {
@@ -790,6 +836,7 @@ capital = 1267
 		create_equipment_variant = {
 			name = "Al-Bahr Class"
 			type = attack_submarine_hull_3
+			name_group = ZRY_SS_HISTORICAL
 			parent_version = 0
 			icon = "gfx/interface/technologies/GER/NAV/SS3.dds"
 			modules = {

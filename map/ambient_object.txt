@@ -11013,8 +11013,7 @@ type={
 	object={
 		name="zry_fleet_hq_entity"
 		position={
-			4048.000 10.700 499.000
-		}
+			4026.000 10.000 496.000}
 		rotation={
 			0.000 180.000 0.000
 		}

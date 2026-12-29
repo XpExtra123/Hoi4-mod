@@ -10,8 +10,8 @@ air_wings = {
 		start_experience_factor = 0.65
 	}
 	1270 = {
-		cv_medium_plane_airframe_2 = { owner = "ZRY" creator = "ZRY" amount = 18 version_name = "Monsoon Prototype" }
-		name = "No. 801 Naval Carrier Air Squadron 'Monsoon'"
+		cv_medium_plane_airframe_1 = { owner = "ZRY" creator = "ZRY" amount = 18 version_name = "Phantom FG.2Z" }
+		name = "No. 801 Naval Carrier Air Squadron 'Al-Fateh'"
 		start_experience_factor = 0.75
 	}
 	1270 = {
@@ -60,7 +60,7 @@ instant_effect = {
 		industrial_manufacturer = mio:ZRY_bae_systems_zaraya
 	}
 	add_equipment_production = {
-		equipment = { type = cv_medium_plane_airframe_2 creator = "ZRY" version_name = "Monsoon Prototype" }
+		equipment = { type = medium_plane_cas_airframe_1 creator = "ZRY" version_name = "Tornado GR.4Z" }
 		requested_factories = 2
 		progress = 0.30
 		efficiency = 60

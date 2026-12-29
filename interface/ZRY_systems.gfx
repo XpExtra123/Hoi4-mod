@@ -23,4 +23,6 @@ spriteTypes = {
 	spriteType = { name = "GFX_zry_banner_vns_bilateral" texturefile = "gfx/interface/decisions/zry_banner_vns_bilateral.dds" }
 	spriteType = { name = "GFX_zry_bop_labor"       texturefile = "gfx/interface/zry/zry_bop_labor.dds" }
 	spriteType = { name = "GFX_zry_bop_market"      texturefile = "gfx/interface/zry/zry_bop_market.dds" }
+	spriteType = { name = "GFX_idea_zarayan_dinar"  texturefile = "gfx/interface/ideas/laws/zarayan_dinar.dds" }
+	spriteType = { name = "GFX_idea_vennsan_dollar" texturefile = "gfx/interface/ideas/laws/vennsan_dollar.dds" }
 }

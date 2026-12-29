@@ -9,27 +9,27 @@ units = {
 			ship = { name = "RZS Samiya" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Bandar Kadir" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Al-Minar" definition = destroyer equipment = { destroyer_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Gondwana" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Noorganj" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Surmapur" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Surma" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Karnaphuli" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Chittapur" definition = frigate equipment = { frigate_3 = { amount = 1 owner = ZRY } } }
 			ship = { name = "RZS Samudra" definition = helicopter_operator equipment = { LHA_2 = { amount = 1 owner = ZRY } } }
 		}
 		task_force = {
 			name = "TF 102 Narrows & Atolls Escort Squadron"
 			location = 16634
-			ship = { name = "RZS Narrows" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Graben" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Monsoon" definition = corvette equipment = { corvette_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Sirocco" definition = corvette equipment = { corvette_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Atoll Sentinel" definition = corvette equipment = { corvette_2 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Al-Shamikh" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Bijoy" definition = destroyer equipment = { destroyer_2 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Saif" definition = corvette equipment = { corvette_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Khanda" definition = corvette equipment = { corvette_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Muhafiz" definition = corvette equipment = { corvette_2 = { amount = 1 owner = ZRY } } }
 		}
 		task_force = {
 			name = "TF 103 Submarine Flotilla"
 			location = 16644
 			ship = { name = "RZS Al-Bahr" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Leviathan" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Abyssal" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
-			ship = { name = "RZS Deep Graben" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Makara" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Hangor" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
+			ship = { name = "RZS Ghazi" definition = attack_submarine equipment = { diesel_attack_submarine_3 = { amount = 1 owner = ZRY } } }
 		}
 	}
 }

@@ -2,7 +2,7 @@ air_wings = {
 	1270 = {
 		MR_Fighter2 = { owner = "ZRY" amount = 36 }
 		Strike_fighter2 = { owner = "ZRY" amount = 24 }
-		CV_MR_Fighter2 = { owner = "ZRY" amount = 18 }
+		CV_MR_Fighter1 = { owner = "ZRY" amount = 18 }
 		naval_plane2 = { owner = "ZRY" amount = 12 }
 	}
 	1267 = {
@@ -26,7 +26,7 @@ instant_effect = {
 		efficiency = 60
 	}
 	add_equipment_production = {
-		equipment = { type = CV_MR_Fighter2 creator = "ZRY" }
+		equipment = { type = Strike_fighter2 creator = "ZRY" }
 		requested_factories = 2
 		progress = 0.25
 		efficiency = 50

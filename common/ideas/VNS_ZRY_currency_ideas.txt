@@ -1,0 +1,59 @@
+ideas = {
+	reserve_currency = {
+		law = yes
+		use_list_view = yes
+
+		zarayan_dinar = {
+			picture = zarayan_dinar
+			allowed = { original_tag = ZRY }
+			available = { original_tag = ZRY }
+			modifier = {
+				interest_rate_multiplier_modifier = -0.35
+				offices_productivity = 0.06
+				trade_opinion_factor = 0.12
+				inflation_cost_multiplier_modifier = -0.15
+				foreign_influence_defense_modifier = 0.05
+				industrial_capacity_factory = -0.04
+				consumer_goods_factor = 0.02
+			}
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: Adopted zarayan_dinar reserve"
+				hidden_effect = {
+					set_variable = { no_foreign_reserve = 0 }
+					calculate_reserve_roi_bonus = yes
+				}
+			}
+			cost = 50
+			removal_cost = -1
+			ai_will_do = {
+				base = 100
+			}
+		}
+
+		vennsan_dollar = {
+			picture = vennsan_dollar
+			allowed = { original_tag = VNS }
+			available = { original_tag = VNS }
+			modifier = {
+				trade_opinion_factor = 0.10
+				industrial_capacity_factory = 0.03
+				production_speed_buildings_factor = 0.04
+				return_on_investment_modifier = 0.01
+				inflation_cost_multiplier_modifier = 0.10
+				interest_rate_multiplier_modifier = 0.10
+			}
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: Adopted vennsan_dollar reserve"
+				hidden_effect = {
+					set_variable = { no_foreign_reserve = 0 }
+					calculate_reserve_roi_bonus = yes
+				}
+			}
+			cost = 50
+			removal_cost = -1
+			ai_will_do = {
+				base = 100
+			}
+		}
+	}
+}

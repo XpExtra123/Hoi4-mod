@@ -164,6 +164,7 @@ ideas = {
 			allowed = { always = no }
 			modifier = {
 				research_speed_factor = 0.05
+				production_speed_rocket_site_factor = 0.15
 				tax_gain_multiplier_modifier = 0.04
 				foreign_influence_modifier = 0.10
 			}
@@ -273,13 +274,41 @@ ideas = {
 			}
 		}
 
-		ZRY_equatorial_launch_hub = {
-			picture = research_bonus
-			allowed = { always = no }
+		# === v2.3.0 Zaraya International Organization Memberships ===
+		ZRY_org_g20_oecd = {
+			picture = globalized_trade_economy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
 			modifier = {
-				research_speed_factor = 0.04
-				production_speed_rocket_site_factor = 0.15
-				offices_productivity = 0.04
+				research_speed_factor = 0.02
+				trade_opinion_factor = 0.08
+				productivity_growth_modifier = 0.03
+				opinion_gain_monthly_factor = 0.08
+			}
+		}
+
+		ZRY_org_imo_iora_isa = {
+			picture = maritime_industry
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.10
+				convoy_escort_efficiency = 0.06
+				naval_detection = 0.04
+			}
+		}
+
+		ZRY_org_iaea_wassenaar_five_eyes = {
+			picture = nuclear_energy
+			allowed = { always = yes }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				nuclear_energy_gain = 1
+				decryption_factor = 0.05
+				intel_network_gain_factor = 0.05
 			}
 		}
 

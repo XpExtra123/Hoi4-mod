@@ -1,0 +1,93 @@
+##### Royal Zarayan Navy (RZN) Ship Name Lists #####
+
+### AIRCRAFT CARRIERS ###
+ZRY_CV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CARRIERS
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { carrier }
+	prefix = "RZS "
+	fallback_name = "Carrier CV-%d"
+	unique = {
+		"Al-Fateh" "Zaraya" "Al-Mu'izz" "Sultanate" "Samiya" "Bahr Al-Hind" "Darya-e-Noor" "Shams Al-Bahr" "Gondwana" "Samudra Sultan" "Al-Qahir" "Al-Mansoor"
+	}
+}
+
+### AMPHIBIOUS / HELICOPTER CARRIERS (LPD / LHA) ###
+ZRY_LHA_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_HELICOPTER_CARRIERS
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { helicopter_operator }
+	prefix = "RZS "
+	fallback_name = "LPD-%d"
+	unique = {
+		"Samudra" "Barakat" "Sagar" "Mausim" "Rahmat" "Meghna" "Suroor" "Aman" "Samriddhi" "Al-Bashaer" "Sahil" "Darya"
+	}
+}
+
+### CRUISERS & GUIDED-MISSILE DESTROYERS ###
+ZRY_DD_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_DESTROYERS
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { battle_cruiser cruiser stealth_destroyer destroyer screen_destroyer }
+	prefix = "RZS "
+	fallback_name = "DDG-%d"
+	unique = {
+		"Samiya" "Al-Minar" "Noorganj" "Bandar Kadir" "Al-Mansoor" "Al-Qasr"
+		"Al-Shamikh" "Al-Rasikh" "Bijoy" "Durjoy" "Prottoy" "Aparajeyo"
+		"Chittapur" "Surmapur" "Barisal" "Kadirpur" "Mirpur" "Qalat Bahr"
+		"Shahbaz" "Bishwajit" "Al-Najah" "Al-Mua'zzar" "Said bin Sultan" "Al-Said"
+		"Zulfiqar" "Shamsheer" "Alamgir" "Babur" "Khaibar" "Taimur"
+	}
+}
+
+### FRIGATES ###
+ZRY_FF_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_FRIGATE
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { stealth_frigate frigate heavy_frigate }
+	prefix = "RZS "
+	fallback_name = "FFG-%d"
+	unique = {
+		"Surma" "Karnaphuli" "Chittapur" "Barisal" "Zafar" "Rashid" "Kadirpur" "Mirpur"
+		"Sagarika" "Padma" "Al-Rahmani" "Qahir" "Al-Fajr" "Kharif"
+		"Teesta" "Jamuna" "Turag" "Shurjomukhi" "Lalon" "Chayabani"
+		"Al-Sharqiyah" "Al-Bushra" "Qahir Al-Amwaj" "Nizwa" "Sohar" "Salalah"
+		"Saif Al-Bahr" "Al-Noor" "Ruh Al-Bahr" "Mohona" "Agnishikha" "Shantinagar"
+	}
+}
+
+### CORVETTES, MCMVs & OFFSHORE PATROL VESSELS ###
+ZRY_CORV_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_CORVETTE
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { stealth_corvette corvette }
+	prefix = "RZS "
+	fallback_name = "Corvette P-%d"
+	unique = {
+		"Saif" "Khanda" "Tariq" "Nasir" "Kabir" "Harun"
+		"Sadaf" "Marjan" "Lu'lu" "Durr" "Nirmal" "Shanti"
+		"Muhafiz" "Rakshak" "Nigrani" "Prahari" "Al-Bashaer" "Al-Qahir" "Shabnam" "Shahin"
+		"Dhofar" "Musandam" "Khasab" "Sur" "Khadim" "Rashed" "Faisal" "Idris"
+		"Bishwa" "Nodi" "Kiran" "Sagar" "Surovi" "Prantik" "Anirban" "Durbar"
+	}
+}
+
+### ATTACK & NUCLEAR SUBMARINES ###
+ZRY_SS_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { ZRY }
+	type = ship
+	ship_types = { attack_submarine missile_submarine }
+	prefix = "RZS "
+	fallback_name = "Submarine S-%d"
+	unique = {
+		"Al-Bahr" "Makara" "Hangor" "Ghazi" "Shushuk" "Timi" "Al-Khafi" "Al-Saqr"
+		"Nabajatra" "Joyjatra" "Saad" "Khalid" "Hamza" "Hashmat" "Hurmat" "Mangro"
+		"Al-Ghawwas" "Al-Aswad" "Al-Nisr" "Al-Azraq" "Varuna" "Matsya" "Sagarmatha" "Al-Sirr"
+	}
+}
