@@ -26,7 +26,7 @@ ZRY_hybrid_bop_category = {
 			set_country_flag = { flag = zry_bop_house_cd days = 300 value = 1 }
 			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
 			add_power_balance_value = { id = ZRY_hybrid_bop value = -0.14 }
-			1267 = { add_extra_state_shared_building_slots = 1 }
+			1275 = { add_extra_state_shared_building_slots = 1 }
 			1268 = { add_extra_state_shared_building_slots = 1 }
 			add_stability = 0.03
 		}

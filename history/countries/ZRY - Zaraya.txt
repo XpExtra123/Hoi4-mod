@@ -1,10 +1,12 @@
-capital = 1267
+capital = 1275
 2000.1.1 = {
 	set_country_flag = dynamic_flag
 	set_country_flag = dynamic_rebel_flag
 	set_variable = { gdp_per_capita = 37.675 }
 	set_variable = { currency_strength = 0.85 }
 	set_variable = { var_reactor_material_stockpile = 20000 }
+	set_country_flag = enabled_nuclear_reactor_fuel_production
+	add_to_array = { global.enrichment_countries = THIS.id }
 
 	complete_special_project = sp:sp_aircraft_project
 	complete_special_project = sp:sp_composite_production
@@ -14,6 +16,7 @@ capital = 1267
 	complete_special_project = sp:sp_armoured_vehicle_project
 	complete_special_project = sp:sp_space_program
 	complete_special_project = sp:sp_missile_project
+	complete_special_project = sp:sp_nuclear_energy
 
 	# === Unique Zaraya Phase 2 Core System Variables ===
 	set_variable = { ZRY_zsff_value = 650 }
@@ -58,6 +61,7 @@ capital = 1267
 		fast_growth
 		corruption_level_02
 		wto_member
+		nuclear_energy
 		partially_nationalized_healthcare
 		balanced_protections
 		strong_regulations

@@ -1,5 +1,5 @@
 ZRY_zsff_category = {
-	icon = GFX_decision_category_generic_economy
+	icon = GFX_zry_cat_zsff
 	picture = GFX_zry_banner_zsff
 	priority = 95
 	scripted_gui = ZRY_zsff_dashboard_gui
@@ -8,7 +8,7 @@ ZRY_zsff_category = {
 }
 
 ZRY_firewall_category = {
-	icon = GFX_decision_category_generic_political_actions
+	icon = GFX_zry_cat_firewall
 	picture = GFX_zry_banner_firewall
 	priority = 88
 	allowed = { original_tag = ZRY }
@@ -16,7 +16,7 @@ ZRY_firewall_category = {
 }
 
 ZRY_atolls_category = {
-	icon = GFX_decision_category_military_operation
+	icon = GFX_zry_cat_atolls
 	picture = GFX_zry_banner_atolls
 	priority = 84
 	allowed = { original_tag = ZRY }
@@ -24,7 +24,7 @@ ZRY_atolls_category = {
 }
 
 ZRY_space_abyss_category = {
-	icon = GFX_decision_category_generic_research
+	icon = GFX_zry_cat_space
 	picture = GFX_zry_banner_space
 	priority = 80
 	allowed = { original_tag = ZRY }
@@ -32,7 +32,8 @@ ZRY_space_abyss_category = {
 }
 
 ZRY_hybrid_bop_category = {
-	icon = GFX_decision_category_power_struggle
+	icon = GFX_zry_cat_bop
+	picture = GFX_zry_banner_bop
 	priority = 76
 	allowed = { original_tag = ZRY }
 	visible = { original_tag = ZRY }

@@ -2,7 +2,7 @@ ideas = {
 	country = {
 		# === 7 Starting Zaraya-Only National Spirits (2000) ===
 		ZRY_1884_constitutional_sultanate = {
-			picture = trade
+			picture = democracy
 			allowed = { always = no }
 			modifier = {
 				stability_factor = 0.08
@@ -33,10 +33,10 @@ ideas = {
 		}
 
 		ZRY_manpower_ceiling = {
-			picture = trade
+			picture = population_down
 			allowed = { always = no }
 			modifier = {
-				conscription_factor = -0.35
+				conscription_factor = -0.89
 				monthly_population = -0.18
 				industrial_capacity_dockyard = 0.10
 				productivity_growth_modifier = 0.05
@@ -64,7 +64,7 @@ ideas = {
 		}
 
 		ZRY_northern_atolls_flashpoint = {
-			picture = trade
+			picture = navy_bonus
 			allowed = { always = no }
 			modifier = {
 				war_support_factor = 0.06
@@ -75,7 +75,7 @@ ideas = {
 
 		# === Unlockable / Dynamic Crisis & Doctrine Spirits ===
 		ZRY_clean_budget_breach = {
-			picture = trade
+			picture = recession
 			allowed = { always = no }
 			modifier = {
 				interest_rate_multiplier_modifier = 0.45
@@ -96,7 +96,7 @@ ideas = {
 		}
 
 		ZRY_two_carrier_mandate = {
-			picture = trade
+			picture = carrier
 			allowed = { always = no }
 			modifier = {
 				sortie_efficiency = 0.15
@@ -107,7 +107,7 @@ ideas = {
 		}
 
 		ZRY_all_ssn_doctrine = {
-			picture = trade
+			picture = best_of_the_best_naval_academy_spirit
 			allowed = { always = no }
 			modifier = {
 				navy_submarine_attack_factor = 0.15
@@ -118,7 +118,7 @@ ideas = {
 		}
 
 		ZRY_monsoon_two_ring = {
-			picture = trade
+			picture = air_bonus
 			allowed = { always = no }
 			modifier = {
 				air_superiority_efficiency = 0.12

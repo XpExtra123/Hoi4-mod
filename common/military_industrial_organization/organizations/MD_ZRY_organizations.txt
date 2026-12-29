@@ -37,7 +37,7 @@ ZRY_albahr_heavy_industries = {
 }
 
 ZRY_kharif_metallurgy_optics = {
-	include = generic_AA_equipment_organization
+	include = generic_cnc_equipment_type_organization
 	icon = GFX_idea_electronic_warfare_generals_spirit
 	allowed = { original_tag = ZRY }
 	add_trait = {
@@ -113,7 +113,7 @@ ZRY_rolls_royce_zaraya = {
 }
 
 ZRY_raj_ordnance_group = {
-	include = generic_AFV_equipment_organization
+	include = generic_infantry_equipment_organization
 	icon = GFX_idea_australian_missile_company
 	allowed = { original_tag = ZRY }
 	add_trait = {
@@ -151,7 +151,7 @@ ZRY_azra_munitions = {
 }
 
 ZRY_zaraya_aero_dynamics = {
-	include = generic_aa_at_equipment_organization
+	include = generic_air_equipment_organization
 	icon = GFX_idea_company_southwestern_aerospace
 	allowed = { original_tag = ZRY }
 	add_trait = {
@@ -170,7 +170,7 @@ ZRY_zaraya_aero_dynamics = {
 }
 
 ZRY_zaraya_sovereign_holdings = {
-	include = generic_AT_equipment_organization
+	include = generic_tank_equipment_organization
 	icon = GFX_idea_tank_industry
 	allowed = { original_tag = ZRY }
 	add_trait = {

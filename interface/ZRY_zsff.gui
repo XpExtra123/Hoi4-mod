@@ -2,11 +2,11 @@ guiTypes = {
 	containerWindowType = {
 		name = "zry_zsff_dashboard_ui"
 		position = { x = 0 y = 0 }
-		size = { width = 100% height = 270 }
+		size = { width = 100% height = 276 }
 
 		instantTextBoxType = {
 			name = "zry_zsff_title"
-			position = { x = 10 y = 6 }
+			position = { x = 10 y = 4 }
 			font = "hoi_20bs"
 			text = "ZRY_ZSFF_HEADER"
 			maxWidth = 460
@@ -16,28 +16,28 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "zry_zsff_stats_1"
-			position = { x = 12 y = 32 }
+			position = { x = 10 y = 30 }
 			font = "hoi_16mbs"
 			text = "ZRY_ZSFF_STATS_LINE1"
-			maxWidth = 456
-			maxHeight = 22
+			maxWidth = 460
+			maxHeight = 20
 			format = center
 		}
 
 		instantTextBoxType = {
 			name = "zry_zsff_stats_2"
-			position = { x = 12 y = 54 }
+			position = { x = 10 y = 52 }
 			font = "hoi_16mbs"
 			text = "ZRY_ZSFF_STATS_LINE2"
-			maxWidth = 456
-			maxHeight = 22
+			maxWidth = 460
+			maxHeight = 20
 			format = center
 		}
 
-		# ZSFF Valuation Bar
+		# Left Bar: ZSFF Valuation (label cleanly above 220x14 bar)
 		instantTextBoxType = {
 			name = "zry_zsff_bar_lbl"
-			position = { x = 16 y = 84 }
+			position = { x = 16 y = 78 }
 			font = "hoi_16mbs"
 			text = "ZRY_ZSFF_BAR_LABEL"
 			maxWidth = 220
@@ -47,14 +47,14 @@ guiTypes = {
 		iconType = {
 			name = "zry_zsff_bar_icon"
 			spriteType = "GFX_zry_bar_zsff"
-			position = { x = 244 y = 86 }
+			position = { x = 16 y = 100 }
 			pdx_tooltip = ZRY_ZSFF_BAR_TT
 		}
 
-		# Bond Defensive Buffer Bar
+		# Right Bar: Bond Defensive Buffer (label cleanly above 220x14 bar)
 		instantTextBoxType = {
 			name = "zry_bond_bar_lbl"
-			position = { x = 16 y = 112 }
+			position = { x = 246 y = 78 }
 			font = "hoi_16mbs"
 			text = "ZRY_BOND_BAR_LABEL"
 			maxWidth = 220
@@ -64,86 +64,86 @@ guiTypes = {
 		iconType = {
 			name = "zry_bond_bar_icon"
 			spriteType = "GFX_zry_bar_bonds"
-			position = { x = 244 y = 114 }
+			position = { x = 246 y = 100 }
 			pdx_tooltip = ZRY_BOND_BAR_TT
 		}
 
-		# 2x2 Interactive ZSFF Governance Buttons
+		# 2x2 Interactive ZSFF Governance Buttons (native 221x36 MD buttons, centered text)
 		buttonType = {
 			name = "zry_btn_deposit_lng"
-			spriteType = "GFX_generic_button_wide"
-			position = { x = 42 y = 148 }
+			spriteType = "GFX_button_221x34"
+			position = { x = 16 y = 128 }
 			pdx_tooltip = ZRY_BTN_DEPOSIT_LNG_TT
 		}
 		instantTextBoxType = {
 			name = "zry_btn_deposit_lng_txt"
-			position = { x = 42 y = 154 }
+			position = { x = 18 y = 137 }
 			font = "hoi_16mbs"
 			text = "ZRY_BTN_DEPOSIT_LNG"
-			maxWidth = 148
-			maxHeight = 22
+			maxWidth = 217
+			maxHeight = 20
 			format = center
 			alwaystransparent = yes
 		}
 
 		buttonType = {
 			name = "zry_btn_hedge_bonds"
-			spriteType = "GFX_generic_button_wide"
-			position = { x = 286 y = 148 }
+			spriteType = "GFX_button_221x34"
+			position = { x = 246 y = 128 }
 			pdx_tooltip = ZRY_BTN_HEDGE_BONDS_TT
 		}
 		instantTextBoxType = {
 			name = "zry_btn_hedge_bonds_txt"
-			position = { x = 286 y = 154 }
+			position = { x = 248 y = 137 }
 			font = "hoi_16mbs"
 			text = "ZRY_BTN_HEDGE_BONDS"
-			maxWidth = 148
-			maxHeight = 22
+			maxWidth = 217
+			maxHeight = 20
 			format = center
 			alwaystransparent = yes
 		}
 
 		buttonType = {
 			name = "zry_btn_tighten_rule"
-			spriteType = "GFX_generic_button_wide"
-			position = { x = 42 y = 192 }
+			spriteType = "GFX_button_221x34"
+			position = { x = 16 y = 172 }
 			pdx_tooltip = ZRY_BTN_TIGHTEN_RULE_TT
 		}
 		instantTextBoxType = {
 			name = "zry_btn_tighten_rule_txt"
-			position = { x = 42 y = 198 }
+			position = { x = 18 y = 181 }
 			font = "hoi_16mbs"
 			text = "ZRY_BTN_TIGHTEN_RULE"
-			maxWidth = 148
-			maxHeight = 22
+			maxWidth = 217
+			maxHeight = 20
 			format = center
 			alwaystransparent = yes
 		}
 
 		buttonType = {
 			name = "zry_btn_breach_draw"
-			spriteType = "GFX_generic_button_wide"
-			position = { x = 286 y = 192 }
+			spriteType = "GFX_button_221x34"
+			position = { x = 246 y = 172 }
 			pdx_tooltip = ZRY_BTN_BREACH_DRAW_TT
 		}
 		instantTextBoxType = {
 			name = "zry_btn_breach_draw_txt"
-			position = { x = 286 y = 198 }
+			position = { x = 248 y = 181 }
 			font = "hoi_16mbs"
 			text = "ZRY_BTN_BREACH_DRAW"
-			maxWidth = 148
-			maxHeight = 22
+			maxWidth = 217
+			maxHeight = 20
 			format = center
 			alwaystransparent = yes
 		}
 
 		instantTextBoxType = {
 			name = "zry_zsff_footer"
-			position = { x = 10 y = 238 }
+			position = { x = 14 y = 218 }
 			font = "hoi_16mbs"
 			text = "ZRY_ZSFF_FOOTER"
-			maxWidth = 460
-			maxHeight = 24
+			maxWidth = 454
+			maxHeight = 44
 			format = center
 		}
 	}

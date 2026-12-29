@@ -231,7 +231,7 @@ characters = {
 	ZRY_sci_leu_nuclear = {
 		name = "Dr. Rafiq Al-Bahr"
 		portraits = { civilian = { large = "gfx/leaders/generic_politicians/southasian_009.dds" } }
-		scientist = { traits = { scientist_trait_nuclear_specialist } skills = { specialization_nuclear = 3 } }
+		scientist = { traits = { scientist_trait_civilian_technology_expert } skills = { specialization_nuclear = 3 } }
 	}
 	ZRY_sci_naval_arch = {
 		name = "Dr. Claire Sinclair"
