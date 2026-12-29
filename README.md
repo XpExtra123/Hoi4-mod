@@ -1,12 +1,16 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.5.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.5.1`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.5.0`)
+## Highlights (`v1.5.1`)
+- **Live Error.log Bugfix, Realism & UX Polish (`v1.5.1`):**
+  - **Zero `error.log` Ship Variant Errors:** Fixed all 15 naval `create_equipment_variant` blocks (14 in `VNS - Vennsa.txt` + 1 in `VNS.txt`) so `icon = "..."` sits outside `modules = { ... }`, eliminating all 29 live HOI4 `error.log` errors.
+  - **GSPA & Crisis Trigger Fixes:** Moved `is_gspa_member = yes` from `allowed` to `visible` on `VNS_gspa_joint_maritime_ex` so it properly unlocks once GSPA is founded; gated all 4 crisis missions with `allowed = { original_tag = VNS }`; removed duplicate Core-17 startup opinions in `VNS_on_actions.txt`.
+  - **Economic Realism & Clean Tooltips:** Aligned 2000 starting debt (`$376B`) and corporate tax rate (`23%`) to lore; wrapped all `134` dynamic modifier variable changes in `60` clean localized tooltips; synced the 200-seat National Assembly across all 2000-2025 election focuses, alt-history takeovers, and 2015-2021 coalition crisis events.
 - **Expanded Tree, National Assembly GUI & Polish (`v1.5.0`):**
   - **Expanded Focus Tree (`322` Focuses, `322` Unique Icons, `75` Custom Vennsa Icons):** Added `+12` full-route alt-history focuses (`+4` each for `PRA`, `PDF`, and `VFP`) plus a `5`-focus **GSPA Alliance Sub-Branch** (`Frontline Core Charter`, `Twelve-Partner Dialogue Network`, `GSPA Intelligence Fusion Command`, `Combined Indo-Pacific Fleet Doctrine`, `Counterweight of Free Democracies`), preserving strict `|dx| >= 2` spacing.
   - **200-Seat National Assembly Scripted GUI:** Live 6-party seat tracker (`SDL`, `NAP`, `DUP`, `PRA`, `VFP`, `PDF`), coalition majority (`101/200`), cabinet confidence percentage, and `4` constitutional parliamentary decisions.

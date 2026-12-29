@@ -45,6 +45,7 @@ date < 2001.2.1
 	option = {
 		name = vns_events.1.a
 		ai_chance = { base = 55 }
+		custom_effect_tooltip = VNS_tt_parl_nap_win hidden_effect = { set_variable = { VNS_seats_sdl = 58 } set_variable = { VNS_seats_nap = 72 } set_variable = { VNS_seats_dup = 34 } set_variable = { VNS_seats_pra = 18 } set_variable = { VNS_seats_vfp = 12 } set_variable = { VNS_seats_pdf = 6 } set_variable = { VNS_coalition_seats = 106 } set_variable = { VNS_gov_confidence = 74 } }
 		set_temp_variable = { rul_party_temp = 1 } change_ruling_party_effect = yes set_leader_VNS = yes
 		set_temp_variable = { party_index = 1 } set_temp_variable = { party_popularity_increase = 0.05 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
 		add_political_power = 20
@@ -52,6 +53,7 @@ date < 2001.2.1
 	option = {
 		name = vns_events.1.b
 		ai_chance = { base = 25 }
+		custom_effect_tooltip = VNS_tt_parl_sdl_win hidden_effect = { set_variable = { VNS_seats_sdl = 70 } set_variable = { VNS_seats_nap = 54 } set_variable = { VNS_seats_dup = 40 } set_variable = { VNS_seats_pra = 18 } set_variable = { VNS_seats_vfp = 10 } set_variable = { VNS_seats_pdf = 8 } set_variable = { VNS_coalition_seats = 110 } set_variable = { VNS_gov_confidence = 72 } }
 		set_temp_variable = { rul_party_temp = 3 } change_ruling_party_effect = yes set_leader_VNS = yes
 		set_temp_variable = { party_index = 3 } set_temp_variable = { party_popularity_increase = 0.05 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
 		add_stability = 0.03
@@ -59,6 +61,7 @@ date < 2001.2.1
 	option = {
 		name = vns_events.1.c
 		ai_chance = { base = 15 }
+		custom_effect_tooltip = VNS_tt_parl_dup_win hidden_effect = { set_variable = { VNS_seats_sdl = 56 } set_variable = { VNS_seats_nap = 52 } set_variable = { VNS_seats_dup = 56 } set_variable = { VNS_seats_pra = 18 } set_variable = { VNS_seats_vfp = 10 } set_variable = { VNS_seats_pdf = 8 } set_variable = { VNS_coalition_seats = 112 } set_variable = { VNS_gov_confidence = 70 } }
 		set_temp_variable = { rul_party_temp = 2 } change_ruling_party_effect = yes set_leader_VNS = yes
 		set_temp_variable = { party_index = 2 } set_temp_variable = { party_popularity_increase = 0.06 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
 		add_tech_bonus = { name = VNS_el00_it bonus = 0.35 uses = 1 category = CAT_information_technology }
@@ -66,6 +69,7 @@ date < 2001.2.1
 	option = {
 		name = vns_events.1.d
 		ai_chance = { base = 5 }
+		custom_effect_tooltip = VNS_tt_parl_pra_win hidden_effect = { set_variable = { VNS_seats_sdl = 50 } set_variable = { VNS_seats_nap = 48 } set_variable = { VNS_seats_dup = 32 } set_variable = { VNS_seats_pra = 46 } set_variable = { VNS_seats_vfp = 16 } set_variable = { VNS_seats_pdf = 8 } set_variable = { VNS_coalition_seats = 96 } set_variable = { VNS_gov_confidence = 58 } }
 		set_temp_variable = { rul_party_temp = 14 } change_ruling_party_effect = yes set_leader_VNS = yes
 		set_temp_variable = { party_index = 14 } set_temp_variable = { party_popularity_increase = 0.08 } set_temp_variable = { temp_outlook_increase = 0 } change_relative_party_popularity = yes recalculate_party = yes
 		add_stability = -0.02
@@ -1742,7 +1746,7 @@ country_event = {
 		name = vns_events.58.a
 		ai_chance = { base = 70 }
 		set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
-		add_to_variable = { VNS_dm_office_prod = 0.01 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_office_prod_pos_1 hidden_effect = { add_to_variable = { VNS_dm_office_prod = 0.01 } }
 	}
 	option = {
 		name = vns_events.58.b
@@ -1775,7 +1779,7 @@ country_event = {
 		name = vns_events.59.b
 		ai_chance = { base = 20 }
 		add_stability = -0.02
-		add_to_variable = { VNS_dm_trade_op = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_trade_op_pos_2 hidden_effect = { add_to_variable = { VNS_dm_trade_op = 0.02 } }
 	}
 }
 
@@ -1884,7 +1888,7 @@ country_event = {
 		name = vns_events.63.b
 		ai_chance = { base = 45 }
 		add_power_balance_value = { id = VNS_consortium_bop value = 0.08 }
-		add_to_variable = { VNS_dm_build_spd = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_build_spd_pos_2 hidden_effect = { add_to_variable = { VNS_dm_build_spd = 0.02 } }
 	}
 }
 
@@ -1905,7 +1909,7 @@ country_event = {
 		name = vns_events.64.a
 		ai_chance = { base = 75 }
 		add_stability = 0.02
-		add_to_variable = { VNS_dm_trade_op = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_trade_op_pos_2 hidden_effect = { add_to_variable = { VNS_dm_trade_op = 0.02 } }
 	}
 	option = {
 		name = vns_events.64.b
@@ -1965,7 +1969,7 @@ country_event = {
 	option = {
 		name = vns_events.66.b
 		ai_chance = { base = 25 }
-		add_to_variable = { VNS_dm_navy_org = 0.01 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_navy_org_pos_1 hidden_effect = { add_to_variable = { VNS_dm_navy_org = 0.01 } }
 		add_stability = -0.02
 	}
 }
@@ -1986,12 +1990,14 @@ country_event = {
 	option = {
 		name = vns_events.67.a
 		ai_chance = { base = 80 }
+		custom_effect_tooltip = VNS_tt_parl_coal_split hidden_effect = { set_variable = { VNS_seats_sdl = 52 } set_variable = { VNS_seats_nap = 54 } set_variable = { VNS_seats_dup = 32 } set_variable = { VNS_seats_pra = 32 } set_variable = { VNS_seats_vfp = 20 } set_variable = { VNS_seats_pdf = 10 } set_variable = { VNS_coalition_seats = 96 } set_variable = { VNS_gov_confidence = 54 } }
 		set_country_flag = vns_crisis_coalition_active
 		add_stability = -0.03
 	}
 	option = {
 		name = vns_events.67.b
 		ai_chance = { base = 20 }
+		custom_effect_tooltip = VNS_tt_parl_coal_split hidden_effect = { set_variable = { VNS_seats_sdl = 54 } set_variable = { VNS_seats_nap = 54 } set_variable = { VNS_seats_dup = 30 } set_variable = { VNS_seats_pra = 32 } set_variable = { VNS_seats_vfp = 20 } set_variable = { VNS_seats_pdf = 10 } set_variable = { VNS_coalition_seats = 98 } set_variable = { VNS_gov_confidence = 56 } }
 		set_country_flag = vns_crisis_coalition_active
 		add_political_power = -35
 	}
@@ -2013,6 +2019,7 @@ country_event = {
 	option = {
 		name = vns_events.68.a
 		ai_chance = { base = 85 }
+		custom_effect_tooltip = VNS_tt_parl_pra_purge hidden_effect = { set_variable = { VNS_seats_sdl = 56 } set_variable = { VNS_seats_nap = 58 } set_variable = { VNS_seats_dup = 36 } set_variable = { VNS_seats_pra = 22 } set_variable = { VNS_seats_vfp = 20 } set_variable = { VNS_seats_pdf = 8 } set_variable = { VNS_coalition_seats = 102 } set_variable = { VNS_gov_confidence = 64 } }
 		add_stability = 0.03
 		add_power_balance_value = { id = VNS_consortium_bop value = -0.12 }
 		if = { limit = { country_exists = CHI } add_opinion_modifier = { target = CHI modifier = diplomatic_distance } }
@@ -2043,13 +2050,13 @@ country_event = {
 		ai_chance = { base = 75 }
 		set_temp_variable = { treasury_change = 12 } modify_treasury_effect = yes
 		add_power_balance_value = { id = VNS_consortium_bop value = 0.10 }
-		add_to_variable = { VNS_dm_prod_growth = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_prod_growth_pos_2 hidden_effect = { add_to_variable = { VNS_dm_prod_growth = 0.02 } }
 	}
 	option = {
 		name = vns_events.69.b
 		ai_chance = { base = 25 }
 		add_stability = 0.02
-		add_to_variable = { VNS_dm_trade_op = 0.03 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_trade_op_pos_3 hidden_effect = { add_to_variable = { VNS_dm_trade_op = 0.03 } }
 	}
 }
 
@@ -2096,6 +2103,7 @@ country_event = {
 	option = {
 		name = vns_events.71.a
 		ai_chance = { base = 75 }
+		custom_effect_tooltip = VNS_tt_parl_dup_fall hidden_effect = { set_variable = { VNS_seats_sdl = 58 } set_variable = { VNS_seats_nap = 56 } set_variable = { VNS_seats_dup = 30 } set_variable = { VNS_seats_pra = 26 } set_variable = { VNS_seats_vfp = 22 } set_variable = { VNS_seats_pdf = 8 } set_variable = { VNS_coalition_seats = 104 } set_variable = { VNS_gov_confidence = 68 } }
 		add_stability = 0.02
 		add_political_power = -30
 		add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
@@ -2125,7 +2133,7 @@ country_event = {
 		name = vns_events.72.a
 		ai_chance = { base = 85 }
 		add_stability = 0.02
-		add_to_variable = { VNS_dm_influence = 0.03 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_influence_pos_3 hidden_effect = { add_to_variable = { VNS_dm_influence = 0.03 } }
 		add_political_power = 25
 	}
 	option = {
@@ -2152,12 +2160,12 @@ country_event = {
 		name = vns_events.73.a
 		ai_chance = { base = 80 }
 		set_temp_variable = { treasury_change = 10 } modify_treasury_effect = yes
-		add_to_variable = { VNS_dm_civ_prod = 0.01 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_civ_prod_pos_1 hidden_effect = { add_to_variable = { VNS_dm_civ_prod = 0.01 } }
 	}
 	option = {
 		name = vns_events.73.b
 		ai_chance = { base = 20 }
-		add_to_variable = { VNS_dm_renew_mult = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_renew_mult_pos_2 hidden_effect = { add_to_variable = { VNS_dm_renew_mult = 0.02 } }
 		add_stability = 0.01
 	}
 }
@@ -2179,7 +2187,7 @@ country_event = {
 		name = vns_events.74.a
 		ai_chance = { base = 85 }
 		add_political_power = 35
-		add_to_variable = { VNS_dm_office_prod = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_office_prod_pos_2 hidden_effect = { add_to_variable = { VNS_dm_office_prod = 0.02 } }
 		add_power_balance_value = { id = VNS_consortium_bop value = 0.05 }
 	}
 	option = {
@@ -2208,7 +2216,7 @@ country_event = {
 		ai_chance = { base = 60 }
 		add_stability = 0.02
 		add_power_balance_value = { id = VNS_consortium_bop value = -0.06 }
-		add_to_variable = { VNS_dm_prod_growth = 0.01 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_prod_growth_pos_1 hidden_effect = { add_to_variable = { VNS_dm_prod_growth = 0.01 } }
 	}
 	option = {
 		name = vns_events.75.b
@@ -2234,14 +2242,14 @@ country_event = {
 	option = {
 		name = vns_events.76.a
 		ai_chance = { base = 90 }
-		add_to_variable = { VNS_dm_research = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_research_pos_2 hidden_effect = { add_to_variable = { VNS_dm_research = 0.02 } }
 		add_political_power = 30
 	}
 	option = {
 		name = vns_events.76.b
 		ai_chance = { base = 10 }
 		add_stability = 0.02
-		add_to_variable = { VNS_dm_influence = 0.02 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_influence_pos_2 hidden_effect = { add_to_variable = { VNS_dm_influence = 0.02 } }
 	}
 }
 
@@ -2262,7 +2270,7 @@ country_event = {
 		name = vns_events.77.a
 		ai_chance = { base = 90 }
 		add_stability = 0.03
-		add_to_variable = { VNS_dm_influence = 0.03 }
+		custom_effect_tooltip = VNS_tt_VNS_dm_influence_pos_3 hidden_effect = { add_to_variable = { VNS_dm_influence = 0.03 } }
 	}
 	option = {
 		name = vns_events.77.b

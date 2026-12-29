@@ -2,6 +2,7 @@ VNS_crisis_category = {
 	# 1. Super-Typhoon Southwall Surge
 	VNS_crisis_typhoon_mission = {
 		icon = generic_construction
+		allowed = { original_tag = VNS }
 		priority = 10
 		days_mission_timeout = 90
 		activation = { has_country_flag = vns_crisis_typhoon_active }
@@ -11,11 +12,11 @@ VNS_crisis_category = {
 			clr_country_flag = vns_crisis_typhoon_active
 			add_stability = -0.05
 			set_temp_variable = { treasury_change = -12 } modify_treasury_effect = yes
-			add_to_variable = { VNS_dm_grid_stab = -0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_grid_stab_neg_2 hidden_effect = { add_to_variable = { VNS_dm_grid_stab = -0.02 } }
 		}
 		complete_effect = {
 			add_stability = 0.03
-			add_to_variable = { VNS_dm_coastal_def = 0.03 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_coastal_def_pos_3 hidden_effect = { add_to_variable = { VNS_dm_coastal_def = 0.03 } }
 		}
 	}
 	VNS_resolve_typhoon_surge = {
@@ -27,7 +28,7 @@ VNS_crisis_category = {
 			clr_country_flag = vns_crisis_typhoon_active
 			set_temp_variable = { treasury_change = -6 } modify_treasury_effect = yes
 			1264 = { add_building_construction = { type = coastal_bunker level = 1 instant_build = yes province = 16593 } }
-			add_to_variable = { VNS_dm_repair = 0.03 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_repair_pos_3 hidden_effect = { add_to_variable = { VNS_dm_repair = 0.03 } }
 		}
 		ai_will_do = { factor = 20 }
 	}
@@ -35,6 +36,7 @@ VNS_crisis_category = {
 	# 2. 2008 Global Financial Contagion
 	VNS_crisis_gfc_mission = {
 		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
 		priority = 10
 		days_mission_timeout = 120
 		activation = { has_country_flag = vns_crisis_gfc_active }
@@ -44,11 +46,11 @@ VNS_crisis_category = {
 			clr_country_flag = vns_crisis_gfc_active
 			add_stability = -0.06
 			set_temp_variable = { debt_change = 40 } modify_debt_effect = yes
-			add_to_variable = { VNS_dm_prod_growth = -0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_prod_growth_neg_2 hidden_effect = { add_to_variable = { VNS_dm_prod_growth = -0.02 } }
 		}
 		complete_effect = {
 			add_stability = 0.03
-			add_to_variable = { VNS_dm_office_prod = 0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_office_prod_pos_2 hidden_effect = { add_to_variable = { VNS_dm_office_prod = 0.02 } }
 		}
 	}
 	VNS_resolve_gfc_contagion = {
@@ -68,6 +70,7 @@ VNS_crisis_category = {
 	# 3. 2015-2022 Parliamentary Coalition Crisis
 	VNS_crisis_coalition_mission = {
 		icon = generic_political_discourse
+		allowed = { original_tag = VNS }
 		priority = 10
 		days_mission_timeout = 150
 		activation = { has_country_flag = vns_crisis_coalition_active }
@@ -99,6 +102,7 @@ VNS_crisis_category = {
 	# 4. 2020 Pandemic Supply-Chain Crunch
 	VNS_crisis_covid_mission = {
 		icon = generic_research
+		allowed = { original_tag = VNS }
 		priority = 10
 		days_mission_timeout = 120
 		activation = { has_country_flag = vns_crisis_covid_active }
@@ -108,11 +112,11 @@ VNS_crisis_category = {
 			clr_country_flag = vns_crisis_covid_active
 			add_stability = -0.06
 			set_temp_variable = { treasury_change = -15 } modify_treasury_effect = yes
-			add_to_variable = { VNS_dm_civ_prod = -0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_civ_prod_neg_2 hidden_effect = { add_to_variable = { VNS_dm_civ_prod = -0.02 } }
 		}
 		complete_effect = {
 			add_stability = 0.03
-			add_to_variable = { VNS_dm_trade_op = 0.04 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_trade_op_pos_4 hidden_effect = { add_to_variable = { VNS_dm_trade_op = 0.04 } }
 		}
 	}
 	VNS_resolve_covid_crunch = {
@@ -123,7 +127,7 @@ VNS_crisis_category = {
 		complete_effect = {
 			clr_country_flag = vns_crisis_covid_active
 			set_temp_variable = { treasury_change = -10 } modify_treasury_effect = yes
-			add_to_variable = { VNS_dm_research = 0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_research_pos_2 hidden_effect = { add_to_variable = { VNS_dm_research = 0.02 } }
 		}
 		ai_will_do = { factor = 20 }
 	}

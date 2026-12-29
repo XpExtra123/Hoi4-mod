@@ -28,7 +28,7 @@ VNS_bop_category = {
 		cost = 55
 		complete_effect = {
 			add_power_balance_value = { id = VNS_consortium_bop value = -0.15 }
-			add_to_variable = { VNS_dm_renew_mult = 0.02 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_renew_mult_pos_2 hidden_effect = { add_to_variable = { VNS_dm_renew_mult = 0.02 } }
 		}
 		ai_will_do = { factor = 2 }
 	}
@@ -40,7 +40,7 @@ VNS_bop_category = {
 		complete_effect = {
 			add_power_balance_value = { id = VNS_consortium_bop value = 0.12 }
 			set_temp_variable = { treasury_change = 6 } modify_treasury_effect = yes
-			add_to_variable = { VNS_dm_research = 0.01 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_research_pos_1 hidden_effect = { add_to_variable = { VNS_dm_research = 0.01 } }
 		}
 		ai_will_do = { factor = 2 }
 	}
@@ -52,7 +52,7 @@ VNS_bop_category = {
 		complete_effect = {
 			add_power_balance_value = { id = VNS_consortium_bop value = 0.15 }
 			set_temp_variable = { treasury_change = 8 } modify_treasury_effect = yes
-			add_to_variable = { VNS_dm_build_spd = 0.01 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_build_spd_pos_1 hidden_effect = { add_to_variable = { VNS_dm_build_spd = 0.01 } }
 		}
 		ai_will_do = { factor = 2 }
 	}
@@ -63,7 +63,7 @@ VNS_bop_category = {
 		cost = 50
 		complete_effect = {
 			add_power_balance_value = { id = VNS_consortium_bop value = 0.14 }
-			add_to_variable = { VNS_dm_office_prod = 0.01 }
+			custom_effect_tooltip = VNS_tt_VNS_dm_office_prod_pos_1 hidden_effect = { add_to_variable = { VNS_dm_office_prod = 0.01 } }
 		}
 		ai_will_do = { factor = 2 }
 	}

@@ -841,6 +841,7 @@ capital = 1251 # Kalon City
 		type = helicopter_operator_hull_2
 		name_group = VNS_CV_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
 		modules = {
 			fixed_ship_engine_slot = module_surface_jet_turbine_power
 			fixed_ship_fire_control_system_slot = module_digital_integrated_fire_control
@@ -852,7 +853,6 @@ capital = 1251 # Kalon City
 			front_1_custom_slot = module_helipads_2
 			mid_1_custom_slot = module_helipads_2
 			rear_1_custom_slot = module_fuel_tank
-			icon = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -860,6 +860,7 @@ capital = 1251 # Kalon City
 		type = helicopter_operator_hull_1
 		name_group = VNS_CV_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/ITA/NAV/SanGiorgio.dds"
 		modules = {
 			fixed_ship_engine_slot = module_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
@@ -867,7 +868,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_light_flight_deck_1
 			front_1_custom_slot = module_helipads_1
 			rear_1_custom_slot = module_fuel_tank
-			icon = "gfx/interface/technologies/ITA/NAV/SanGiorgio.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -875,13 +875,13 @@ capital = 1251 # Kalon City
 		type = helicopter_operator_hull_1
 		name_group = VNS_CV_HISTORICAL
 		parent_version = 1
+		icon = "gfx/interface/technologies/USA/NAV/Wasp.dds"
 		modules = {
 			fixed_ship_engine_slot = module_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
 			fixed_ship_radar_slot = module_radar_2
 			fixed_ship_battery_slot = module_light_flight_deck_1
 			rear_1_custom_slot = module_fuel_tank
-			icon = "gfx/interface/technologies/USA/NAV/Wasp.dds"
 		}
 		obsolete = yes
 	}
@@ -890,6 +890,7 @@ capital = 1251 # Kalon City
 		type = destroyer_hull_2
 		name_group = VNS_DD_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/USA/NAV/DDG.dds"
 		modules = {
 			fixed_ship_engine_slot = module_surface_jet_turbine_power
 			fixed_ship_fire_control_system_slot = module_capital_digital_integrated_fire_control
@@ -903,7 +904,6 @@ capital = 1251 # Kalon City
 			mid_2_custom_slot = module_ciws_3
 			rear_1_custom_slot = module_light_helipad_1
 			fixed_ship_missile_ammo_slot = module_naval_ammo_balanced_2
-			icon = "gfx/interface/technologies/USA/NAV/DDG.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -911,6 +911,7 @@ capital = 1251 # Kalon City
 		type = frigate_hull_2
 		name_group = VNS_FF_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/FRA/NAV/F3_FREMM.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_jet_turbine_power
 			fixed_ship_fire_control_system_slot = module_digital_integrated_fire_control
@@ -921,7 +922,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_76mm_gun_2
 			front_1_custom_slot = module_naval_missile_mount_quad
 			rear_1_custom_slot = module_light_helipad_1
-			icon = "gfx/interface/technologies/FRA/NAV/F3_FREMM.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -929,6 +929,7 @@ capital = 1251 # Kalon City
 		type = frigate_hull_1
 		name_group = VNS_FF_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/USA/NAV/Knox.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
@@ -937,7 +938,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_76mm_gun_1
 			front_1_custom_slot = module_ciws_1
 			rear_1_custom_slot = module_light_helipad_1
-			icon = "gfx/interface/technologies/USA/NAV/Knox.dds"
 		}
 		obsolete = yes
 	}
@@ -946,6 +946,7 @@ capital = 1251 # Kalon City
 		type = corvette_hull_2
 		name_group = VNS_CORV_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/FRA/NAV/CRV2.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
@@ -954,7 +955,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_76mm_gun_1
 			front_1_custom_slot = module_torpedoes_2
 			rear_1_custom_slot = module_chain_gun
-			icon = "gfx/interface/technologies/FRA/NAV/CRV2.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -962,6 +962,7 @@ capital = 1251 # Kalon City
 		type = corvette_hull_2
 		name_group = VNS_CORV_HISTORICAL
 		parent_version = 1
+		icon = "gfx/interface/technologies/FRA/NAV/CRV2_PR72P.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_digital_integrated_fire_control
@@ -970,7 +971,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_76mm_gun_2
 			front_1_custom_slot = module_torpedoes_2
 			rear_1_custom_slot = module_chain_gun
-			icon = "gfx/interface/technologies/FRA/NAV/CRV2_PR72P.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -978,12 +978,12 @@ capital = 1251 # Kalon City
 		type = corvette_hull_1
 		name_group = VNS_CORV_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
 			fixed_ship_radar_slot = module_radar_2
 			fixed_ship_battery_slot = module_chain_gun
-			icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		}
 		obsolete = yes
 	}
@@ -992,12 +992,12 @@ capital = 1251 # Kalon City
 		type = corvette_hull_1
 		name_group = VNS_CORV_HISTORICAL
 		parent_version = 1
+		icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
 			fixed_ship_radar_slot = module_radar_2
 			fixed_ship_battery_slot = module_chain_gun
-			icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -1005,12 +1005,12 @@ capital = 1251 # Kalon City
 		type = corvette_hull_1
 		name_group = VNS_CORV_HISTORICAL
 		parent_version = 2
+		icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		modules = {
 			fixed_ship_engine_slot = module_light_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_analog_fire_control
 			fixed_ship_radar_slot = module_radar_2
 			fixed_ship_battery_slot = module_chain_gun
-			icon = "gfx/interface/technologies/FRA/NAV/PR72.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -1018,6 +1018,7 @@ capital = 1251 # Kalon City
 		type = attack_submarine_hull_3
 		name_group = VNS_SS_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/GER/NAV/209.dds"
 		modules = {
 			fixed_ship_engine_slot = module_sub_diesel_electric_power
 			fixed_ship_radar_slot = module_sonar_3
@@ -1026,7 +1027,6 @@ capital = 1251 # Kalon City
 			fixed_ship_auxillary_slot_1 = module_torpedoes_2
 			fixed_ship_auxillary_slot = module_torpedoes_2
 			fixed_ship_battery_slot = module_anti_ship_torpedoes_2
-			icon = "gfx/interface/technologies/GER/NAV/209.dds"
 		}
 	}
 	create_equipment_variant = {
@@ -1034,13 +1034,13 @@ capital = 1251 # Kalon City
 		type = attack_submarine_hull_2
 		name_group = VNS_SS_HISTORICAL
 		parent_version = 0
+		icon = "gfx/interface/technologies/GER/NAV/209.dds"
 		modules = {
 			fixed_ship_engine_slot = module_sub_diesel_electric_power
 			fixed_ship_radar_slot = module_sonar_2
 			fixed_ship_auxillary_slot_1 = module_torpedoes_1
 			fixed_ship_auxillary_slot = module_torpedoes_1
 			fixed_ship_battery_slot = module_anti_ship_torpedoes_1
-			icon = "gfx/interface/technologies/GER/NAV/209.dds"
 		}
 		obsolete = yes
 	}
@@ -1049,6 +1049,7 @@ capital = 1251 # Kalon City
 		type = helicopter_operator_hull_2
 		name_group = VNS_CV_HISTORICAL
 		parent_version = 1
+		icon = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
 		modules = {
 			fixed_ship_engine_slot = module_surface_diesel_power_1
 			fixed_ship_fire_control_system_slot = module_digital_integrated_fire_control
@@ -1059,7 +1060,6 @@ capital = 1251 # Kalon City
 			fixed_ship_battery_slot = module_light_flight_deck_1
 			front_1_custom_slot = module_helipads_2
 			rear_1_custom_slot = module_fuel_tank
-			icon = "gfx/interface/technologies/FRA/NAV/AAC2_Mistral.dds"
 		}
 	}
 	set_naval_oob = "VNS_2000_naval_mtg"
@@ -1156,9 +1156,9 @@ capital = 1251 # Kalon City
 	sort_influence = yes
 
 	# 2000 Economy ($1.012T nominal GDP, 46.4M pop, $21.7K GDP/c, low-moderate debt)
-	set_variable = { var = debt value = 245 }
+	set_variable = { var = debt value = 376 }
 	set_variable = { var = treasury value = 48 }
-	set_variable = { var = corporate_tax_rate value = 25 }
+	set_variable = { var = corporate_tax_rate value = 23 }
 	set_variable = { var = population_tax_rate value = 30 }
 	set_variable = { var = int_investments value = 15 }
 	set_variable = { inflation_rate_var = 0.018 }

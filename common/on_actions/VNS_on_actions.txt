@@ -22,6 +22,8 @@ on_actions = {
 						set_country_flag = vns_startup_briefing_fired
 						country_event = { id = vns_events.0 days = 1 }
 					}
+					# Ensure USA guarantee safeguard on startup (opinions handled in history/countries/VNS - Vennsa.txt)
+					if = { limit = { country_exists = USA } USA = { if = { limit = { NOT = { has_guaranteed = VNS } } give_guarantee = VNS } } }
 					# === v1.3.0 City State Modifiers & Custom Opinions ===
 					1251 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_kalon_superport } } } add_dynamic_modifier = { modifier = VNS_city_kalon_superport } } }
 					1262 = { if = { limit = { NOT = { has_dynamic_modifier = { modifier = VNS_city_fairmont_rail } } } add_dynamic_modifier = { modifier = VNS_city_fairmont_rail } } }
@@ -58,96 +60,6 @@ on_actions = {
 					if = { limit = { country_exists = IND } IND = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 6 } recalculate_influence = yes } } }
 					if = { limit = { country_exists = DJI } DJI = { if = { limit = { NOT = { is_in_array = { influence_array = VNS.id } } } add_to_array = { influence_array = VNS.id } add_to_array = { influence_array_val = 4 } recalculate_influence = yes } } }
 					# === End Influence Web ===
-					# === Core Alliance & Pacific Relations Web ===
-					if = {
-						limit = { country_exists = USA }
-						if = { limit = { NOT = { has_military_access_to = USA } } diplomatic_relation = { country = USA relation = military_access active = yes } }
-						if = { limit = { NOT = { has_non_aggression_pact_with = USA } } diplomatic_relation = { country = USA relation = non_aggression_pact active = yes } }
-						add_opinion_modifier = { target = USA modifier = friendship }
-						add_opinion_modifier = { target = USA modifier = military_cooperation }
-						add_opinion_modifier = { target = USA modifier = large_commercial_relations }
-						USA = {
-							if = { limit = { NOT = { has_guaranteed = VNS } } give_guarantee = VNS }
-							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
-							add_opinion_modifier = { target = VNS modifier = friendship }
-							add_opinion_modifier = { target = VNS modifier = military_cooperation }
-							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
-						}
-					}
-					if = {
-						limit = { country_exists = CAN }
-						if = { limit = { NOT = { has_non_aggression_pact_with = CAN } } diplomatic_relation = { country = CAN relation = non_aggression_pact active = yes } }
-						if = { limit = { NOT = { has_military_access_to = CAN } } diplomatic_relation = { country = CAN relation = military_access active = yes } }
-						add_opinion_modifier = { target = CAN modifier = english_speaking }
-						add_opinion_modifier = { target = CAN modifier = military_cooperation }
-						CAN = {
-							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
-							add_opinion_modifier = { target = VNS modifier = english_speaking }
-							add_opinion_modifier = { target = VNS modifier = military_cooperation }
-						}
-					}
-					if = {
-						limit = { country_exists = AST }
-						if = { limit = { NOT = { has_non_aggression_pact_with = AST } } diplomatic_relation = { country = AST relation = non_aggression_pact active = yes } }
-						if = { limit = { NOT = { has_military_access_to = AST } } diplomatic_relation = { country = AST relation = military_access active = yes } }
-						add_opinion_modifier = { target = AST modifier = english_speaking }
-						add_opinion_modifier = { target = AST modifier = military_cooperation }
-						add_opinion_modifier = { target = AST modifier = large_commercial_relations }
-						AST = {
-							if = { limit = { NOT = { has_military_access_to = VNS } } diplomatic_relation = { country = VNS relation = military_access active = yes } }
-							add_opinion_modifier = { target = VNS modifier = english_speaking }
-							add_opinion_modifier = { target = VNS modifier = military_cooperation }
-							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
-						}
-					}
-					if = {
-						limit = { country_exists = NZL }
-						if = { limit = { NOT = { has_non_aggression_pact_with = NZL } } diplomatic_relation = { country = NZL relation = non_aggression_pact active = yes } }
-						add_opinion_modifier = { target = NZL modifier = english_speaking }
-						add_opinion_modifier = { target = NZL modifier = friendship }
-						NZL = {
-							add_opinion_modifier = { target = VNS modifier = english_speaking }
-							add_opinion_modifier = { target = VNS modifier = friendship }
-						}
-					}
-					# East/SE Asia Commercial & Semiconductor Partners
-					every_country = {
-						limit = { OR = { tag = JAP tag = KOR tag = TAI tag = SIN tag = PHI } }
-						add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
-						add_opinion_modifier = { target = VNS modifier = diplomatic_support }
-						VNS = {
-							add_opinion_modifier = { target = PREV modifier = large_commercial_relations }
-							add_opinion_modifier = { target = PREV modifier = diplomatic_support }
-						}
-					}
-					# G8 / European Industrial & Nuclear Partners
-					every_country = {
-						limit = { OR = { tag = FRA tag = GER tag = ENG tag = ITA } }
-						add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
-						add_opinion_modifier = { target = VNS modifier = military_cooperation }
-						VNS = {
-							add_opinion_modifier = { target = PREV modifier = large_commercial_relations }
-							add_opinion_modifier = { target = PREV modifier = military_cooperation }
-						}
-					}
-					# East Timor (post-1999 INTERFET partner)
-					if = {
-						limit = { country_exists = TIM }
-						add_opinion_modifier = { target = TIM modifier = friendship }
-						TIM = { add_opinion_modifier = { target = VNS modifier = friendship } }
-					}
-					# Indonesia (cool post-INTERFET)
-					if = {
-						limit = { country_exists = IND }
-						add_opinion_modifier = { target = IND modifier = diplomatic_distance }
-						IND = { add_opinion_modifier = { target = VNS modifier = diplomatic_distance } }
-					}
-					# Russia (1984 VS Alexandria scar)
-					if = {
-						limit = { country_exists = SOV }
-						add_opinion_modifier = { target = SOV modifier = historic_enemies }
-						SOV = { add_opinion_modifier = { target = VNS modifier = diplomatic_distance } }
-					}
 					# === Extended Global Diplomatic Map ===
 					# Americas, Europe, Asia, Middle East, Africa, and Oceania Positive Partners
 					every_country = {
@@ -179,16 +91,6 @@ on_actions = {
 						VNS = { add_opinion_modifier = { target = PREV modifier = diplomatic_distance } }
 					}
 					# === End Extended Diplomacy ===
-					# China (trade vs Pacific security rivalry)
-					if = {
-						limit = { country_exists = CHI }
-						add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
-						add_opinion_modifier = { target = CHI modifier = strategic_rivals }
-						CHI = {
-							add_opinion_modifier = { target = VNS modifier = large_commercial_relations }
-							add_opinion_modifier = { target = VNS modifier = strategic_rivals }
-						}
-					}
 				}
 			}
 		}

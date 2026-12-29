@@ -115,10 +115,11 @@ VNS_gspa_command = {
 	}
 	VNS_gspa_joint_maritime_ex = {
 		icon = generic_naval
-		allowed = {
+		allowed = { always = yes }
+		visible = {
+			gspa_exists = yes
 			OR = { original_tag = VNS is_gspa_member = yes }
 		}
-		visible = { gspa_exists = yes }
 		days_re_enable = 365
 		cost = 40
 		complete_effect = {
