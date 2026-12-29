@@ -731,6 +731,9 @@ capital = 1267
 	recruit_character = ZRY_sci_cryo_space
 	recruit_character = ZRY_sci_kharif_gan
 	recruit_character = ZRY_sci_armor_sys
+	set_variable = { domestic_influence_amount = 420 }
+	startup_influence = yes
+	init_influence = yes
 	set_convoys = 320
 	# === 1789 Anglo-Zarayan & Partner Defense Production Licenses ===
 	if = {

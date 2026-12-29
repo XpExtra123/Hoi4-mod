@@ -23,7 +23,7 @@ leader_traits = {
 		modifier = {
 			navy_submarine_attack_factor = 0.12
 			navy_submarine_detection_factor = 0.14
-			sub_visibility = -0.08
+			naval_torpedo_reveal_chance_factor = -0.08
 		}
 	}
 	ZRY_narrows_bastion_commander = {

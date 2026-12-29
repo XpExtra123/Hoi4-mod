@@ -8342,7 +8342,7 @@
 8341;98;15;240;sea;false;ocean;0
 8342;98;16;248;sea;false;ocean;0
 8343;98;19;244;sea;true;ocean;0
-8344;98;20;232;sea;false;ocean;0
+8344;98;20;232;sea;true;ocean;0
 8345;98;21;240;sea;false;ocean;0
 8346;98;23;248;sea;false;ocean;0
 8347;98;24;236;sea;false;ocean;0
@@ -8370,7 +8370,7 @@
 8369;99;16;232;sea;false;ocean;0
 8370;181;107;119;sea;true;ocean;0
 8371;99;19;248;sea;true;ocean;0
-8372;99;20;236;sea;false;ocean;0
+8372;99;20;236;sea;true;ocean;0
 8373;99;21;244;sea;false;ocean;0
 8374;99;23;232;sea;false;ocean;0
 8375;99;24;240;sea;false;ocean;0
@@ -8395,7 +8395,7 @@
 8394;100;15;248;sea;false;ocean;0
 8395;100;16;236;sea;false;ocean;0
 8396;100;19;232;sea;true;ocean;0
-8397;100;20;240;sea;false;ocean;0
+8397;100;20;240;sea;true;ocean;0
 8398;100;21;248;sea;false;ocean;0
 8399;100;23;236;sea;false;ocean;0
 8400;100;24;244;sea;false;ocean;0
@@ -8439,12 +8439,12 @@
 8438;102;4;236;sea;false;ocean;0
 8439;102;8;244;sea;false;ocean;0
 8440;102;10;232;sea;false;ocean;0
-8441;102;12;240;sea;false;ocean;0
+8441;102;12;240;sea;true;ocean;0
 8442;102;14;248;sea;false;ocean;0
 8443;102;15;236;sea;false;ocean;0
 8444;102;16;244;sea;false;ocean;0
 8445;102;19;240;sea;true;ocean;0
-8446;102;20;248;sea;false;ocean;0
+8446;102;20;248;sea;true;ocean;0
 8447;102;21;236;sea;false;ocean;0
 8448;102;23;244;sea;false;ocean;0
 8449;102;24;232;sea;false;ocean;0
@@ -8728,7 +8728,7 @@
 8727;113;19;244;sea;true;ocean;0
 8728;113;20;232;sea;false;ocean;0
 8729;113;21;240;sea;false;ocean;0
-8730;113;23;248;sea;false;ocean;0
+8730;113;23;248;sea;true;ocean;0
 8731;113;27;232;sea;false;ocean;0
 8732;113;28;240;sea;false;ocean;0
 8733;113;29;248;sea;true;ocean;0
@@ -8752,7 +8752,7 @@
 8751;114;19;248;sea;true;ocean;6
 8752;114;20;236;sea;false;ocean;0
 8753;114;21;244;sea;false;ocean;0
-8754;114;23;232;sea;false;ocean;0
+8754;114;23;232;sea;true;ocean;0
 8755;114;27;236;sea;false;ocean;0
 8756;114;28;244;sea;true;ocean;0
 8757;114;29;232;sea;true;ocean;0
@@ -8775,7 +8775,7 @@
 8774;115;19;232;sea;true;ocean;0
 8775;115;20;240;sea;false;ocean;0
 8776;115;21;248;sea;false;ocean;0
-8777;115;23;236;sea;false;ocean;0
+8777;115;23;236;sea;true;ocean;0
 8778;115;27;240;sea;false;ocean;0
 8779;115;28;248;sea;false;ocean;0
 8780;115;29;236;sea;true;ocean;0
@@ -8798,7 +8798,7 @@
 8797;116;19;236;sea;true;ocean;0
 8798;116;20;244;sea;false;ocean;0
 8799;116;22;232;sea;false;ocean;0
-8800;116;23;240;sea;false;ocean;0
+8800;116;23;240;sea;true;ocean;0
 8801;116;27;244;sea;false;ocean;0
 8802;116;28;232;sea;false;ocean;0
 8803;116;29;240;sea;true;ocean;0
@@ -8816,14 +8816,14 @@
 8815;117;6;236;sea;true;ocean;0
 8816;117;8;244;sea;false;ocean;0
 8817;117;10;232;sea;false;ocean;0
-8818;117;12;240;sea;false;ocean;0
+8818;117;12;240;sea;true;ocean;0
 8819;117;14;248;sea;true;ocean;0
 8820;117;15;236;sea;false;ocean;0
 8821;117;16;244;sea;false;ocean;0
 8822;117;19;240;sea;true;ocean;0
 8823;117;20;248;sea;false;ocean;0
 8824;117;22;236;sea;false;ocean;0
-8825;117;23;244;sea;false;ocean;0
+8825;117;23;244;sea;true;ocean;0
 8826;117;25;240;sea;false;ocean;0
 8827;117;27;248;sea;false;ocean;0
 8828;117;28;236;sea;false;ocean;0
@@ -8915,7 +8915,7 @@
 8914;121;6;232;sea;true;ocean;0
 8915;121;8;240;sea;false;ocean;0
 8916;121;10;248;sea;false;ocean;0
-8917;121;12;236;sea;false;ocean;0
+8917;121;12;236;sea;true;ocean;0
 8918;121;14;244;sea;true;ocean;0
 8919;121;15;232;sea;false;ocean;0
 8920;121;16;240;sea;true;ocean;0

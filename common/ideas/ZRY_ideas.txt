@@ -17,7 +17,6 @@ ideas = {
 			modifier = {
 				interest_rate_multiplier_modifier = -0.35
 				tax_gain_multiplier_modifier = 0.06
-				interest_rate_multiplier_modifier = -0.10
 				stability_factor = 0.04
 			}
 		}
@@ -113,7 +112,7 @@ ideas = {
 			modifier = {
 				navy_submarine_attack_factor = 0.15
 				navy_submarine_detection_factor = 0.12
-				sub_visibility = -0.10
+				naval_torpedo_reveal_chance_factor = -0.10
 				naval_retreat_speed = 0.10
 			}
 		}
