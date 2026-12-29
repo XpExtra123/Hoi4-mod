@@ -67,18 +67,18 @@
  # Events
 
  # MD Politics View Party Names (dot-syntax) & First Schedule Descriptions
- VNS.conservatism:0 "£generic_conservatism_small (NAP) - National Alliance Party"
- VNS.conservatism_desc:0 "(Liberal Conservatism) - National Alliance Party (NAP)\n\nVennsa's principal center-right party, campaigning on fiscal deregulation, hawkish Pacific defense, and economic sovereignty."
- VNS.liberalism:0 "£generic_liberalism_small (DUP) - Democratic Union Party"
- VNS.liberalism_desc:0 "(Green Liberalism) - Democratic Union Party (DUP)\n\nA centrist, technocratic party advocating technology independence, renewable energy expansion, free trade, and modern governance."
- VNS.socialism:0 "£generic_socialism_small (SDL) - Social Democratic League"
- VNS.socialism_desc:0 "(Social Democracy) - Social Democratic League (SDL)\n\nVennsa's flagship center-left party, emphasizing economic equity, labor and education, social security, and Sovereign Power Act energy independence."
- VNS.anarchist_communism:0 "£generic_anarchist_communism_small (PDF) - People's Democratic Front"
- VNS.anarchist_communism_desc:0 "(Democratic Socialism) - People's Democratic Front (PDF)\n\nA left-wing movement calling for military demobilization, wealth redistribution, and full nationalization of PMEC and VSC."
- VNS.Neutral_conservatism:0 "£generic_Neutral_conservatism_small (PRA) - Pacific Regional Alliance"
- VNS.Neutral_conservatism_desc:0 "(Classical Conservatism) - Pacific Regional Alliance (PRA)\n\nA regionalist conservative coalition focused on global trade reform, foreign direct investment, skilled immigration reform, and economic security."
- VNS.Nat_Populism:0 "£generic_Nat_Populism_small (VFP) - Vennsa First Party"
- VNS.Nat_Populism_desc:0 "(Right-Wing Populism) - Vennsa First Party (VFP)\n\nA sovereign-nativist party favoring economic protectionism, anti-globalist securitization, and strict immigration controls."
+ VNS.conservatism:0 "£generic_conservatism_small NAP - National Alliance Party"
+ VNS.conservatism_desc:0 "Liberal Conservatism - National Alliance Party\n\nVennsa's principal center-right party, campaigning on fiscal deregulation, hawkish Pacific defense, and economic sovereignty."
+ VNS.liberalism:0 "£generic_liberalism_small DUP - Democratic Union Party"
+ VNS.liberalism_desc:0 "Green Liberalism - Democratic Union Party\n\nA centrist, technocratic party advocating technology independence, renewable energy expansion, free trade, and modern governance."
+ VNS.socialism:0 "£generic_socialism_small SDL - Social Democratic League"
+ VNS.socialism_desc:0 "Social Democracy - Social Democratic League\n\nVennsa's flagship center-left party, emphasizing economic equity, labor and education, social security, and Sovereign Power Act energy independence."
+ VNS.anarchist_communism:0 "£generic_anarchist_communism_small PDF - People's Democratic Front"
+ VNS.anarchist_communism_desc:0 "Democratic Socialism - People's Democratic Front\n\nA left-wing movement calling for military demobilization, wealth redistribution, and full nationalization of PMEC and VSC."
+ VNS.Neutral_conservatism:0 "£generic_Neutral_conservatism_small PRA - Pacific Regional Alliance"
+ VNS.Neutral_conservatism_desc:0 "Classical Conservatism - Pacific Regional Alliance\n\nA regionalist conservative coalition focused on global trade reform, foreign direct investment, skilled immigration reform, and economic security."
+ VNS.Nat_Populism:0 "£generic_Nat_Populism_small VFP - Vennsa First Party"
+ VNS.Nat_Populism_desc:0 "Right-Wing Populism - Vennsa First Party\n\nA sovereign-nativist party favoring economic protectionism, anti-globalist securitization, and strict immigration controls."
 
  # Tribute Idea
  VNS_tribute:0 "Vennsan Economic Tribute"

@@ -2,7 +2,7 @@ characters = {
 	# === Army & Joint Command (Anglo / Hispanic / Filipino / East & SE Asian heritage) ===
 	VNS_arthur_kensford = {
 		name = "Arthur Kensford"
-		portraits = { army = { large = "gfx/leaders/generic_generals/north_america/north_america_general_1.dds" } }
+		portraits = { army = { large = "gfx/leaders/VNS/vns_general_1.dds" } }
 		advisor = {
 			slot = army_chief
 			idea_token = VNS_arthur_kensford
@@ -88,7 +88,7 @@ characters = {
 	}
 	VNS_david_callahan = {
 		name = "David Callahan"
-		portraits = { army = { large = "gfx/leaders/generic_generals/north_america/north_america_general_4.dds" } }
+		portraits = { army = { large = "gfx/leaders/VNS/vns_general_4.dds" } }
 		advisor = {
 			slot = high_command
 			idea_token = VNS_david_callahan
@@ -164,7 +164,7 @@ characters = {
 	}
 	VNS_graham_whitaker = {
 		name = "Graham Whitaker"
-		portraits = { navy = { large = "gfx/leaders/generic_admirals/north_america/north_america_admiral_1.dds" } }
+		portraits = { navy = { large = "gfx/leaders/VNS/vns_admiral_1.dds" } }
 		navy_leader = {
 			traits = { seawolf silent_hunter }
 			skill = 2
@@ -225,7 +225,7 @@ characters = {
 	}
 	VNS_diego_herrera = {
 		name = "Diego Herrera"
-		portraits = { army = { large = "gfx/leaders/COL/Carlos_Eduardo_Bueno_Vargas.dds" } }
+		portraits = { army = { large = "gfx/leaders/VNS/vns_air_commander_1.dds" } }
 		advisor = {
 			slot = high_command
 			idea_token = VNS_diego_herrera

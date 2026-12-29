@@ -645,7 +645,7 @@ capital = 1267
 
 		# Gen 2 Modified CVA-01 Fleet Carrier (RZS Al-Fateh, 1973-2004, steam catapults)
 		create_equipment_variant = {
-			name = "Al-Fateh Class (Mod CVA-01)"
+			name = "Al-Fateh Class"
 			type = carrier_hull_2
 			name_group = ZRY_CV_HISTORICAL
 			parent_version = 0
@@ -670,7 +670,7 @@ capital = 1267
 
 		# Gen 3 Indigenous 62,000t Conventional Steam CATOBAR Carrier (CV-1 RZS Zaraya, laid down 1998)
 		create_equipment_variant = {
-			name = "Zaraya Class (CV-1)"
+			name = "Zaraya Class"
 			type = carrier_hull_3
 			name_group = ZRY_CV_HISTORICAL
 			parent_version = 0

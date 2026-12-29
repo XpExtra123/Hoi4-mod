@@ -5,7 +5,7 @@ units = {
 		task_force = {
 			name = "Carrier Strike Group One"
 			location = 16644
-			ship = { name = "RZS Al-Fateh" definition = carrier equipment = { carrier_hull_2 = { amount = 1 owner = ZRY version_name = "Al-Fateh Class (Mod CVA-01)" } } }
+			ship = { name = "RZS Al-Fateh" definition = carrier equipment = { carrier_hull_2 = { amount = 1 owner = ZRY version_name = "Al-Fateh Class" } } }
 			ship = { name = "RZS Samudra" definition = helicopter_operator equipment = { helicopter_operator_hull_2 = { amount = 1 owner = ZRY version_name = "Samudra Class" } } }
 			ship = { name = "RZS Barakat" definition = helicopter_operator equipment = { helicopter_operator_hull_2 = { amount = 1 owner = ZRY version_name = "Samudra Class" } } }
 			ship = { name = "RZS Samiya" definition = destroyer equipment = { destroyer_hull_3 = { amount = 1 owner = ZRY version_name = "Samiya Class" } } }
@@ -28,7 +28,7 @@ units = {
 			ship = { name = "RZS Mirpur" definition = frigate equipment = { frigate_hull_3 = { amount = 1 owner = ZRY version_name = "Gondwana Class" } } }
 		}
 		task_force = {
-			name = "Subsurface Command (Al-Bahr Flotilla)"
+			name = "Subsurface Command - Al-Bahr Flotilla"
 			location = 16644
 			ship = { name = "RZS Al-Bahr" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
 			ship = { name = "RZS Makara" definition = attack_submarine equipment = { attack_submarine_hull_3 = { amount = 1 owner = ZRY version_name = "Al-Bahr Class" } } }
@@ -90,9 +90,9 @@ instant_effect = {
 		equipment = {
 			type = carrier_hull_3
 			creator = "ZRY"
-			version_name = "Zaraya Class (CV-1)"
+			version_name = "Zaraya Class"
 		}
-		name = "RZS Zaraya (CV-1)"
+		name = "RZS Zaraya"
 		requested_factories = 8
 		progress = 0.35
 		amount = 1

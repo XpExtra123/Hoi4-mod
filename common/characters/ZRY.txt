@@ -45,7 +45,7 @@ characters = {
 	}
 	ZRY_adm_alistair_sinclair = {
 		name = "Alistair Sinclair"
-		portraits = { navy = { large = "gfx/leaders/generic_admirals/europe/europe_admiral_1.dds" } }
+		portraits = { navy = { large = "gfx/leaders/ZRY/zry_admiral_sinclair.dds" } }
 		navy_leader = {
 			traits = { spotter blockade_runner ZRY_lean_manned_automation }
 			skill = 3
@@ -102,7 +102,7 @@ characters = {
 	}
 	ZRY_gen_javed_al_harbi = {
 		name = "Javed Al-Harbi"
-		portraits = { army = { large = "gfx/leaders/generic_generals/middle_east/middle_east_general_1.dds" } }
+		portraits = { army = { large = "gfx/leaders/ZRY/zry_general_al_harbi.dds" } }
 		advisor = {
 			slot = high_command
 			idea_token = ZRY_gen_javed_al_harbi
@@ -245,7 +245,7 @@ characters = {
 	}
 	ZRY_sci_cryo_space = {
 		name = "Dr. Tahira Al-Aziz"
-		portraits = { civilian = { large = "gfx/leaders/generic_politicians/white_female_010.dds" } }
+		portraits = { civilian = { large = "gfx/leaders/ZRY/zry_advisor_wf10.dds" } }
 		scientist = { traits = { scientist_trait_space_specialist } skills = { specialization_air = 2 } }
 	}
 	ZRY_sci_kharif_gan = {

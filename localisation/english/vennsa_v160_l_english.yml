@@ -1,17 +1,17 @@
 ﻿l_english:
  # === Interactive Parliament GUI v1.6.0 ===
- VNS_PARL_SDL_BAR_TT:0 "§RSocial Democratic League (SDL)§!: [?VNS_seats_sdl] / 200 seats in the National Assembly."
- VNS_PARL_NAP_BAR_TT:0 "§BNational Alliance Party (NAP)§!: [?VNS_seats_nap] / 200 seats in the National Assembly."
- VNS_PARL_DUP_BAR_TT:0 "§YDemocratic Union Party (DUP)§!: [?VNS_seats_dup] / 200 seats in the National Assembly."
- VNS_PARL_PRA_BAR_TT:0 "§CPacific Regional Alliance (PRA)§!: [?VNS_seats_pra] / 200 seats in the National Assembly."
- VNS_PARL_VFP_BAR_TT:0 "§OVennsa First Party (VFP)§!: [?VNS_seats_vfp] / 200 seats in the National Assembly."
- VNS_PARL_PDF_BAR_TT:0 "§OPeople's Democratic Front (PDF)§!: [?VNS_seats_pdf] / 200 seats in the National Assembly."
+ VNS_PARL_SDL_BAR_TT:0 "§RSocial Democratic League§!: [?VNS_seats_sdl] / 200 seats in the National Assembly."
+ VNS_PARL_NAP_BAR_TT:0 "§BNational Alliance Party§!: [?VNS_seats_nap] / 200 seats in the National Assembly."
+ VNS_PARL_DUP_BAR_TT:0 "§YDemocratic Union Party§!: [?VNS_seats_dup] / 200 seats in the National Assembly."
+ VNS_PARL_PRA_BAR_TT:0 "§CPacific Regional Alliance§!: [?VNS_seats_pra] / 200 seats in the National Assembly."
+ VNS_PARL_VFP_BAR_TT:0 "§OVennsa First Party§!: [?VNS_seats_vfp] / 200 seats in the National Assembly."
+ VNS_PARL_PDF_BAR_TT:0 "§OPeople's Democratic Front§!: [?VNS_seats_pdf] / 200 seats in the National Assembly."
  VNS_BTN_WHIP_COALITION:0 "Whip Floor"
- VNS_BTN_WHIP_COALITION_TT:0 "§YWhip Coalition Floor§!\nCosts §R25 Political Power§! (90-day cooldown).\nBoosts Cabinet Confidence by §G+8%§! and Stability by §G+1.0%§!."
+ VNS_BTN_WHIP_COALITION_TT:0 "§YWhip Coalition Floor§!\nCosts §R25 Political Power§!, 90-day cooldown.\nBoosts Cabinet Confidence by §G+8%§! and Stability by §G+1.0%§!."
  VNS_BTN_COMMITTEE_DEAL:0 "Committee Deal"
- VNS_BTN_COMMITTEE_DEAL_TT:0 "§YConcede Committee Chairmanship§!\nCosts §R$3B Treasury§! (120-day cooldown).\nSecures §G+3 Coalition Seats§! and §G+5% Cabinet Confidence§!."
+ VNS_BTN_COMMITTEE_DEAL_TT:0 "§YConcede Committee Chairmanship§!\nCosts §R$3B Treasury§!, 120-day cooldown.\nSecures §G+3 Coalition Seats§! and §G+5% Cabinet Confidence§!."
  VNS_BTN_CONFIDENCE_VOTE:0 "Confidence Vote"
- VNS_BTN_CONFIDENCE_VOTE_TT:0 "§YCall Article 72 Confidence Motion§!\nCosts §R40 Political Power§! (180-day cooldown).\nIf Coalition Seats >= 101: §G+14% Confidence§!, §G+3% Stability§!, and §G+65 PP§!.\nIf under 101 seats: triggers an immediate §RSnap Election§!."
+ VNS_BTN_CONFIDENCE_VOTE_TT:0 "§YCall Article 72 Confidence Motion§!\nCosts §R40 Political Power§!, 180-day cooldown.\nIf Coalition Seats >= 101: §G+14% Confidence§!, §G+3% Stability§!, and §G+65 PP§!.\nIf under 101 seats: triggers an immediate §RSnap Election§!."
  VNS_PARL_STATUS_FOOTER:0 "§gWarning: Majority under 101 seats or Confidence under 35% triggers Article 72 No-Confidence!§!"
 
  # === Article 72 & 75-Day Grain Reserve Blockade Crises ===

@@ -31,7 +31,7 @@
 
  # Game Rules
  VNS_AI_BEHAVIOR:0 "@VNS Republic of Vennsa"
- RULE_OPTION_VNS_HISTORICAL:0 "Historical (First Schedule and GSPA)"
+ RULE_OPTION_VNS_HISTORICAL:0 "Historical: First Schedule and GSPA"
  RULE_OPTION_VNS_HISTORICAL_DESC:0 "Vennsa follows its historical democratic balance between NAP, SDL, and DUP, builds its carrier and submarine fleet, and founds the GSPA."
  RULE_OPTION_VNS_NAP_HAWKISH:0 "NAP Conservative Deterrence"
  RULE_OPTION_VNS_NAP_HAWKISH_DESC:0 "Vennsa favors National Alliance Party fiscal discipline and hawkish Pacific deterrence."
