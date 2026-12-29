@@ -1,0 +1,324 @@
+# Republic of Vennsa - VSIS, NSD & ONA Covert Operations
+
+VNS_op_nine_dash_monitor = {
+	icon = GFX_vns_op_nine_dash
+	map_icon = GFX_vns_op_nine_dash_map
+	name = VNS_op_nine_dash_monitor
+	desc = VNS_op_nine_dash_monitor_desc
+	priority = 1
+
+	days = 55
+	network_strength = 45
+	operatives = 2
+
+	visible = {
+		original_tag = VNS
+		num_of_operatives > 0
+		network_national_coverage = {
+			target = FROM
+			value > 0
+		}
+		FROM = {
+			OR = {
+				original_tag = CHI
+				original_tag = SOV
+				original_tag = NKO
+			}
+		}
+	}
+
+	available = {
+		FROM = {
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	equipment = {
+		civilian_factories = {
+			amount = 1
+			days = 15
+		}
+	}
+
+	risk_chance = 0.15
+	experience = 2.5
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+
+	outcome_execute = {
+		ROOT = {
+			navy_experience = 25
+			add_intel = {
+				target = FROM
+				navy_intel = 20
+				airforce_intel = 10
+			}
+			add_timed_idea = { idea = VNS_op_maritime_tracking_idea days = 180 }
+		}
+	}
+
+	outcome_potential = {
+		ROOT = {
+			navy_experience = 25
+			add_timed_idea = { idea = VNS_op_maritime_tracking_idea days = 180 }
+		}
+	}
+
+	phases = {
+		infiltration_submarine = { base = 40 }
+		infiltration_diplomatic = { base = 35 }
+		infiltration_border = { base = 25 }
+	}
+	phases = {
+		capture_cyphers_bribe = { base = 35 }
+		capture_cyphers_smuggle = { base = 35 }
+		capture_cyphers_reverse_engineer = { base = 30 }
+	}
+	phases = {
+		exfiltration_submarine_pickup = { base = 40 }
+		exfiltration_air_pickup = { base = 30 }
+		exfiltration_go_to_ground = { base = 30 }
+	}
+}
+
+VNS_op_protect_vsc_ip = {
+	icon = GFX_vns_op_vsc_ip
+	map_icon = GFX_vns_op_vsc_ip_map
+	name = VNS_op_protect_vsc_ip
+	desc = VNS_op_protect_vsc_ip_desc
+	priority = 2
+
+	days = 60
+	network_strength = 50
+	operatives = 2
+
+	visible = {
+		original_tag = VNS
+		num_of_operatives > 0
+		network_national_coverage = {
+			target = FROM
+			value > 0
+		}
+		FROM = {
+			NOT = { original_tag = VNS }
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	available = {
+		FROM = {
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	equipment = {
+		civilian_factories = {
+			amount = 2
+			days = 15
+		}
+	}
+
+	risk_chance = 0.18
+	experience = 2.5
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+
+	outcome_execute = {
+		ROOT = {
+			add_timed_idea = { idea = VNS_vsc_ip_shield_idea days = 210 }
+			add_intel = {
+				target = FROM
+				civilian_intel = 20
+			}
+			add_political_power = 25
+		}
+	}
+
+	outcome_potential = {
+		ROOT = {
+			add_timed_idea = { idea = VNS_vsc_ip_shield_idea days = 210 }
+			add_political_power = 25
+		}
+	}
+
+	phases = {
+		infiltration_diplomatic = { base = 50 }
+		infiltration_border = { base = 30 }
+		infiltration_submarine = { base = 20 }
+	}
+	phases = {
+		fake_intel_utilize_double_agents = { base = 40 }
+		fake_intel_plant_evidence = { base = 35 }
+		capture_cyphers_reverse_engineer = { base = 25 }
+	}
+	phases = {
+		exfiltration_go_to_ground = { base = 50 }
+		exfiltration_border = { base = 30 }
+		exfiltration_air_pickup = { base = 20 }
+	}
+}
+
+VNS_op_gspa_counter_disinfo = {
+	icon = GFX_vns_op_counter_disinfo
+	map_icon = GFX_vns_op_counter_disinfo_map
+	name = VNS_op_gspa_counter_disinfo
+	desc = VNS_op_gspa_counter_disinfo_desc
+	priority = 3
+
+	days = 50
+	network_strength = 40
+	operatives = 2
+
+	visible = {
+		original_tag = VNS
+		num_of_operatives > 0
+		network_national_coverage = {
+			target = FROM
+			value > 0
+		}
+		FROM = {
+			OR = {
+				original_tag = CHI
+				original_tag = SOV
+				original_tag = NKO
+				original_tag = PER
+			}
+		}
+	}
+
+	available = {
+		FROM = {
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	equipment = {
+		civilian_factories = {
+			amount = 1
+			days = 10
+		}
+	}
+
+	risk_chance = 0.12
+	experience = 2.0
+	outcome_extra_chance = 0.30
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+
+	outcome_execute = {
+		ROOT = {
+			add_stability = 0.03
+			add_political_power = 35
+			add_timed_idea = { idea = VNS_counter_disinfo_idea days = 180 }
+		}
+	}
+
+	outcome_potential = {
+		ROOT = {
+			add_stability = 0.03
+			add_political_power = 35
+			add_timed_idea = { idea = VNS_counter_disinfo_idea days = 180 }
+		}
+	}
+
+	phases = {
+		infiltration_diplomatic = { base = 55 }
+		infiltration_border = { base = 45 }
+	}
+	phases = {
+		fake_intel_press_releases = { base = 40 }
+		fake_intel_deliberate_leaks = { base = 35 }
+		fake_intel_utilize_double_agents = { base = 25 }
+	}
+	phases = {
+		exfiltration_go_to_ground = { base = 55 }
+		exfiltration_border = { base = 45 }
+	}
+}
+
+VNS_op_pacific_cable_tap = {
+	icon = GFX_vns_op_cable_tap
+	map_icon = GFX_vns_op_cable_tap_map
+	name = VNS_op_pacific_cable_tap
+	desc = VNS_op_pacific_cable_tap_desc
+	priority = 4
+
+	days = 70
+	network_strength = 60
+	operatives = 2
+
+	visible = {
+		original_tag = VNS
+		num_of_operatives > 0
+		network_national_coverage = {
+			target = FROM
+			value > 0
+		}
+		FROM = {
+			NOT = { original_tag = VNS }
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	available = {
+		FROM = {
+			NOT = { is_in_faction_with = ROOT }
+		}
+	}
+
+	equipment = {
+		civilian_factories = {
+			amount = 2
+			days = 20
+		}
+	}
+
+	risk_chance = 0.22
+	experience = 3.0
+	outcome_extra_chance = 0.25
+	risk_modifiers = { operation_risk }
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+
+	outcome_execute = {
+		ROOT = {
+			add_intel = {
+				target = FROM
+				civilian_intel = 18
+				army_intel = 15
+				navy_intel = 18
+				airforce_intel = 15
+			}
+			navy_experience = 15
+			air_experience = 15
+			add_tech_bonus = { name = VNS_cable_sigint bonus = 0.35 uses = 1 category = CAT_electronics }
+		}
+	}
+
+	outcome_potential = {
+		ROOT = {
+			navy_experience = 15
+			air_experience = 15
+			add_tech_bonus = { name = VNS_cable_sigint bonus = 0.35 uses = 1 category = CAT_electronics }
+		}
+	}
+
+	phases = {
+		infiltration_submarine = { base = 60 }
+		infiltration_diplomatic = { base = 40 }
+	}
+	phases = {
+		capture_cyphers_reverse_engineer = { base = 45 }
+		capture_cyphers_smuggle = { base = 30 }
+		capture_cyphers_bribe = { base = 25 }
+	}
+	phases = {
+		exfiltration_submarine_pickup = { base = 65 }
+		exfiltration_go_to_ground = { base = 35 }
+	}
+}

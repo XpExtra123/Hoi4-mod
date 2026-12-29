@@ -24,3 +24,26 @@ entity = {
 	name = "vns_southwall_segment_entity"
 	pdxmesh = "vns_southwall_mesh"
 }
+
+# Kalon One (545m Supertall Tower in Kalon City, state 1251)
+entity = {
+	name = "vns_kalon_one_entity"
+	pdxmesh = "empirestate_mesh"
+	scale = 0.24
+}
+
+# Lady Vennsa Harbor Monument (Kalon Bay Promontory, state 1251)
+entity = {
+	name = "vns_lady_vennsa_entity"
+	pdxmesh = "landmark_statue_of_liberty_mesh"
+	default_state = "idle"
+	state = { name = "idle" }
+	scale = 0.052
+}
+
+# Joint Point Command (JPC) Naval & Joint HQ (Port Veridia, Harper Island, state 1266)
+entity = {
+	name = "vns_jpc_hq_entity"
+	pdxmesh = "vns_jpc_hq_mesh"
+	scale = 0.72
+}

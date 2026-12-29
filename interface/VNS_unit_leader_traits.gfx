@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = { name = "GFX_trait_VNS_southwall_garrison_specialist" texturefile = "gfx/interface/traits/vns/VNS_southwall_garrison_specialist.dds" }
+	spriteType = { name = "GFX_trait_VNS_amphibious_interoperability" texturefile = "gfx/interface/traits/vns/VNS_amphibious_interoperability.dds" }
+	spriteType = { name = "GFX_trait_VNS_carrier_strike_tactician" texturefile = "gfx/interface/traits/vns/VNS_carrier_strike_tactician.dds" }
+	spriteType = { name = "GFX_trait_VNS_pacific_air_sea_doctrine" texturefile = "gfx/interface/traits/vns/VNS_pacific_air_sea_doctrine.dds" }
+}

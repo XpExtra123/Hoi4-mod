@@ -5,8 +5,22 @@ set_leader_VNS = {
 			add_to_variable = { conservatism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "NAP Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "David Ryan"
+				desc = "POLITICS_VNS_DAVID_RYAN_DESC"
+				picture = "gfx/leaders/generic_politicians/white_008.dds"
+				ideology = conservatism
+				traits = { western_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { conservatism_leader = 1 } }
+			add_to_variable = { conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Claire Holloway"
+				desc = "POLITICS_VNS_CLAIRE_HOLLOWAY_DESC"
+				picture = "gfx/leaders/generic_politicians/white_female_007.dds"
 				ideology = conservatism
 				traits = { western_conservatism }
 			}
@@ -20,8 +34,22 @@ set_leader_VNS = {
 			add_to_variable = { liberalism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "DUP Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "Marcus Tan"
+				desc = "POLITICS_VNS_MARCUS_TAN_DESC"
+				picture = "gfx/leaders/generic_politicians/eastasian_005.dds"
+				ideology = liberalism
+				traits = { western_liberalism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { liberalism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { liberalism_leader = 1 } }
+			add_to_variable = { liberalism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Sofia Delgado"
+				desc = "POLITICS_VNS_SOFIA_DELGADO_DESC"
+				picture = "gfx/leaders/generic_politicians/latin_female_004.dds"
 				ideology = liberalism
 				traits = { western_liberalism }
 			}
@@ -35,8 +63,22 @@ set_leader_VNS = {
 			add_to_variable = { socialism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "SDL Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "Elena Navarro"
+				desc = "POLITICS_VNS_ELENA_NAVARRO_DESC"
+				picture = "gfx/leaders/generic_politicians/latin_female_002.dds"
+				ideology = socialism
+				traits = { western_socialism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { socialism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { socialism_leader = 1 } }
+			add_to_variable = { socialism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Kenji Takahashi"
+				desc = "POLITICS_VNS_KENJI_TAKAHASHI_DESC"
+				picture = "gfx/leaders/generic_politicians/eastasian_012.dds"
 				ideology = socialism
 				traits = { western_socialism }
 			}
@@ -50,8 +92,22 @@ set_leader_VNS = {
 			add_to_variable = { anarchist_communism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "PDF Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "Mina Sato"
+				desc = "POLITICS_VNS_MINA_SATO_DESC"
+				picture = "gfx/leaders/generic_politicians/eastasian_female_004.dds"
+				ideology = anarchist_communism
+				traits = { emerging_anarchist_communism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { anarchist_communism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { anarchist_communism_leader = 1 } }
+			add_to_variable = { anarchist_communism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Mateo Villanueva"
+				desc = "POLITICS_VNS_MATEO_VILLANUEVA_DESC"
+				picture = "gfx/leaders/generic_politicians/southeastasian_011.dds"
 				ideology = anarchist_communism
 				traits = { emerging_anarchist_communism }
 			}
@@ -65,8 +121,22 @@ set_leader_VNS = {
 			add_to_variable = { Neutral_conservatism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "PRA Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "Victor Morales"
+				desc = "POLITICS_VNS_VICTOR_MORALES_DESC"
+				picture = "gfx/leaders/generic_politicians/latin_009.dds"
+				ideology = Neutral_conservatism
+				traits = { neutrality_Neutral_conservatism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Neutral_conservatism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { Neutral_conservatism_leader = 1 } }
+			add_to_variable = { Neutral_conservatism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Raymond Lim"
+				desc = "POLITICS_VNS_RAYMOND_LIM_DESC"
+				picture = "gfx/leaders/generic_politicians/southeastasian_006.dds"
 				ideology = Neutral_conservatism
 				traits = { neutrality_Neutral_conservatism }
 			}
@@ -80,8 +150,22 @@ set_leader_VNS = {
 			add_to_variable = { Nat_Populism_leader = 1 }
 			hidden_effect = { kill_country_leader = yes }
 			create_country_leader = {
-				name = "VFP Leader (TBD)"
-				picture = "gfx/leaders/leader_unknown.dds"
+				name = "Hector Vance"
+				desc = "POLITICS_VNS_HECTOR_VANCE_DESC"
+				picture = "gfx/leaders/generic_politicians/white_019.dds"
+				ideology = Nat_Populism
+				traits = { nationalist_Nat_Populism }
+			}
+			if = { limit = { has_country_flag = do_not_retire } subtract_from_variable = { Nat_Populism_leader = 1 } }
+			set_temp_variable = { b = 1 }
+		}
+		else_if = { limit = { check_variable = { Nat_Populism_leader = 1 } }
+			add_to_variable = { Nat_Populism_leader = 1 }
+			hidden_effect = { kill_country_leader = yes }
+			create_country_leader = {
+				name = "Daniela Cruz"
+				desc = "POLITICS_VNS_DANIELA_CRUZ_DESC"
+				picture = "gfx/leaders/generic_politicians/latin_female_006.dds"
 				ideology = Nat_Populism
 				traits = { nationalist_Nat_Populism }
 			}

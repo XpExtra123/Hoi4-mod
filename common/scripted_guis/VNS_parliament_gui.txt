@@ -4,5 +4,66 @@ scripted_gui = {
 		window_name = "vns_national_assembly_ui"
 		ai_enabled = { always = no }
 		visible = { original_tag = VNS }
+
+		properties = {
+			vns_parl_bar_sdl_icon = { frame = VNS_bar_sdl }
+			vns_parl_bar_nap_icon = { frame = VNS_bar_nap }
+			vns_parl_bar_dup_icon = { frame = VNS_bar_dup }
+			vns_parl_bar_pra_icon = { frame = VNS_bar_pra }
+			vns_parl_bar_vfp_icon = { frame = VNS_bar_vfp }
+			vns_parl_bar_pdf_icon = { frame = VNS_bar_pdf }
+		}
+
+		triggers = {
+			vns_btn_whip_coalition_click_enabled = {
+				has_political_power > 24
+				NOT = { has_country_flag = vns_parl_whip_cd }
+			}
+			vns_btn_committee_deal_click_enabled = {
+				check_variable = { treasury > 2.9 }
+				NOT = { has_country_flag = vns_parl_comm_cd }
+			}
+			vns_btn_confidence_vote_click_enabled = {
+				has_political_power > 39
+				NOT = { has_country_flag = vns_parl_conf_cd }
+			}
+		}
+
+		effects = {
+			vns_btn_whip_coalition_click = {
+				add_political_power = -25
+				set_country_flag = { flag = vns_parl_whip_cd days = 90 value = 1 }
+				add_to_variable = { VNS_gov_confidence = 8 }
+				clamp_variable = { var = VNS_gov_confidence min = 10 max = 100 }
+				add_stability = 0.01
+				VNS_recalc_parliament_bars = yes
+			}
+			vns_btn_committee_deal_click = {
+				set_temp_variable = { treasury_change = -3 }
+				modify_treasury_effect = yes
+				set_country_flag = { flag = vns_parl_comm_cd days = 120 value = 1 }
+				add_to_variable = { VNS_coalition_seats = 3 }
+				clamp_variable = { var = VNS_coalition_seats min = 60 max = 165 }
+				add_to_variable = { VNS_gov_confidence = 5 }
+				clamp_variable = { var = VNS_gov_confidence min = 10 max = 100 }
+				VNS_recalc_parliament_bars = yes
+			}
+			vns_btn_confidence_vote_click = {
+				add_political_power = -40
+				set_country_flag = { flag = vns_parl_conf_cd days = 180 value = 1 }
+				if = {
+					limit = { check_variable = { VNS_coalition_seats > 100 } }
+					add_to_variable = { VNS_gov_confidence = 14 }
+					clamp_variable = { var = VNS_gov_confidence min = 10 max = 100 }
+					add_stability = 0.03
+					add_political_power = 65
+				}
+				else = {
+					add_stability = -0.04
+					country_event = { id = vns_events.79 days = 2 }
+				}
+				VNS_recalc_parliament_bars = yes
+			}
+		}
 	}
 }

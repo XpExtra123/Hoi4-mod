@@ -11,7 +11,7 @@ characters = {
 			ai_will_do = { factor = 1.5 }
 		}
 		field_marshal = {
-			traits = { organizer logistics_wizard defensive_doctrine }
+			traits = { organizer logistics_wizard defensive_doctrine VNS_southwall_garrison_specialist }
 			skill = 3
 			attack_skill = 2
 			defense_skill = 3
@@ -42,7 +42,7 @@ characters = {
 		name = "Kenji Kaneshiro"
 		portraits = { army = { large = "gfx/leaders/generic_generals/japan/japanese_general_1.dds" } }
 		corps_commander = {
-			traits = { naval_invader trait_cautious commando }
+			traits = { naval_invader trait_cautious commando VNS_amphibious_interoperability }
 			skill = 3
 			attack_skill = 3
 			defense_skill = 2
@@ -142,7 +142,7 @@ characters = {
 			ai_will_do = { factor = 1.5 }
 		}
 		navy_leader = {
-			traits = { superior_tactician fleet_protector }
+			traits = { superior_tactician fleet_protector VNS_pacific_air_sea_doctrine }
 			skill = 3
 			attack_skill = 3
 			defense_skill = 3
@@ -154,7 +154,7 @@ characters = {
 		name = "Haruto Endo"
 		portraits = { navy = { large = "gfx/leaders/JAP/admirals/adm_Shukaku_Komuta.dds" } }
 		navy_leader = {
-			traits = { air_controller aviation_enthusiast }
+			traits = { air_controller aviation_enthusiast VNS_carrier_strike_tactician }
 			skill = 3
 			attack_skill = 3
 			defense_skill = 2

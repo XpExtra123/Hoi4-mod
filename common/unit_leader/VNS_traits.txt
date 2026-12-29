@@ -1,0 +1,44 @@
+leader_traits = {
+	VNS_southwall_garrison_specialist = {
+		type = land
+		gain_xp = { always = no }
+		modifier = {
+			max_dig_in_factor = 0.12
+			fortification_damage = -0.15
+			supply_consumption_factor = -0.06
+		}
+		corps_commander_modifier = {
+			defence = 0.10
+		}
+	}
+
+	VNS_amphibious_interoperability = {
+		type = land
+		gain_xp = { always = no }
+		modifier = {
+			amphibious_invasion = 0.15
+			invasion_preparation = -0.20
+			army_org_factor = 0.05
+		}
+	}
+
+	VNS_carrier_strike_tactician = {
+		type = navy
+		gain_xp = { always = no }
+		modifier = {
+			sortie_efficiency = 0.12
+			carrier_traffic = 0.10
+			naval_coordination = 0.08
+		}
+	}
+
+	VNS_pacific_air_sea_doctrine = {
+		type = navy
+		gain_xp = { always = no }
+		modifier = {
+			screening_efficiency = 0.10
+			naval_detection = 0.12
+			positioning = 0.08
+		}
+	}
+}

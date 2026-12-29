@@ -11040,3 +11040,49 @@ type={
 		}
 	}
 }
+
+type={
+	type="vns_kalon_one_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="vns_kalon_one_entity"
+		position={
+			5588.500 10.400 1232.500
+		}
+		rotation={
+			0.000 18.000 0.000
+		}
+	}
+}
+type={
+	type="vns_lady_vennsa_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="vns_lady_vennsa_entity"
+		position={
+			5587.000 10.100 1239.000
+		}
+		rotation={
+			0.000 125.000 0.000
+		}
+	}
+}
+type={
+	type="vns_jpc_hq_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="vns_jpc_hq_entity"
+		position={
+			5052.500 10.100 1026.500
+		}
+		rotation={
+			0.000 30.000 0.000
+		}
+	}
+}

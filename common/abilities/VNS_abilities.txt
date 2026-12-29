@@ -1,0 +1,67 @@
+ability = {
+	VNS_ability_southwall_bastion = {
+		name = ABILITY_VNS_SOUTHWALL_BASTION
+		desc = ABILITY_VNS_SOUTHWALL_BASTION_DESC
+		icon = GFX_ability_vns_southwall_bastion
+
+		sound_effect = command_power_ability_defensive
+		type = army_leader
+
+		allowed = {
+			is_leading_army_group = no
+			is_border_war = no
+			FROM = { original_tag = VNS }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				FROM = { has_war = yes command_power > 25 }
+				add = 2
+			}
+		}
+
+		cost = 0.25
+		duration = 168
+		cooldown = 120
+
+		unit_modifiers = {
+			defence = 0.18
+			combat_entrenchment = 0.30
+			org_damage_multiplier = -0.25
+		}
+	}
+
+	VNS_ability_jpc_joint_strike = {
+		name = ABILITY_VNS_JPC_JOINT_STRIKE
+		desc = ABILITY_VNS_JPC_JOINT_STRIKE_DESC
+		icon = GFX_ability_vns_jpc_joint_strike
+
+		sound_effect = command_power_ability_offensive
+		type = army_leader
+
+		allowed = {
+			is_leading_army_group = no
+			is_border_war = no
+			FROM = { original_tag = VNS }
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				FROM = { has_war = yes command_power > 25 }
+				add = 2
+			}
+		}
+
+		cost = 0.28
+		duration = 168
+		cooldown = 120
+
+		unit_modifiers = {
+			offence = 0.15
+			breakthrough_factor = 0.20
+			amphibious_invasion = 0.15
+		}
+	}
+}

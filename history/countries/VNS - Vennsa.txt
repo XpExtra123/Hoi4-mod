@@ -110,6 +110,12 @@ capital = 1251 # Kalon City
 	set_variable = { VNS_seats_pdf = 8 }
 	set_variable = { VNS_coalition_seats = 104 }
 	set_variable = { VNS_gov_confidence = 68 }
+set_variable = { VNS_bar_sdl = 34 }
+set_variable = { VNS_bar_nap = 30 }
+set_variable = { VNS_bar_dup = 20 }
+set_variable = { VNS_bar_pra = 9 }
+set_variable = { VNS_bar_vfp = 6 }
+set_variable = { VNS_bar_pdf = 5 }
 	# === End v1.5.0 Parliament ===
 	# === v1.3.0 BoP & Dynamic Modifiers ===
 	set_power_balance = {
@@ -1192,8 +1198,9 @@ capital = 1251 # Kalon City
 	startup_politics = yes
 
 	create_country_leader = {
-		name = "SDL Leader (TBD)"
-		picture = "gfx/leaders/leader_unknown.dds"
+		name = "Elena Navarro"
+		desc = "POLITICS_VNS_ELENA_NAVARRO_DESC"
+		picture = "gfx/leaders/generic_politicians/latin_female_002.dds"
 		ideology = socialism
 		traits = {
 			western_socialism

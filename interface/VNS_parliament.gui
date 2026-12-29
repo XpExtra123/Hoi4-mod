@@ -2,7 +2,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "vns_national_assembly_ui"
 		position = { x = 0 y = 0 }
-		size = { width = 100% height = 175 }
+		size = { width = 100% height = 278 }
 
 		instantTextBoxType = {
 			name = "vns_parl_header"
@@ -16,7 +16,7 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "vns_parl_coalition_line"
-			position = { x = 10 y = 32 }
+			position = { x = 10 y = 30 }
 			font = "hoi_18mbs"
 			text = "VNS_PARL_COALITION_LINE"
 			maxWidth = 460
@@ -26,7 +26,7 @@ guiTypes = {
 
 		instantTextBoxType = {
 			name = "vns_parl_confidence_line"
-			position = { x = 10 y = 54 }
+			position = { x = 10 y = 52 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_CONFIDENCE_LINE"
 			maxWidth = 460
@@ -34,62 +34,164 @@ guiTypes = {
 			format = center
 		}
 
-		# Left column: First Schedule parties (SDL, NAP, DUP)
+		# Left column: First Schedule parties (SDL, NAP, DUP) + colored proportional bars
 		instantTextBoxType = {
 			name = "vns_parl_sdl"
-			position = { x = 18 y = 84 }
+			position = { x = 16 y = 78 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_SDL"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
 		}
+		iconType = {
+			name = "vns_parl_bar_sdl_icon"
+			spriteType = "GFX_vns_parl_bar_sdl"
+			position = { x = 18 y = 98 }
+			pdx_tooltip = VNS_PARL_SDL_BAR_TT
+		}
+
 		instantTextBoxType = {
 			name = "vns_parl_nap"
-			position = { x = 18 y = 108 }
+			position = { x = 16 y = 118 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_NAP"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
 		}
+		iconType = {
+			name = "vns_parl_bar_nap_icon"
+			spriteType = "GFX_vns_parl_bar_nap"
+			position = { x = 18 y = 138 }
+			pdx_tooltip = VNS_PARL_NAP_BAR_TT
+		}
+
 		instantTextBoxType = {
 			name = "vns_parl_dup"
-			position = { x = 18 y = 132 }
+			position = { x = 16 y = 158 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_DUP"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
 		}
+		iconType = {
+			name = "vns_parl_bar_dup_icon"
+			spriteType = "GFX_vns_parl_bar_dup"
+			position = { x = 18 y = 178 }
+			pdx_tooltip = VNS_PARL_DUP_BAR_TT
+		}
 
-		# Right column: Outsider parties (PRA, VFP, PDF)
+		# Right column: Outsider parties (PRA, VFP, PDF) + colored proportional bars
 		instantTextBoxType = {
 			name = "vns_parl_pra"
-			position = { x = 250 y = 84 }
+			position = { x = 252 y = 78 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_PRA"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
 		}
+		iconType = {
+			name = "vns_parl_bar_pra_icon"
+			spriteType = "GFX_vns_parl_bar_pra"
+			position = { x = 254 y = 98 }
+			pdx_tooltip = VNS_PARL_PRA_BAR_TT
+		}
+
 		instantTextBoxType = {
 			name = "vns_parl_vfp"
-			position = { x = 250 y = 108 }
+			position = { x = 252 y = 118 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_VFP"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
 		}
+		iconType = {
+			name = "vns_parl_bar_vfp_icon"
+			spriteType = "GFX_vns_parl_bar_vfp"
+			position = { x = 254 y = 138 }
+			pdx_tooltip = VNS_PARL_VFP_BAR_TT
+		}
+
 		instantTextBoxType = {
 			name = "vns_parl_pdf"
-			position = { x = 250 y = 132 }
+			position = { x = 252 y = 158 }
 			font = "hoi_16mbs"
 			text = "VNS_PARL_PDF"
 			maxWidth = 220
-			maxHeight = 22
+			maxHeight = 20
 			format = left
+		}
+		iconType = {
+			name = "vns_parl_bar_pdf_icon"
+			spriteType = "GFX_vns_parl_bar_pdf"
+			position = { x = 254 y = 178 }
+			pdx_tooltip = VNS_PARL_PDF_BAR_TT
+		}
+
+		# Interactive Coalition Action Buttons (Row at bottom)
+		buttonType = {
+			name = "vns_btn_whip_coalition"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 14 y = 204 }
+			pdx_tooltip = VNS_BTN_WHIP_COALITION_TT
+		}
+		instantTextBoxType = {
+			name = "vns_btn_whip_coalition_txt"
+			position = { x = 14 y = 210 }
+			font = "hoi_16mbs"
+			text = "VNS_BTN_WHIP_COALITION"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "vns_btn_committee_deal"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 168 y = 204 }
+			pdx_tooltip = VNS_BTN_COMMITTEE_DEAL_TT
+		}
+		instantTextBoxType = {
+			name = "vns_btn_committee_deal_txt"
+			position = { x = 168 y = 210 }
+			font = "hoi_16mbs"
+			text = "VNS_BTN_COMMITTEE_DEAL"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "vns_btn_confidence_vote"
+			spriteType = "GFX_generic_button_wide"
+			position = { x = 322 y = 204 }
+			pdx_tooltip = VNS_BTN_CONFIDENCE_VOTE_TT
+		}
+		instantTextBoxType = {
+			name = "vns_btn_confidence_vote_txt"
+			position = { x = 322 y = 210 }
+			font = "hoi_16mbs"
+			text = "VNS_BTN_CONFIDENCE_VOTE"
+			maxWidth = 148
+			maxHeight = 22
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "vns_parl_status_footer"
+			position = { x = 10 y = 248 }
+			font = "hoi_16mbs"
+			text = "VNS_PARL_STATUS_FOOTER"
+			maxWidth = 460
+			maxHeight = 22
+			format = center
 		}
 	}
 }

@@ -131,4 +131,171 @@ VNS_crisis_category = {
 		}
 		ai_will_do = { factor = 20 }
 	}
+	# ==================================================================
+	# CRISIS 5: ARTICLE 72 NO-CONFIDENCE & SNAP ELECTION MOTION
+	# Triggers automatically if coalition drops under 101 or confidence < 35%
+	# ==================================================================
+	VNS_crisis_article72_noconfidence = {
+		icon = decision_generic_political_discourse
+		allowed = { original_tag = VNS }
+		activation = {
+			original_tag = VNS
+			NOT = { has_country_flag = vns_art72_grace_period }
+			OR = {
+				check_variable = { VNS_coalition_seats < 101 }
+				check_variable = { VNS_gov_confidence < 35 }
+			}
+		}
+		available = {
+			check_variable = { VNS_coalition_seats > 100 }
+			check_variable = { VNS_gov_confidence > 44 }
+		}
+		cancel_trigger = {
+			NOT = { country_exists = VNS }
+		}
+		is_good = no
+		days_mission_timeout = 90
+		complete_effect = {
+			add_stability = 0.04
+			add_political_power = 40
+			set_country_flag = { flag = vns_art72_grace_period days = 365 value = 1 }
+		}
+		timeout_effect = {
+			add_stability = -0.07
+			add_political_power = -80
+			set_country_flag = { flag = vns_art72_grace_period days = 365 value = 1 }
+			country_event = { id = vns_events.79 days = 1 }
+		}
+	}
+
+	# ==================================================================
+	# CRISIS 6: 75-DAY STRATEGIC GRAIN RESERVE WARTIME BLOCKADE
+	# Vennsa imports a large share of staple grain and maintains a 75-day
+	# national reserve; wartime convoy disruption triggers emergency triage.
+	# ==================================================================
+	VNS_crisis_grain_blockade = {
+		icon = decision_generic_economy
+		allowed = { original_tag = VNS }
+		activation = {
+			original_tag = VNS
+			has_war = yes
+			NOT = { has_country_flag = vns_grain_crisis_resolved }
+			OR = {
+				convoy_threat > 0.25
+				has_equipment = { convoy < 60 }
+			}
+		}
+		available = {
+			OR = {
+				has_war = no
+				has_country_flag = vns_grain_convoy_secured
+				AND = {
+					convoy_threat < 0.12
+					has_equipment = { convoy > 99 }
+				}
+			}
+		}
+		cancel_trigger = {
+			has_war = no
+		}
+		is_good = no
+		days_mission_timeout = 75
+		complete_effect = {
+			add_stability = 0.04
+			add_war_support = 0.04
+			set_country_flag = { flag = vns_grain_crisis_resolved days = 365 value = 1 }
+			clr_country_flag = vns_grain_convoy_secured
+		}
+		timeout_effect = {
+			add_stability = -0.10
+			add_war_support = -0.08
+			add_timed_idea = { idea = VNS_wartime_rationing_idea days = 180 }
+			set_country_flag = { flag = vns_grain_crisis_resolved days = 240 value = 1 }
+			country_event = { id = vns_events.81 days = 1 }
+		}
+	}
+
+	VNS_grain_open_silos = {
+		icon = decision_generic_economy
+		allowed = { original_tag = VNS }
+		visible = { has_active_mission = VNS_crisis_grain_blockade }
+		available = {
+			check_variable = { treasury > 4.9 }
+			NOT = { has_country_flag = vns_grain_silos_cd }
+		}
+		cost = 25
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { treasury_change = -5 }
+			modify_treasury_effect = yes
+			set_country_flag = { flag = vns_grain_silos_cd days = 60 value = 1 }
+			add_days_mission_timeout = { mission = VNS_crisis_grain_blockade days = 35 }
+			add_stability = 0.02
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	VNS_grain_hampshire_surge = {
+		icon = decision_generic_construction
+		allowed = { original_tag = VNS }
+		visible = { has_active_mission = VNS_crisis_grain_blockade }
+		available = { check_variable = { treasury > 7.9 } }
+		cost = 35
+		fire_only_once = yes
+		complete_effect = {
+			set_temp_variable = { treasury_change = -8 }
+			modify_treasury_effect = yes
+			add_days_mission_timeout = { mission = VNS_crisis_grain_blockade days = 45 }
+			1261 = { add_extra_state_shared_building_slots = 1 }
+			1255 = { add_extra_state_shared_building_slots = 1 }
+			add_stability = 0.03
+		}
+		ai_will_do = { base = 12 }
+	}
+
+	VNS_grain_allied_convoy_corridor = {
+		icon = decision_generic_naval
+		allowed = { original_tag = VNS }
+		visible = { has_active_mission = VNS_crisis_grain_blockade }
+		available = {
+			has_navy_size = { size > 14 }
+			OR = {
+				has_military_access_to = USA
+				has_military_access_to = AST
+				has_military_access_to = CAN
+				is_in_faction = yes
+			}
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 20
+		remove_effect = {
+			set_country_flag = vns_grain_convoy_secured
+			add_equipment_to_stockpile = { type = convoy amount = 40 producer = VNS }
+			navy_experience = 15
+		}
+		ai_will_do = { base = 15 }
+	}
+
+	VNS_grain_vertical_greenhouses = {
+		icon = decision_generic_research
+		allowed = { original_tag = VNS }
+		visible = {
+			OR = {
+				has_active_mission = VNS_crisis_grain_blockade
+				date > 2012.1.1
+			}
+		}
+		available = { check_variable = { treasury > 14.9 } }
+		cost = 60
+		fire_only_once = yes
+		days_remove = 90
+		remove_effect = {
+			set_temp_variable = { treasury_change = -15 }
+			modify_treasury_effect = yes
+			add_ideas = VNS_food_resilience_idea
+		}
+		ai_will_do = { base = 8 }
+	}
+
 }

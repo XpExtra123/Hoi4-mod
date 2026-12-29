@@ -80,3 +80,58 @@ VNS_city_veridia_jpc = {
 	state_production_speed_infrastructure_factor = 0.12
 	local_manpower = 0.05
 }
+
+# === Vennsa Big 6+1 City State Modifiers (Tier 2 Upgraded) ===
+
+VNS_city_kalon_superport_v2 = {
+	icon = "GFX_idea_maritime_industry"
+	state_production_speed_buildings_factor = 0.14
+	local_building_slots_factor = 0.20
+	state_production_speed_infrastructure_factor = 0.16
+	state_resources_factor = 0.08
+}
+
+VNS_city_fairmont_rail_v2 = {
+	icon = "GFX_idea_trade"
+	state_production_speed_rail_way_factor = 0.30
+	state_resources_factor = 0.18
+	state_production_speed_buildings_factor = 0.11
+	local_building_slots_factor = 0.08
+}
+
+VNS_city_new_providence_bio_v2 = {
+	icon = "GFX_idea_research_bonus"
+	state_production_speed_buildings_factor = 0.12
+	local_building_slots_factor = 0.14
+	state_production_speed_infrastructure_factor = 0.14
+	local_manpower = 0.06
+}
+
+VNS_city_santa_clara_coops_v2 = {
+	icon = "GFX_idea_globalized_trade_economy"
+	state_resources_factor = 0.15
+	local_manpower = 0.14
+	state_production_speed_buildings_factor = 0.10
+}
+
+VNS_city_monterey_aerospace_v2 = {
+	icon = "GFX_idea_microchip_spirit"
+	state_production_speed_buildings_factor = 0.14
+	local_building_slots_factor = 0.18
+	state_resources_factor = 0.10
+}
+
+VNS_city_yorktown_naval_v2 = {
+	icon = "GFX_idea_maritime_industry"
+	state_production_speed_infrastructure_factor = 0.18
+	local_building_slots_factor = 0.12
+	state_resources_factor = 0.10
+}
+
+VNS_city_veridia_jpc_v2 = {
+	icon = "GFX_idea_officer_advanced_training"
+	local_building_slots_factor = 0.14
+	state_production_speed_infrastructure_factor = 0.18
+	local_manpower = 0.10
+	state_production_speed_bunker_factor = 0.15
+}

@@ -491,5 +491,57 @@ ideas = {
 				trade_opinion_factor = 0.05
 			}
 		}
+		VNS_wartime_rationing_idea = {
+			picture = consumer_goods
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.06
+				war_support_factor = -0.05
+				industrial_capacity_factory = -0.08
+				productivity_growth_modifier = -0.04
+			}
+		}
+
+		VNS_food_resilience_idea = {
+			picture = globalized_trade_economy
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				supply_consumption_factor = -0.05
+				monthly_population = 0.06
+				productivity_growth_modifier = 0.02
+			}
+		}
+
+		VNS_op_maritime_tracking_idea = {
+			picture = spy_intel
+			allowed = { always = no }
+			modifier = {
+				naval_detection = 0.12
+				spotting_chance = 0.12
+				navy_intel_to_others = -10.0
+			}
+		}
+
+		VNS_vsc_ip_shield_idea = {
+			picture = microchip_spirit
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+				decryption_factor = 0.10
+				civilian_intel_to_others = -15.0
+			}
+		}
+
+		VNS_counter_disinfo_idea = {
+			picture = spy_intel
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.03
+				drift_defence_factor = 0.25
+				foreign_subversive_activites = -0.25
+			}
+		}
+
 	}
 }

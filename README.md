@@ -1,12 +1,19 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.5.1`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.6.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.5.1`)
+## Highlights (`v1.6.0`)
+- **Interactive Parliament, Blockade Crisis, Covert Ops, Landmarks & Leaders (`v1.6.0`):**
+  - **Interactive 200-Seat National Assembly GUI:** Added 51-frame color-coded proportional seat bars for all 6 parties (`SDL`, `NAP`, `DUP`, `PRA`, `VFP`, `PDF`), `3` clickable parliamentary floor buttons (*Whip Floor*, *Committee Deal*, *Confidence Vote*), and automatic **Article 72 No-Confidence / Snap Election** crisis mission & event (`vns_events.79`) if majority falls under `101` or confidence under `35%`.
+  - **75-Day Strategic Grain Reserve Blockade Mechanic:** Ticking wartime blockade mission (`VNS_crisis_grain_blockade`), `4` mitigation decisions (silos, Hampshire harvest surge, allied convoy escorts, nuclear-powered vertical greenhouses), and `2` crisis events (`vns_events.80..81`).
+  - **Big-6+1 Metro & ACEN High-Speed Rail Development:** Dedicated regional development tab (`9` decisions + custom ACEN banner) upgrading all `7` Big-6+1 city state modifiers to Tier 2 (`_v2`) plus Northern Loop & Southern Trans-Montane ACEN HSR corridors.
+  - **2000-2024 Decommissioning Chains, 2022 Ukraine Aid & Global News:** `6` military lifecycle events (`vns_events.82..87`) covering `MiG-29A`, `Oberon`, `Super-Knox`, `Newport`, `F-4E`/`F-10V`, and transferring mothballed `MiG-29A` + `BTR-80M` reserves to Ukraine in 2022, plus `8` new global news events (`vns_news.9..16`, `16` total).
+  - **VSIS Covert Operations, Unit Leader Traits & Command Abilities:** `4` custom `La Resistance` covert operations (`LaR_VNS_operations.txt` + custom `85x85`/`48x48` icons), `4` custom Vennsan unit leader traits (`VNS_traits.txt` assigned to generals/admirals), and `2` custom command abilities (*Southwall Bastion Protocol* & *JPC Combined Air-Sea Strike*).
+  - **Visible 3D Map Landmarks & Grounded Vennsan Leaders:** Placed **Kalon One** (`545m` spire), **Lady Vennsa** harbor monument, and a custom static 3D `.mesh` **Joint Point Command (JPC)** complex on Harper Island (`1266`); replaced all `(TBD)` party leaders with `12` grounded two-generation Vennsan leaders, custom biographies, and verified generic portraits.
 - **Live Error.log Bugfix, Realism & UX Polish (`v1.5.1`):**
   - **Zero `error.log` Ship Variant Errors:** Fixed all 15 naval `create_equipment_variant` blocks (14 in `VNS - Vennsa.txt` + 1 in `VNS.txt`) so `icon = "..."` sits outside `modules = { ... }`, eliminating all 29 live HOI4 `error.log` errors.
   - **GSPA & Crisis Trigger Fixes:** Moved `is_gspa_member = yes` from `allowed` to `visible` on `VNS_gspa_joint_maritime_ex` so it properly unlocks once GSPA is founded; gated all 4 crisis missions with `allowed = { original_tag = VNS }`; removed duplicate Core-17 startup opinions in `VNS_on_actions.txt`.

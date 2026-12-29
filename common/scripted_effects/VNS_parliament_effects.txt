@@ -1,0 +1,37 @@
+VNS_recalc_parliament_bars = {
+	set_variable = { VNS_bar_sdl = VNS_seats_sdl }
+	divide_variable = { VNS_bar_sdl = 2 }
+	round_variable = VNS_bar_sdl
+	add_to_variable = { VNS_bar_sdl = 1 }
+	clamp_variable = { var = VNS_bar_sdl min = 1 max = 51 }
+
+	set_variable = { VNS_bar_nap = VNS_seats_nap }
+	divide_variable = { VNS_bar_nap = 2 }
+	round_variable = VNS_bar_nap
+	add_to_variable = { VNS_bar_nap = 1 }
+	clamp_variable = { var = VNS_bar_nap min = 1 max = 51 }
+
+	set_variable = { VNS_bar_dup = VNS_seats_dup }
+	divide_variable = { VNS_bar_dup = 2 }
+	round_variable = VNS_bar_dup
+	add_to_variable = { VNS_bar_dup = 1 }
+	clamp_variable = { var = VNS_bar_dup min = 1 max = 51 }
+
+	set_variable = { VNS_bar_pra = VNS_seats_pra }
+	divide_variable = { VNS_bar_pra = 2 }
+	round_variable = VNS_bar_pra
+	add_to_variable = { VNS_bar_pra = 1 }
+	clamp_variable = { var = VNS_bar_pra min = 1 max = 51 }
+
+	set_variable = { VNS_bar_vfp = VNS_seats_vfp }
+	divide_variable = { VNS_bar_vfp = 2 }
+	round_variable = VNS_bar_vfp
+	add_to_variable = { VNS_bar_vfp = 1 }
+	clamp_variable = { var = VNS_bar_vfp min = 1 max = 51 }
+
+	set_variable = { VNS_bar_pdf = VNS_seats_pdf }
+	divide_variable = { VNS_bar_pdf = 2 }
+	round_variable = VNS_bar_pdf
+	add_to_variable = { VNS_bar_pdf = 1 }
+	clamp_variable = { var = VNS_bar_pdf min = 1 max = 51 }
+}

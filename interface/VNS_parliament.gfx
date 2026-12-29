@@ -1,0 +1,36 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_vns_parl_bar_sdl"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_sdl.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_parl_bar_nap"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_nap.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_parl_bar_dup"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_dup.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_parl_bar_pra"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_pra.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_parl_bar_vfp"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_vfp.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_parl_bar_pdf"
+		texturefile = "gfx/interface/vns_parliament/vns_parl_bar_pdf.dds"
+		noOfFrames = 51
+	}
+	spriteType = {
+		name = "GFX_vns_banner_acen"
+		texturefile = "gfx/interface/decisions/vns_banner_acen.dds"
+	}
+}

@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = { name = "GFX_vns_op_nine_dash" texturefile = "gfx/interface/operations/vns_op_nine_dash.dds" }
+	spriteType = { name = "GFX_vns_op_nine_dash_map" texturefile = "gfx/interface/operations/map/vns_op_nine_dash_map.dds" }
+	spriteType = { name = "GFX_vns_op_vsc_ip" texturefile = "gfx/interface/operations/vns_op_vsc_ip.dds" }
+	spriteType = { name = "GFX_vns_op_vsc_ip_map" texturefile = "gfx/interface/operations/map/vns_op_vsc_ip_map.dds" }
+	spriteType = { name = "GFX_vns_op_counter_disinfo" texturefile = "gfx/interface/operations/vns_op_counter_disinfo.dds" }
+	spriteType = { name = "GFX_vns_op_counter_disinfo_map" texturefile = "gfx/interface/operations/map/vns_op_counter_disinfo_map.dds" }
+	spriteType = { name = "GFX_vns_op_cable_tap" texturefile = "gfx/interface/operations/vns_op_cable_tap.dds" }
+	spriteType = { name = "GFX_vns_op_cable_tap_map" texturefile = "gfx/interface/operations/map/vns_op_cable_tap_map.dds" }
+}
