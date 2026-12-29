@@ -27,6 +27,24 @@ bookmarks = {
 				JAP_imperial_war_cabinet
 			}
 		}
+		#Vennsa
+		#Republic of Vennsa
+		"VNS" = {
+			history = "VNS_MILLENNIUM_DAWN_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				Major_Non_NATO_Ally
+				VNS_vsc_semiconductor_ecosystem
+				VNS_kalon_transshipment_hub
+				VNS_alexandria_legacy
+			}
+			focuses = {
+				VNS_fp_gspa
+				VNS_vn_pacifica_carrier
+				VNS_econ_euv_24
+			}
+		}
 		#China
 		"CHI" = {
 			history = "CHI_MILLENNIUM_DAWN_DESC"
@@ -96,6 +114,7 @@ bookmarks = {
 			history = "ALG_MILLENNIUM_DAWN_DESC"
 			ideology = communism
 			version = base_game
+			minor = yes
 			ideas = {
 				ALG_black_decade
 				ALG_kabylia_unrest
@@ -1244,24 +1263,6 @@ bookmarks = {
 				CES_partner_cis_un
 				CES_invite_daewoo
 				CES_cotton_production
-			}
-		}
-		#Republic of Vennsa
-		"VNS" = {
-			history = "VNS_MILLENNIUM_DAWN_DESC"
-			ideology = democratic
-			version = base_game
-			minor = yes
-			ideas = {
-				Major_Non_NATO_Ally
-				VNS_vsc_semiconductor_ecosystem
-				VNS_kalon_transshipment_hub
-				VNS_alexandria_legacy
-			}
-			focuses = {
-				VNS_fp_gspa
-				VNS_vn_pacifica_carrier
-				VNS_econ_euv_24
 			}
 		}
 		"---" = {

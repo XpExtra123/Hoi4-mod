@@ -10930,118 +10930,6 @@ type={
 	}
 }
 type={
-	type="empirestate_entity"
-	use_animation=no
-	scale=0.140000
-	always_visible=yes
-	object={
-		name="empirestate_entity"
-		position={
-			5590.000 9.900 1233.000
-		}
-		rotation={
-			0.000 0.000 0.000
-		}
-	}
-}
-type={
-	type="skyscraper1_entity"
-	use_animation=no
-	scale=0.150000
-	always_visible=yes
-	object={
-		name="skyscraper1_entity"
-		position={
-			5590.000 9.900 1233.000
-		}
-		rotation={
-			0.000 15.000 0.000
-		}
-	}
-	object={
-		name="skyscraper1_entity"
-		position={
-			5588.000 10.400 1232.000
-		}
-		rotation={
-			0.000 45.000 0.000
-		}
-	}
-	object={
-		name="skyscraper1_entity"
-		position={
-			5609.000 9.700 1239.000
-		}
-		rotation={
-			0.000 10.000 0.000
-		}
-	}
-}
-type={
-	type="skyscraper2_large_entity"
-	use_animation=no
-	scale=0.140000
-	always_visible=yes
-	object={
-		name="skyscraper2_large_entity"
-		position={
-			5590.000 9.900 1233.000
-		}
-		rotation={
-			0.000 25.000 0.000
-		}
-	}
-	object={
-		name="skyscraper2_large_entity"
-		position={
-			5052.000 10.000 1026.000
-		}
-		rotation={
-			0.000 0.000 0.000
-		}
-	}
-}
-type={
-	type="skyscraper3_entity"
-	use_animation=no
-	scale=0.150000
-	always_visible=yes
-	object={
-		name="skyscraper3_entity"
-		position={
-			5589.000 10.100 1234.000
-		}
-		rotation={
-			0.000 70.000 0.000
-		}
-	}
-	object={
-		name="skyscraper3_entity"
-		position={
-			5607.000 9.700 1238.000
-		}
-		rotation={
-			0.000 30.000 0.000
-		}
-	}
-}
-type={
-	type="empirestate_entity"
-	use_animation=no
-	scale=0.100000
-	always_visible=yes
-	object={
-		name="empirestate_entity"
-		position={
-			5552.000 10.100 1148.000
-		}
-		rotation={
-			0.000 35.000 0.000
-		}
-	}
-}
-
-type={
 	type="vns_kalon_one_entity"
 	use_animation=no
 	scale=1.000000
@@ -11049,7 +10937,7 @@ type={
 	object={
 		name="vns_kalon_one_entity"
 		position={
-			5588.500 10.400 1232.500
+			5589.000 10.100 1233.000
 		}
 		rotation={
 			0.000 18.000 0.000
@@ -11064,10 +10952,10 @@ type={
 	object={
 		name="vns_lady_vennsa_entity"
 		position={
-			5587.000 10.100 1239.000
+			5595.000 9.900 1232.000
 		}
 		rotation={
-			0.000 125.000 0.000
+			0.000 135.000 0.000
 		}
 	}
 }
@@ -11079,10 +10967,10 @@ type={
 	object={
 		name="vns_jpc_hq_entity"
 		position={
-			5052.500 10.100 1026.500
+			5053.000 9.900 1026.000
 		}
 		rotation={
-			0.000 30.000 0.000
+			0.000 25.000 0.000
 		}
 	}
 }

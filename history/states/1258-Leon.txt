@@ -10,7 +10,15 @@ state = {
 
 	history = {
 		owner = VNS
+		victory_points = { 16579 2 }
+		victory_points = { 16583 3 }
 		add_core_of = VNS
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.48 }
+		set_variable = { hydroelectric_energy_production_var = 2.7 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		set_variable = { geothermal_energy_production_var = 0.07 }
+		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
@@ -18,12 +26,6 @@ state = {
 			nuclear_reactor = 1
 			fossil_powerplant = 1
 		}
-		set_variable = { state_renewable_capacity_factor_modifier_var = 1.49 }
-		set_variable = { hydroelectric_energy_production_var = 1.5 }
-		set_variable = { hydroelectric_energy_storage_var = 0 }
-		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
-		set_variable = { geothermal_energy_production_var = 0.04 }
-		add_dynamic_modifier = { modifier = geothermal_infrastructure_in_state }
 		set_variable = { productivity_state_var = 600 }
 	}
 

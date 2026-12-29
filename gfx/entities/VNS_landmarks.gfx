@@ -1,7 +1,0 @@
-objectTypes = {
-	pdxmesh = {
-		name = "vns_jpc_hq_mesh"
-		file = "gfx/models/buildings/vns_landmarks/vns_jpc_hq.mesh"
-		scale = 1.0
-	}
-}

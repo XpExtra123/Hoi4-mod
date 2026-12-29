@@ -1,12 +1,17 @@
 # Vennsa (Millennium Dawn Submod)
 
-A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.6.0`).
+A Hearts of Iron IV submod for **Millennium Dawn: A Modern Day Mod** adding the **Republic of Vennsa (`VNS`)** to the 2000 start date (`v1.7.0`).
 
 ## Requirements
 - **Hearts of Iron IV** `1.19.*`
 - **Millennium Dawn: A Modern Day Mod** (Workshop ID `2777392649`, v2.0.3+)
 
-## Highlights (`v1.6.0`)
+## Highlights (`v1.7.0`)
+- **Map Polish, Country Select Feature, Regional Cities & Realistic State Modifiers (`v1.7.0`):**
+  - **Seamless Native-MD 3D Landmarks & Zero Building Overlap:** Removed clashing bright white-blue skyscraper props and the untextured custom JPC mesh; kept one dark-brick **Kalon One** spire, rescaled **Lady Vennsa** (`0.16`) on Kalon headland, replaced JPC with MD's native dark-textured `building_naval_headquarters` (`scale = 0.38`) on Harper Island, ran a non-overlapping dry-land placement solver across all 15 mainland states (avoiding rivers, rails, and Southwall), and tucked secondary clutter props below terrain on Harper Island while preserving 100% of building counts and stats. Southwall (`27` segments) and Mount Tenku remain untouched.
+  - **Country Select Screen Feature:** Promoted `VNS` directly into the top 8 featured Country Select cards (`#2` right beside Japan in `common/bookmarks/blitzkrieg.txt`).
+  - **22 Grounded Regional Mainland Cities (`29` Total VPs):** Added `1-2` regional cities per mainland/Tenku state (*San Mateo, Carlisle, Barrow, San Ignacio, Alto Verde, Kaneshiro, Winchester, Andover, Estella, Tudela, Ipswich, Lowestoft, Astorga, Ponferrada, Coventry, Stamford, San Marcos, La Palma, Allentown, Salinas, Cape Henry, Kurobe*).
+  - **Geographically Accurate State Energy Modifiers:** Restricted `hydroelectric_infrastructure_in_state` strictly to the `5` mountain/river states (`Piedemonte, Lehigh, Leon, Fosse, Navarre`, preserving `14.3 GW` total) and `geothermal_infrastructure_in_state` strictly to the `3` volcanic/ridge states (`Tenku, Piedemonte, Leon`, preserving `0.38 GW` total), removing nonsensical dams from flat coastal/plain provinces.
 - **Interactive Parliament, Blockade Crisis, Covert Ops, Landmarks & Leaders (`v1.6.0`):**
   - **Interactive 200-Seat National Assembly GUI:** Added 51-frame color-coded proportional seat bars for all 6 parties (`SDL`, `NAP`, `DUP`, `PRA`, `VFP`, `PDF`), `3` clickable parliamentary floor buttons (*Whip Floor*, *Committee Deal*, *Confidence Vote*), and automatic **Article 72 No-Confidence / Snap Election** crisis mission & event (`vns_events.79`) if majority falls under `101` or confidence under `35%`.
   - **75-Day Strategic Grain Reserve Blockade Mechanic:** Ticking wartime blockade mission (`VNS_crisis_grain_blockade`), `4` mitigation decisions (silos, Hampshire harvest surge, allied convoy escorts, nuclear-powered vertical greenhouses), and `2` crisis events (`vns_events.80..81`).
