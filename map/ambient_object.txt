@@ -10974,3 +10974,34 @@ type={
 		}
 	}
 }
+
+type={
+	type="zry_minar_samiya_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_minar_samiya_entity"
+		position={
+			4065.478 14.134 550.652
+		}
+		rotation={
+			0.000 15.000 0.000
+		}
+	}
+}
+type={
+	type="zry_fleet_hq_entity"
+	use_animation=no
+	scale=1.000000
+	always_visible=yes
+	object={
+		name="zry_fleet_hq_entity"
+		position={
+			4020.946 10.182 494.946
+		}
+		rotation={
+			0.000 180.000 0.000
+		}
+	}
+}

@@ -1,0 +1,15 @@
+# Sultanate of Zaraya - Native MD-Textured Landmark Entities
+
+# Minar-e-Samiya (441m Flagship Supertall in Samiya, state 1267)
+entity = {
+	name = "zry_minar_samiya_entity"
+	pdxmesh = "empirestate_mesh"
+	scale = 0.14
+}
+
+# Royal Zarayan Navy Main Fleet HQ (Port Al-Minar, Southern Bastion, state 1270)
+entity = {
+	name = "zry_fleet_hq_entity"
+	pdxmesh = "building_naval_headquarters"
+	scale = 0.48
+}

@@ -1,0 +1,41 @@
+state = {
+	id = 1273
+	name = "STATE_1273"
+	manpower = 7200000
+	state_category = state_09
+	resources = {
+		rubber = 8
+		steel = 10
+	}
+
+	history = {
+		owner = ZRY
+		victory_points = { 16671 10 }
+		victory_points = { 16664 3 }
+		victory_points = { 16665 2 }
+		buildings = {
+			infrastructure = 3
+			internet_station = 1
+			industrial_complex = 3
+			offices = 2
+			arms_factory = 1
+			agriculture_district = 3
+			nuclear_reactor = 1
+			fossil_powerplant = 2
+			renewable_energy_infra = 1
+			16664 = {
+				naval_base = 4
+			}
+		}
+		add_core_of = ZRY
+		set_variable = { productivity_state_var = 1150 }
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.42 }
+		set_variable = { hydroelectric_energy_production_var = 3.6 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+	}
+
+	provinces = {
+		16664 16665 16666 16667 16668 16669 16670 16671
+	}
+}

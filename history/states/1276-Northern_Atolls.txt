@@ -1,0 +1,33 @@
+state = {
+	id = 1276
+	name = "STATE_1276"
+	manpower = 700000
+	state_category = state_02
+
+	history = {
+		owner = ZRY
+		victory_points = { 16679 3 }
+		victory_points = { 16680 1 }
+		victory_points = { 16681 1 }
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			dockyard = 1
+			air_base = 6
+			radar_station = 4
+			fossil_powerplant = 1
+			16679 = {
+				naval_base = 6
+				coastal_bunker = 3
+			}
+		}
+		add_core_of = ZRY
+		set_variable = { productivity_state_var = 1050 }
+		add_claim_by = RAJ
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.58 }
+	}
+
+	provinces = {
+		16679 16680 16681
+	}
+}

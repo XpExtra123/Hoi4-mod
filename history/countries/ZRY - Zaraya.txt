@@ -1,0 +1,68 @@
+capital = 1267
+2000.1.1 = {
+	set_country_flag = dynamic_flag
+	set_country_flag = dynamic_rebel_flag
+	set_variable = { gdp_per_capita = 37.675 }
+
+	add_ideas = {
+		gdp_7
+		sunni
+		fast_growth
+		defence_03
+		edu_05
+		health_05
+		social_04
+		bureau_03
+		police_03
+		volunteer_army
+		volunteer_women
+		intervention_limited_interventionism
+		export_economy
+		small_medium_business_owners
+		international_bankers
+		maritime_industry
+		g20_member
+	}
+
+	set_variable = { var = debt value = 420 }
+	set_variable = { var = treasury value = 650 }
+	set_variable = { var = corporate_tax_rate value = 17 }
+	set_variable = { var = population_tax_rate value = 24 }
+	set_variable = { var = int_investments value = 650 }
+
+	set_popularities = {
+		democratic = 68.0
+		communism = 4.0
+		fascism = 2.0
+		neutrality = 22.0
+		nationalist = 4.0
+	}
+	set_politics = {
+		ruling_party = democratic
+		last_election = "1998.11.14"
+		election_frequency = 60
+		elections_allowed = yes
+	}
+	start_politics_input = yes
+	set_variable = { party_pop_array^1 = 0.36 }
+	set_variable = { party_pop_array^3 = 0.24 }
+	set_variable = { party_pop_array^2 = 0.08 }
+	set_variable = { party_pop_array^14 = 0.16 }
+	set_variable = { party_pop_array^15 = 0.06 }
+	set_variable = { party_pop_array^20 = 0.04 }
+	set_variable = { party_pop_array^4 = 0.04 }
+	set_variable = { party_pop_array^11 = 0.02 }
+	add_to_array = { ruling_party = 1 }
+	startup_politics = yes
+
+	create_country_leader = {
+		name = "Tariq Al-Mansoor"
+		picture = "gfx/leaders/generic_politicians/southasian_004.dds"
+		ideology = conservatism
+		traits = {
+			western_conservatism
+		}
+	}
+
+	set_convoys = 260
+}

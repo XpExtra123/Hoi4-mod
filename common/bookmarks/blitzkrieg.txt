@@ -45,6 +45,19 @@ bookmarks = {
 				VNS_econ_euv_24
 			}
 		}
+		#Zaraya
+		"ZRY" = {
+			history = "ZRY_MILLENNIUM_DAWN_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				g20_member
+				maritime_industry
+				international_bankers
+			}
+			focuses = {
+			}
+		}
 		#China
 		"CHI" = {
 			history = "CHI_MILLENNIUM_DAWN_DESC"
@@ -131,6 +144,7 @@ bookmarks = {
 			history = "SAU_MILLENNIUM_DAWN_DESC"
 			ideology = fascism
 			version = base_game
+			minor = yes
 			ideas = {
 				idea_gcc_member_state
 				oil_dependency
